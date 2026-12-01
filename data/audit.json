@@ -1,6 +1,76 @@
 {
-  "as_of": "2026-11-17",
+  "as_of": "2026-12-02",
   "findings": [
+    {
+      "kind": "stale",
+      "about": "trend/ai-visual-trust-expectation",
+      "text": "AI表現に人間的文脈と倫理的信頼を求める視線（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/algorithmic-trust-erosion",
+      "text": "おすすめ表示・アルゴリズムへの不信感の高まり（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/calm-minimalism-mood",
+      "text": "静けさ・簡素さを求める気分の高まり（Pantone Color of the Year 2026）（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/creator-ad-disclosure",
+      "text": "クリエイター広告表示の可視化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/digital-disengagement-intention",
+      "text": "デジタル利用からの距離を求める意識と実践のギャップ（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/digital-salary-payment",
+      "text": "賃金デジタル払いの制度化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/fertility-treatment-insurance-access",
+      "text": "不妊治療の保険アクセス拡大（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/foodtech-alternative-protein",
+      "text": "フードテックによる新たなたんぱく質源の事業化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/japanese-music-overseas-expansion",
+      "text": "日本音楽の海外収入・売上の可視化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/online-medical-consultation-adoption",
+      "text": "オンライン診療の制度対応と利用拡大（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/online-news-platform-dependence",
+      "text": "オンラインニュースプラットフォーム依存の可視化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/recurrent-education-institutionalization",
+      "text": "リカレント教育の社会実装（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/specificity-over-relatability-expectation",
+      "text": "「共感できる」一般性より具体性・個別性を求める視線（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
+    {
+      "kind": "stale",
+      "about": "trend/sustainable-fashion-behavior",
+      "text": "サステナブルファッションへの関心・循環行動（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
+    },
     {
       "kind": "stale",
       "about": "trend/b2b-ecommerce-expansion",
@@ -35,11 +105,6 @@
       "kind": "stale",
       "about": "trend/online-marketplace-transparency",
       "text": "オンラインモール取引透明化の制度化（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
-    },
-    {
-      "kind": "stale",
-      "about": "trend/reuse-c2c-market-expansion",
-      "text": "リユース・CtoC市場の拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
     },
     {
       "kind": "stale",

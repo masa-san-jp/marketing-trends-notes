@@ -12,7 +12,7 @@ depends_on: []
 受け入れ条件の閾値も同じファイルに置いてある（issue #1 と対応）。
 
 <!-- generated:coverage:start -->
-データの最新日: 2026-11-17 — `python3 tools/build_graph.py` が生成（手で書き換えない）
+データの最新日: 2026-12-02 — `python3 tools/build_graph.py` が生成（手で書き換えない）
 
 trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 'verified': 59}
 
@@ -31,7 +31,7 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 | education（教育） |  |  |  |  |  |  |  |  |  |  | 1 |  |  | 1 | 1 | 1 |  |  |  | 4 |
 | cross-category（カテゴリ横断） |  | 1 | 1 |  | 1 |  |  |  |  | 1 | 1 | 2 | 1 | 1 | 1 |  | 3 | 2 |  | 15 |
 
-**鮮度切れ**（recheck_by < 2026-11-17）: trend/b2b-ecommerce-expansion, trend/cosmetics-overseas-expansion, trend/cross-border-ecommerce-expansion, trend/foodservice-demand-recovery, trend/japan-btoc-ec-expansion, trend/online-game-spending-protection, trend/online-marketplace-transparency, trend/reuse-c2c-market-expansion, trend/service-ecommerce-expansion
+**鮮度切れ**（recheck_by < 2026-12-02）: trend/ai-visual-trust-expectation, trend/algorithmic-trust-erosion, trend/b2b-ecommerce-expansion, trend/calm-minimalism-mood, trend/cosmetics-overseas-expansion, trend/creator-ad-disclosure, trend/cross-border-ecommerce-expansion, trend/digital-disengagement-intention, trend/digital-salary-payment, trend/fertility-treatment-insurance-access, trend/foodservice-demand-recovery, trend/foodtech-alternative-protein, trend/japan-btoc-ec-expansion, trend/japanese-music-overseas-expansion, trend/online-game-spending-protection, trend/online-marketplace-transparency, trend/online-medical-consultation-adoption, trend/online-news-platform-dependence, trend/recurrent-education-institutionalization, trend/service-ecommerce-expansion, trend/specificity-over-relatability-expectation, trend/sustainable-fashion-behavior
 
 **調査したが該当が無かった**（空欄との区別。`tools/record_searched.py` の記録）:
 - entertainment-content: 2020年以降の日本における短尺動画と長尺動画の視聴時間・利用率を形式別に分解した独立調査（総務省・政府統計・研究論文を確認）（2026-08-25・aiko-pr／出典 3本）
@@ -49,7 +49,7 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 - primary_read_ratio: 1.00（下限 0.3・原典を実読した根拠を持つ trend）
 - independent_ratio: 1.00（下限 0.5・independent / attested / measured の根拠を持つ trend）
 - per_category_min: 12/12 カテゴリが 2件以上
-- stale_ratio: 0.14（上限 0.15・as_of=2026-11-17 時点）
+- stale_ratio: 0.34（上限 0.15・as_of=2026-12-02 時点）
 - practice_linked: 60/61 の practice が responds_to を持つ（下限比率 0.5）
 - resolved_predictions: 8/5 件の予測が答え合わせ済み
 - forward_stated_ratio: 1.00（下限 1.0・第一節とpredictionsを持つtrend）
@@ -60,7 +60,8 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 - not-applicable: 64件
 - unresolved: 0件
 
-受け入れ条件: **全項目達成**
+受け入れ条件: **未達**
+- stale_ratio: actual=0.3384615384615385 <= threshold=0.15
 
 関係を持たない trend: trend/ai-visual-trust-expectation, trend/algorithmic-trust-erosion, trend/calm-minimalism-mood, trend/digital-disengagement-intention, trend/specificity-over-relatability-expectation
 <!-- generated:coverage:end -->
@@ -87,6 +88,20 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 
 <!-- generated:audit:start -->
 **鮮度切れ**
+- AI表現に人間的文脈と倫理的信頼を求める視線（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- おすすめ表示・アルゴリズムへの不信感の高まり（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- 静けさ・簡素さを求める気分の高まり（Pantone Color of the Year 2026）（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- クリエイター広告表示の可視化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- デジタル利用からの距離を求める意識と実践のギャップ（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- 賃金デジタル払いの制度化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- 不妊治療の保険アクセス拡大（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- フードテックによる新たなたんぱく質源の事業化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- 日本音楽の海外収入・売上の可視化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- オンライン診療の制度対応と利用拡大（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- オンラインニュースプラットフォーム依存の可視化（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- リカレント教育の社会実装（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- 「共感できる」一般性より具体性・個別性を求める視線（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
+- サステナブルファッションへの関心・循環行動（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 - BtoB電子商取引の拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 - 日本化粧品の海外展開・高付加価値化（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 - 越境ECの拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
@@ -94,7 +109,6 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 - 国内BtoC-ECの拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 - オンラインゲーム課金・未成年者保護の運用強化（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 - オンラインモール取引透明化の制度化（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
-- リユース・CtoC市場の拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 - サービスECの拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす
 
 **未来向きの未着手**
