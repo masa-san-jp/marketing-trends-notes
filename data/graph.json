@@ -7508,8 +7508,8 @@
         "note": "「リユース・CtoC市場の拡大」は、環境省の調査報告書が整理するCtoC-ECとリユース市場の数字を要約するための記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-03-02"
       },
       "evidence": [
         {
@@ -7551,6 +7551,14 @@
           "retrieved": "primary",
           "as_of": "2024",
           "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.meti.go.jp/files/000006536.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2025",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -7576,10 +7584,11 @@
       "sources": [
         "https://www.env.go.jp/recycle/circul/reuse/",
         "https://www.env.go.jp/content/000327691.pdf",
-        "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf"
+        "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf",
+        "https://www.meti.go.jp/files/000006536.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-12-02",
       "path": "entities/trends/reuse-c2c-market-expansion.md"
     },
     "trend/school-generative-ai-governance": {
