@@ -22,8 +22,8 @@ naming:
   original_label: サービス系分野のBtoC-EC市場拡大
   note: "「サービスECの拡大」は、経済産業省のBtoC-EC分野別市場規模を要約する記述的なラベルで、すべてのサービス需要を意味しない"
 freshness:
-  valid_as_of: "2026-08-11"
-  recheck_by: "2026-11-11"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-03-02"
 evidence:
   - {field: kind, source: "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf", certainty: independent, retrieved: primary, as_of: "2024", tense: completed}
   - {field: stage, source: "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf", certainty: independent, retrieved: primary, as_of: "2023-2024", tense: completed}
@@ -42,7 +42,7 @@ sources:
   - https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf
   - https://www.recruit.co.jp/newsroom/pressrelease/assets/20250403_travel_01.pdf
 status: verified
-updated: 2026-11-17
+updated: 2026-12-02
 ---
 
 # サービスECの拡大
@@ -90,6 +90,7 @@ updated: 2026-11-17
 
 ## 未着手
 
+- 2026-12-02 再確認: 経産省 https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf を直接開いて読めた（前回は403）。サービス系BtoC-EC市場規模 2023年7兆5,169億円・2024年8兆2,256億円（9.43％増）が原文どおり。リクルート https://www.recruit.co.jp/newsroom/pressrelease/assets/20250403_travel_01.pdf も読めた（2025年4月3日発行、実査2025年2月6日〜10日、意向設問の母数6,475〈スクリーニング調査〉、本調査は3,151人。春〈GW除く〉「予定である」17.4％・「行きたい」22.3％、GW 7.0％・17.3％が原文どおり）。令和7年度調査の報告書 https://www.meti.go.jp/files/000006536.pdf と公表ページ https://www.meti.go.jp/press/2026/10/20261021001.html は今回も取得できず（client_error）、2025年のサービス系市場規模は未確認のまま。検索結果の要約には2025年の値が出ていたが、原文を読めていないので記録せず、予測（2025年が8兆2,256億円を下回らない）の答え合わせも未了
 - 2026-11-17 再確認: https://www.recruit.co.jp/newsroom/pressrelease/assets/20250403_travel_01.pdf を開いて読み、n=6,475、春（GW除く）「予定である」17.4％・「行きたい」22.3％、GW「予定である」7.0％・「行きたい」17.3％が原文どおりであることを確認した。経産省 https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf は403で直接は開けず、ウェブアーカイブ経由の写しでサービス系 7兆5,169億円→8兆2,256億円（9.43％増）を読み直して一致した。ただし検索結果に令和7年度の電子商取引市場調査（2026年10月21日付 https://www.meti.go.jp/press/2026/10/20261021001.html ）が出てきた。このページとPDF（https://www.meti.go.jp/files/000006536.pdf）は403・アーカイブ未収録で開けず、2025年のサービス系市場規模は未確認（予測の答え合わせも未了）。このため valid_as_of は更新しない
 - 2026年9月17日、じゃらんリサーチセンターの「国内宿泊旅行ニーズ調査2025春」を実読して見出している未来を追記した。旅行以外のサービスEC分野（チケット、金融等）の意向データは今回探せていない
 - サービス分野の内訳別市場規模と成長率を分解する

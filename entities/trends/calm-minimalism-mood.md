@@ -101,6 +101,7 @@ Cloud Dancer）は、パントンのプレスリリースという当事者の�
 
 ## 未着手
 
+- 2026-12-02 再確認: 主要出典 https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer を WebFetch で2回開こうとしたが、いずれもサイト側のクライアントエラー（4xx、コード番号は取得できず）で読めなかった。curl はこの環境の送信プロキシが pantone.com への接続を403で拒否した。このため本文の発表日・色番号・発言は今回確認できておらず、freshness は更新していない。pantone.com 上の検索結果に Color of the Year 2027 のプレスリリース https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash と https://www.pantone.com/na/en-us/color-of-the-year/2027 が出たが、どちらも WebFetch でクライアントエラーとなり開けなかった。**未確認**: 検索結果の要約では、2026年12月1日付で「PANTONE 14-4812 Aqua Splash」（青と緑の混色）が2027年の色とされ、適応性・生態系の保護（海洋）を軸にした解説とされているが、原文は読んでいない。解説文に「静けさ」「簡素化」「内省」「過剰からの解放」に類する語があるかは未確認で、predictions は未判定のまま
 - 2026年10月22日にパントンのプレスリリース（https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer）を再確認した。発表日（2025年12月4日）、
   色名・色番号（PANTONE 11-4201 Cloud Dancer）、Leatrice Eiseman 氏・Laurie Pressman 氏の発言、
   「過剰のない未来への願望」の記述は前回確認時と同じで、変化は無かった。Pantone Color of the Year

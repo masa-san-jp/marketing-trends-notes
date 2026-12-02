@@ -100,6 +100,7 @@ SF的な美学といったAIの定番の比喩は「ますます一般化され�
 
 ## 未着手
 
+- 2026-12-02 再確認: 主要出典 https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking を WebFetch で2回開こうとしたが、いずれもサイト側のクライアントエラー（4xx、コード番号は取得できず）で本文を読めなかった。curl はこの環境の送信プロキシが gettyimages.com への接続を403で拒否した。このため本文の文言・最終更新日は今回確認できておらず、freshness は更新していない。Getty Images の一覧 https://www.gettyimages.co.uk/visualgps/creative-trends は開けたが、2025年7〜8月付の6本しか並んでおらず、2026年版・2027年版のトレンドレポートは載っていなかった。検索では2027年版のビジュアルトレンドレポートは見つからず、predictions は未判定のまま。**未確認**: 検索結果の要約で、iStock（Getty Images傘下）が「10人中6人が目にする広告を信用しておらず、主な理由はAI生成・加工・不自然さ」と報告しているのを見たが、原典は開いていない
 - 2026年10月22日にゲッティイメージズのレポート（https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking）を再確認した。最終更新日の表示が
   2026年9月14日から2026年10月20日に変わっていたが、トレンド1の本文と「AIに関する重要な洞察」
   3項目（抽象的な象徴から人間の相互作用へ、信頼・プライバシー・データ倫理への感受性、生成画像への

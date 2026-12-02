@@ -22,8 +22,8 @@ naming:
   original_label: インターネットの表示に関する意識
   note: "「おすすめ表示・アルゴリズムへの不信感の高まり」は、消費者庁の設問「インターネット上では、あなた向けの情報が優先的に表示されたり、『おすすめ』が表示されたりします」への回答を要約する記述的なラベル。生活者がこの複合語を自称するかは確認していない"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf", certainty: independent, retrieved: primary, as_of: "2025-11", tense: intended}
   - {field: stage, source: "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf", certainty: independent, retrieved: primary, as_of: "2025-11", tense: intended}
@@ -47,7 +47,7 @@ sources:
   - https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf
   - https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_240614_16.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # おすすめ表示・アルゴリズムへの不信感の高まり
@@ -77,6 +77,8 @@ updated: 2026-10-22
 令和7年度時点の断面値として置く。関連する既存 trend `trend/tracking-restrictions` は、GDPR・ATT・
 WebKit・Privacy Sandbox 等の**供給側・規制側の技術的制約の常態化**を扱っており、本 trend が扱う
 **生活者側の心理的な不信感**とは別の主張である。
+
+2026年12月2日、同調査の「1 調査の概要」PDF（https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_14.pdf）を実読した。調査期間は令和7年11月10日〜11月26日、標本数10,000人、有効回収数5,473人（54.7％）である。「2 調査結果の概要」PDFには問9(2)の回答者数（N）の記載が無く、この設問のNは**未確認**。
 
 ## kind と stage の判定
 
@@ -109,6 +111,7 @@ WebKit・Privacy Sandbox 等の**供給側・規制側の技術的制約の常�
 
 ## 未着手
 
+- 2026-12-02 再確認: WebFetch で消費者庁の調査ページ https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/ 、「2 調査結果の概要」PDF（…_260612_15.pdf）、「1 調査の概要」PDF（…_260612_14.pdf）を開いて読めた（curl はこの環境の送信プロキシが caa.go.jp への接続を403で拒否したため WebFetch で読んだ）。最新は引き続き令和7年度（令和7年11月調査）で、令和8年度の結果は掲載されていない。問9(2)の68.6%・56.1%・50.6%（当てはまる）、53.8%・51.6%（当てはまらない）は原文どおり。調査期間（令和7年11月10日〜26日）・標本数10,000人・有効回収数5,473人（54.7％）を新たに確認した。問9(2)単独の回答者数（N）は概要PDFに無く未確認（4-1集計表 …_260612_17.pdf は今回開いていない）。経年比較できる同一設問は今回も無く、「高まっている」は未確認のまま
 - 2026年10月22日に消費者庁の調査ページ（https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/）と「2 調査結果の概要」PDFを再確認した。
   最新は引き続き令和7年度（令和7年11月調査）で、令和8年度の結果は未公表。68.6%・56.1%・50.6%・
   53.8%・51.6% はいずれも前回確認時と同じ値だった。経年比較のため令和6年度・令和5年度の調査票も
