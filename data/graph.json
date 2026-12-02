@@ -3268,32 +3268,32 @@
         "note": "「BtoB電子商取引の拡大」は、経済産業省の市場規模・EC化率を要約するための記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-11-20",
+        "recheck_by": "2027-02-20"
       },
       "evidence": [
         {
           "field": "kind",
-          "source": "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf",
+          "source": "https://www.meti.go.jp/files/000006536.pdf",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2024",
+          "as_of": "2025",
           "tense": "completed"
         },
         {
           "field": "stage",
-          "source": "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf",
+          "source": "https://www.meti.go.jp/files/000006536.pdf",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2022-2024",
+          "as_of": "2025",
           "tense": "completed"
         },
         {
           "field": "time",
-          "source": "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf",
+          "source": "https://www.meti.go.jp/files/000006536.pdf",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2022-2024",
+          "as_of": "2022-2025",
           "tense": "completed"
         },
         {
@@ -3309,8 +3309,8 @@
         {
           "claim": "2025年の国内BtoB-EC市場規模が2024年の514.4兆円を下回らない",
           "by": "2026-12",
-          "resolved": null,
-          "outcome": null
+          "resolved": "2026-11-20",
+          "outcome": "hit"
         }
       ],
       "channel_scope": {
@@ -3320,10 +3320,11 @@
       "channels": [],
       "relations": [],
       "sources": [
+        "https://www.meti.go.jp/files/000006536.pdf",
         "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-11-20",
       "path": "entities/trends/b2b-ecommerce-expansion.md"
     },
     "trend/building-renovation-market-expansion": {
@@ -6103,32 +6104,32 @@
         "note": "「国内BtoC-ECの拡大」は、経済産業省の市場規模・EC化率の統計を要約するための記述的なラベル。消費者がこの語を自称することは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-11-19",
+        "recheck_by": "2027-02-19"
       },
       "evidence": [
         {
           "field": "kind",
-          "source": "https://www.meti.go.jp/press/2025/08/20250826005/20250826005.html",
+          "source": "https://www.meti.go.jp/press/2026/10/20261021001.html",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2024",
+          "as_of": "2025",
           "tense": "completed"
         },
         {
           "field": "stage",
-          "source": "https://www.meti.go.jp/press/2025/08/20250826005/20250826005.html",
+          "source": "https://www.meti.go.jp/press/2026/10/20261021001.html",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2024",
+          "as_of": "2025",
           "tense": "completed"
         },
         {
           "field": "time",
-          "source": "https://www.meti.go.jp/press/2025/08/20250826005/20250826005.html",
+          "source": "https://www.meti.go.jp/press/2026/10/20261021001.html",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2024",
+          "as_of": "2025",
           "tense": "completed"
         },
         {
@@ -6144,8 +6145,8 @@
         {
           "claim": "2025年の国内BtoC-EC市場規模が2024年の26.1兆円を下回らない",
           "by": "2026-12",
-          "resolved": null,
-          "outcome": null
+          "resolved": "2026-11-19",
+          "outcome": "hit"
         }
       ],
       "channel_scope": {
@@ -6155,12 +6156,14 @@
       "channels": [],
       "relations": [],
       "sources": [
+        "https://www.meti.go.jp/press/2026/10/20261021001.html",
+        "https://www.meti.go.jp/files/000006536.pdf",
         "https://www.meti.go.jp/press/2025/08/20250826005/20250826005.html",
         "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf",
         "https://ecnomikata.com/ecnews/52119/"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-11-19",
       "path": "entities/trends/japan-btoc-ec-expansion.md"
     },
     "trend/japanese-music-overseas-expansion": {
@@ -7908,8 +7911,8 @@
         "note": "業界・媒体側の呼称が一般化した型。視聴者側の自称は「TikTok見てる」のように媒体名で、形式名では呼ばない。named_by は特定できない（未確認）"
       },
       "freshness": {
-        "valid_as_of": "2026-08-10",
-        "recheck_by": "2027-02-10"
+        "valid_as_of": "2026-11-18",
+        "recheck_by": "2027-05-18"
       },
       "evidence": [
         {
@@ -7923,6 +7926,14 @@
         {
           "field": "stage",
           "source": "https://www.soumu.go.jp/iicp/research/results/media_usage-time.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2025-12",
+          "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.soumu.go.jp/main_content/001079082.xlsx",
           "certainty": "independent",
           "retrieved": "primary",
           "as_of": "2025-12",
@@ -7978,7 +7989,7 @@
         "https://www.cyberagent.co.jp/news/detail/id=33050"
       ],
       "status": "draft",
-      "updated": "2026-09-17",
+      "updated": "2026-11-18",
       "path": "entities/trends/short-video-mainstream.md"
     },
     "trend/single-person-household-expansion": {
