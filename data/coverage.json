@@ -100,7 +100,6 @@
     "trend/cosmetics-overseas-expansion",
     "trend/cross-border-ecommerce-expansion",
     "trend/foodservice-demand-recovery",
-    "trend/japan-btoc-ec-expansion",
     "trend/online-game-spending-protection",
     "trend/online-marketplace-transparency",
     "trend/reuse-c2c-market-expansion",
@@ -247,7 +246,7 @@
         "passed": true
       },
       "stale_ratio": {
-        "actual": 0.12307692307692308,
+        "actual": 0.1076923076923077,
         "operator": "<=",
         "threshold": 0.15,
         "passed": true
@@ -259,7 +258,7 @@
         "passed": true
       },
       "resolved_predictions": {
-        "actual": 9,
+        "actual": 10,
         "operator": ">=",
         "threshold": 5,
         "passed": true
@@ -284,9 +283,9 @@
     "primary_read_ratio": "1.00（下限 0.3・原典を実読した根拠を持つ trend）",
     "independent_ratio": "1.00（下限 0.5・independent / attested / measured の根拠を持つ trend）",
     "per_category_min": "12/12 カテゴリが 2件以上",
-    "stale_ratio": "0.12（上限 0.15・as_of=2026-11-20 時点）",
+    "stale_ratio": "0.11（上限 0.15・as_of=2026-11-20 時点）",
     "practice_linked": "60/61 の practice が responds_to を持つ（下限比率 0.5）",
-    "resolved_predictions": "9/5 件の予測が答え合わせ済み",
+    "resolved_predictions": "10/5 件の予測が答え合わせ済み",
     "forward_stated_ratio": "1.00（下限 1.0・第一節とpredictionsを持つtrend）",
     "intended_evidence_ratio": "0.92（下限 0.3・tense: intendedの根拠を持つtrend）"
   }

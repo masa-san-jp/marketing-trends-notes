@@ -18,11 +18,6 @@
     },
     {
       "kind": "stale",
-      "about": "trend/japan-btoc-ec-expansion",
-      "text": "国内BtoC-ECの拡大（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
-    },
-    {
-      "kind": "stale",
       "about": "trend/online-game-spending-protection",
       "text": "オンラインゲーム課金・未成年者保護の運用強化（growing）の再検証期限 2026-11-11 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
     },
