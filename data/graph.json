@@ -3046,8 +3046,8 @@
         "note": "「おすすめ表示・アルゴリズムへの不信感の高まり」は、消費者庁の設問「インターネット上では、あなた向けの情報が優先的に表示されたり、『おすすめ』が表示されたりします」への回答を要約する記述的なラベル。生活者がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -3118,7 +3118,7 @@
         "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_240614_16.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/algorithmic-trust-erosion.md"
     },
     "trend/anxiety-multiplication": {
@@ -3995,8 +3995,8 @@
         "note": "「クリエイター広告表示の可視化」は、規制と消費者調査で観測される変化を要約するための記述的なラベル。原資料の固有名称ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -4060,7 +4060,7 @@
         "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/creator-ad-disclosure.md"
     },
     "trend/creator-rights-compensation-transparency": {
@@ -4363,8 +4363,8 @@
         "note": "「デジタル利用からの距離を求める意識と実践のギャップ」は、消費者庁の設問「デジタルデトックスによってインターネットから離れることに関する、あなたの考えや行動」を要約する記述的なラベル。生活者がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -4426,7 +4426,7 @@
         "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/digital-disengagement-intention.md"
     },
     "trend/digital-salary-payment": {
@@ -4456,8 +4456,8 @@
         "note": "「賃金デジタル払いの制度化」は、厚生労働省が説明する制度と導入手続を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -4536,7 +4536,7 @@
         "https://www.mhlw.go.jp/content/11200000/001690304.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/digital-salary-payment.md"
     },
     "trend/digital-textbook-practical-adoption": {
@@ -4854,8 +4854,8 @@
         "note": "「不妊治療の保険アクセス拡大」は、厚生労働省の保険適用説明と診療報酬実績を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -4889,6 +4889,14 @@
           "retrieved": "summary",
           "as_of": "2026-09-15",
           "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mhlw.go.jp/content/001297075.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2023年度",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -4907,10 +4915,11 @@
       "relations": [],
       "sources": [
         "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/kodomo_kosodate/boshi-hoken/funin-01_00004.html",
-        "https://www.mhlw.go.jp/stf/shingi2/0000205879_00213.html"
+        "https://www.mhlw.go.jp/stf/shingi2/0000205879_00213.html",
+        "https://www.mhlw.go.jp/content/001297075.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/fertility-treatment-insurance-access.md"
     },
     "trend/food-ecommerce-expansion": {
@@ -5127,8 +5136,8 @@
         "note": "「外食・飲食サービス需要の回復」は、経済産業省のフード・ビジネス指数分析を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-03-02"
       },
       "evidence": [
         {
@@ -5170,6 +5179,14 @@
           "retrieved": "primary",
           "as_of": "2025",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.fuji-keizai.co.jp/press/detail.html?cid=26089&la=ja&la=en",
+          "certainty": "vendor",
+          "retrieved": "primary",
+          "as_of": "2026",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -5194,10 +5211,11 @@
       "relations": [],
       "sources": [
         "https://www.meti.go.jp/statistics/toppage/report/archive/kako/20250722_1.html",
-        "https://www.meti.go.jp/statistics/toppage/report/archive/kako/20260527_1.html"
+        "https://www.meti.go.jp/statistics/toppage/report/archive/kako/20260527_1.html",
+        "https://www.fuji-keizai.co.jp/press/detail.html?cid=26089&la=ja&la=en"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-12-02",
       "path": "entities/trends/foodservice-demand-recovery.md"
     },
     "trend/foodtech-alternative-protein": {
@@ -5227,8 +5245,8 @@
         "note": "「フードテックによる新たなたんぱく質源の事業化」は、農林水産省の官民協議会と委託事業の対象領域を要約する記述的なラベル。生活者がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -5286,6 +5304,22 @@
           "retrieved": "primary",
           "as_of": "2026-05-28",
           "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.maff.go.jp/j/shokusan/sosyutu/",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-11",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.caa.go.jp/policies/council/fssc/meeting_materials/review_meeting_004/046302.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-05-28",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -5309,10 +5343,12 @@
         "https://www.maff.go.jp/j/shokusan/sosyutu/backnumber.html",
         "https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part1/chap2/b1_c2_1_03.html",
         "https://food-tech.maff.go.jp/",
-        "https://www.caa.go.jp/notice/entry/046298/index.html"
+        "https://www.caa.go.jp/notice/entry/046298/index.html",
+        "https://www.caa.go.jp/policies/council/fssc/meeting_materials/review_meeting_004/046302.html",
+        "https://www.caa.go.jp/notice/entry/048145"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/foodtech-alternative-protein.md"
     },
     "trend/foreign-worker-employment-expansion": {
@@ -6194,8 +6230,8 @@
         "note": "「日本音楽の海外収入・売上の可視化」は、経済産業省の2024年調査結果を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -6272,7 +6308,7 @@
         "https://www.meti.go.jp/shingikai/mono_info_service/entertainment_creative/pdf/20260820_1.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/japanese-music-overseas-expansion.md"
     },
     "trend/live-entertainment-experience-expansion": {
@@ -6661,8 +6697,8 @@
         "note": "「オンラインモール取引透明化の制度化」は、取引条件の開示とモニタリング・レビューの進展を要約するKBラベルであり、利用事業者の自称ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-03-02"
       },
       "evidence": [
         {
@@ -6696,6 +6732,14 @@
           "retrieved": "primary",
           "as_of": "2026-06-12",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.meti.go.jp/policy/mono_info_service/digitalplatform/evaluation.html",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-12-02",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -6718,10 +6762,11 @@
         "https://www.meti.go.jp/press/2026/06/20260612004/20260612004.html",
         "https://www.meti.go.jp/policy/mono_info_service/digitalplatform/pdf/2025_hyouka1.pdf",
         "https://www.online-mall.meti.go.jp/",
-        "https://www.meti.go.jp/files/900016748.pdf"
+        "https://www.meti.go.jp/files/900016748.pdf",
+        "https://www.meti.go.jp/policy/mono_info_service/digitalplatform/evaluation.html"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-12-02",
       "path": "entities/trends/online-marketplace-transparency.md"
     },
     "trend/online-medical-consultation-adoption": {
@@ -6846,8 +6891,8 @@
         "note": "「オンラインニュースプラットフォーム依存の可視化」は、文化庁・公正取引委員会の実態調査の説明を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -6889,6 +6934,22 @@
           "retrieved": "primary",
           "as_of": "2026-04-20",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-08-31",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.pressnet.or.jp/statement/copyright/261030_16372.html",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-10-30",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -6916,10 +6977,12 @@
         "https://www.jftc.go.jp/houdou/pressrelease/cyosa/cyosa-platformer/index.html",
         "https://www.pressnet.or.jp/statement/broadcasting/231005_15169.html",
         "https://www.jftc.go.jp/houdou/teirei/2026/260708.html",
-        "https://www.pressnet.or.jp/statement/copyright/260420_16248.html"
+        "https://www.pressnet.or.jp/statement/copyright/260420_16248.html",
+        "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/",
+        "https://www.pressnet.or.jp/statement/copyright/261030_16372.html"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/online-news-platform-dependence.md"
     },
     "trend/outbound-travel-recovery": {
@@ -7318,8 +7381,8 @@
         "note": "「リカレント教育の社会実装」は、文部科学省の事業・調査研究・支援制度を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -7361,6 +7424,14 @@
           "retrieved": "primary",
           "as_of": "2026-07-31",
           "tense": "intended"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.mhlw.go.jp/stf/houdou/newpage_00233.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2025年度",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -7386,10 +7457,12 @@
       "sources": [
         "https://www.mext.go.jp/a_menu/ikusei/manabinaoshi/index.htm",
         "https://www.mext.go.jp/a_menu/ikusei/manabinaoshi/mext_00007.html",
-        "https://www.mhlw.go.jp/content/11801500/001728125.pdf"
+        "https://www.mhlw.go.jp/content/11801500/001728125.pdf",
+        "https://www.mhlw.go.jp/stf/houdou/newpage_00233.html",
+        "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/chousa/r1/index_00008.html"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/recurrent-education-institutionalization.md"
     },
     "trend/redelivery-reduction": {
@@ -7520,8 +7593,8 @@
         "note": "「リユース・CtoC市場の拡大」は、環境省の調査報告書が整理するCtoC-ECとリユース市場の数字を要約するための記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-03-02"
       },
       "evidence": [
         {
@@ -7563,6 +7636,14 @@
           "retrieved": "primary",
           "as_of": "2024",
           "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.meti.go.jp/files/000006536.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2025",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -7588,10 +7669,11 @@
       "sources": [
         "https://www.env.go.jp/recycle/circul/reuse/",
         "https://www.env.go.jp/content/000327691.pdf",
-        "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf"
+        "https://www.meti.go.jp/policy/it_policy/statistics/outlook/250826_kohyoshiryo.pdf",
+        "https://www.meti.go.jp/files/000006536.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-12-02",
       "path": "entities/trends/reuse-c2c-market-expansion.md"
     },
     "trend/school-generative-ai-governance": {
@@ -7820,8 +7902,8 @@
         "note": "「サービスECの拡大」は、経済産業省のBtoC-EC分野別市場規模を要約する記述的なラベルで、すべてのサービス需要を意味しない"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-03-02"
       },
       "evidence": [
         {
@@ -7882,7 +7964,7 @@
         "https://www.recruit.co.jp/newsroom/pressrelease/assets/20250403_travel_01.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-12-02",
       "path": "entities/trends/service-ecommerce-expansion.md"
     },
     "trend/short-video-mainstream": {
@@ -8385,8 +8467,8 @@
         "note": "「サステナブルファッションへの関心・循環行動」は、環境省の調査項目と衣類の循環フローを要約するための記述的なラベル。生活者がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-02",
+        "recheck_by": "2027-01-02"
       },
       "evidence": [
         {
@@ -8428,6 +8510,14 @@
           "retrieved": "primary",
           "as_of": "2026-03",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.env.go.jp/content/000416821.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2025",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -8454,10 +8544,13 @@
         "https://www.env.go.jp/policy/sustainable_fashion/about/",
         "https://www.env.go.jp/policy/sustainable_fashion/resources/",
         "https://www.env.go.jp/content/000389225.pdf",
-        "https://www.env.go.jp/press/press_03475.html"
+        "https://www.env.go.jp/press/press_03475.html",
+        "https://www.env.go.jp/policy/sustainable_fashion/goodpractice/materialflow_reiwa7.pdf",
+        "https://www.env.go.jp/recycle/recycling/fashion/page_00004.html",
+        "https://www.env.go.jp/content/000416821.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-02",
       "path": "entities/trends/sustainable-fashion-behavior.md"
     },
     "trend/telework-stabilization": {

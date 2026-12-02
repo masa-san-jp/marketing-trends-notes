@@ -22,14 +22,16 @@ naming:
   original_label: ニュースコンテンツのオンライン流通・利用増加
   note: "「オンラインニュースプラットフォーム依存の可視化」は、文化庁・公正取引委員会の実態調査の説明を要約する記述的なラベル"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/kihonseisaku/r04_03/", certainty: independent, retrieved: primary, as_of: "2023-03", tense: completed}
   - {field: stage, source: "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/kihonseisaku/r04_03/", certainty: independent, retrieved: primary, as_of: "2023-03", tense: completed}
   - {field: time, source: "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/kihonseisaku/r04_03/", certainty: independent, retrieved: primary, as_of: "2023-03", tense: completed}
   - {field: current-status, source: "https://www.jftc.go.jp/houdou/teirei/2026/260708.html", certainty: independent, retrieved: primary, as_of: "2026-07-08", tense: completed}
   - {field: current-status, source: "https://www.pressnet.or.jp/statement/copyright/260420_16248.html", certainty: attested, retrieved: primary, as_of: "2026-04-20", tense: intended}
+  - {field: current-status, source: "https://blog.google/products-and-platforms/products/search/new-controls-website-owners/", certainty: attested, retrieved: primary, as_of: "2026-08-31", tense: completed}
+  - {field: current-status, source: "https://www.pressnet.or.jp/statement/copyright/261030_16372.html", certainty: attested, retrieved: primary, as_of: "2026-10-30", tense: intended}
 predictions:
   - {claim: "次回の公正取引委員会または文化庁の実態調査で、ニュースポータル・検索・媒体サイトの利用経路と取引条件が再整理される", by: "2028-12", resolved: null, outcome: null}
   - {claim: "日本新聞協会が2026年4月20日の声明で求めた「AI検索サービスでのコンテンツ利用における権利者許諾の原則化」「オプトアウトの仕組みの早期導入」について、2027年末までに国・Googleいずれかから制度的対応が公表される", by: "2027-12", resolved: null, outcome: null}
@@ -45,8 +47,10 @@ sources:
   - https://www.pressnet.or.jp/statement/broadcasting/231005_15169.html
   - https://www.jftc.go.jp/houdou/teirei/2026/260708.html
   - https://www.pressnet.or.jp/statement/copyright/260420_16248.html
+  - https://blog.google/products-and-platforms/products/search/new-controls-website-owners/
+  - https://www.pressnet.or.jp/statement/copyright/261030_16372.html
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # オンラインニュースプラットフォーム依存の可視化
@@ -78,6 +82,10 @@ Googleに求めている。
 
 同じ2026年7月8日の事務総長定例会見記録によれば、事業者アンケート（約370社、回答期限7月29日）と並行して、ニュースポータルや生成AIサービスなどでのニュース閲覧行動を尋ねる消費者アンケート（インターネット調査、回答数2,000を想定）も同日に開始された。結果の取りまとめ時期は「今の段階では未定」とされている。
 
+2026年12月2日、Googleの発表「New opportunities, control and insights for website owners」（2026年6月3日公開、8月31日更新）を実読した。Search Console に、サイトを生成AI検索機能（AI Overviews、AI Mode、Discover の AI Overviews）に表示させ回答の根拠に使わせるかを選ぶトグルを設け、オプトアウトしたサイトはこれらの機能からのトラフィックやインプレッションを受け取らないとしている。当初は英国の一部サイト管理者を対象にテストを始め、脚注で「As of August 31, 2026, we've rolled out these features to all websites worldwide.」と全世界のサイトへの展開を記している。日本を個別に挙げた記述は無い。これはGoogle自身による自社機能の説明（`attested`）であり、オプトアウトの利用状況や、ニュース事業者への送客・対価への影響を示す数字ではない。
+
+同日、日本新聞協会「AIの社会実装において、障害となる又は不十分な効果をもたらす規制・制度について」（2026年10月30日）も実読した。協会は「権利者の意思が尊重されず無断利用が行われている」「契約締結や対価還元もほとんど進んでいない」とし、拒否の意思表示の実効性にも課題があるとして、内閣府のプリンシプル・コードの着実な実施と、必要に応じた制度整備を求めている。本文に「AI検索」やGoogleの名前は無く、上記のGoogleの全世界展開をどう評価しているかは書かれていない。
+
 ## kind と stage の判定
 
 **kind: demand-shift とした。** 変化の中心は消費者がニュースを読む経路であり、特定プラットフォームの機能ローンチや広告主の支出額ではない。
@@ -100,6 +108,7 @@ Googleに求めている。
 
 ## 未着手
 
+- 2026-12-02 再確認: 文化庁 https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/kihonseisaku/r04_03/（読めた。2023年3月17日の基本政策小委員会第3回で、公正取引委員会の発表者が紙媒体の利用減少とニュースポータル等の利用増加を述べた記述は原文どおり）、公正取引委員会 https://www.jftc.go.jp/houdou/teirei/2026/260708.html（読めた。令和7年12月からのフォローアップ調査、約370社、事業者アンケート回答期限7月29日、消費者アンケート回答数2,000想定、取りまとめ時期「今の段階では未定」は原文どおり）、同 https://www.jftc.go.jp/houdou/teirei/2026/ （読めた。会見記録一覧の最新は2026年10月21日付で、7月8日以降にニュースコンテンツ配信分野の議題は無い）、同 https://www.jftc.go.jp/houdou/pressrelease/cyosa/cyosa-platformer/2026/index.html（読めた。2026年の掲載は4月16日の生成AI実態調査報告書ver.2.0のみで、フォローアップ調査結果の公表は無い）、日本新聞協会 https://www.pressnet.or.jp/statement/copyright/260420_16248.html（読めた。許諾原則・制度整備・オプトアウトの記述は原文どおり。ただし原文の表記は「優越的な地位の濫用」）、同 https://www.pressnet.or.jp/statement/broadcasting/231005_15169.html（読めた。公取委報告書の公表日2023年9月21日）、同 https://www.pressnet.or.jp/statement/ai/ （読めた。4月20日の声明以降に2026年10月30日付の見解が追加）と https://www.pressnet.or.jp/statement/copyright/261030_16372.html（読めた）、Google https://blog.google/products-and-platforms/products/search/new-controls-website-owners/（読めた。生成AI検索のオプトアウト用トグルを2026年8月31日時点で全世界のサイトへ展開）と https://developers.google.com/search/docs/fundamentals/gen-ai-controls（読めた。最終更新2026-11-24、提供国の記載は無い）。フォローアップ調査の結果（利用経路別シェア・対価水準）は引き続き未公表で、ニュース利用経路の新しい数字は無い。Googleの全世界展開は2件目の予測（国・Googleいずれかによる制度的対応）のオプトアウト部分に当たる可能性があるが、日本を個別に挙げた記述が無く、新聞協会がこれを求めた対応と認めたかも原文で確認できないため、答え合わせはしていない（未確認）。10月22日行で未読としたGoogle自身の発表原文はこれで読めた
 - 2026年10月22日に公正取引委員会の事務総長定例会見記録一覧（令和8年、10月14日付まで）、2026年7月8日付の会見記録、日本新聞協会の声明・見解一覧を再確認した。7月8日の会見でフォローアップ調査の消費者アンケート（回答数2,000想定）も開始されたことを足元の根拠に追記した。7月8日以降の会見記録にニュースコンテンツ配信分野の調査結果の公表は無く、フォローアップ調査の結果（利用経路別シェア・対価水準の更新値）は引き続き未公表。新聞協会の声明一覧にも2026年4月20日の声明以降、AI検索に関する新しい声明は無かった。数字が動いていないため stage は emerging のまま据え置く
 - 2026年10月22日、GoogleがSearch Consoleに生成AI検索（AIによる概要・AIモード）への自サイトのコンテンツ表示を拒否する設定を追加し、まず英国の一部サイト管理者を対象にテストすると2026年6月3日（米国時間）に発表したことを、PC Watchの記事（https://pc.watch.impress.co.jp/docs/news/2114422.html 、2026年6月4日）で確認した。Google自身の発表原文は開いていない。記事に日本での提供時期の記載は無く、新聞協会が求めた日本でのオプトアウト導入にあたるかは**未確認**のため、2件目の予測は答え合わせしない
 - 2026年9月15日に再確認し、前回「結果公表は未確認」とした記述を訂正した。公正取引委員会の実態調査報告書は2023年9月に公表済みで、2026年7月8日には約370社を対象にAI検索サービスの影響も含むフォローアップ調査の実施が明らかになっている。フォローアップ調査自体の結果（利用経路別シェア・対価水準の更新値）はまだ公表されていない

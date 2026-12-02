@@ -22,8 +22,8 @@ naming:
   original_label: フードテック
   note: "「フードテックによる新たなたんぱく質源の事業化」は、農林水産省の官民協議会と委託事業の対象領域を要約する記述的なラベル。生活者がこの複合語を自称するかは確認していない"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://food-tech.maff.go.jp/about/", certainty: attested, retrieved: primary, as_of: "2026-08-11", tense: completed}
   - {field: stage, source: "https://www.maff.go.jp/j/shokusan/sosyutu/", certainty: attested, retrieved: primary, as_of: "2026-06-24", tense: completed}
@@ -32,6 +32,8 @@ evidence:
   - {field: current-status, source: "https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part1/chap2/b1_c2_1_03.html", certainty: independent, retrieved: primary, as_of: "2020-12", tense: intended}
   - {field: current-status, source: "https://www.maff.go.jp/j/shokusan/sosyutu/", certainty: attested, retrieved: primary, as_of: "2026-10-22", tense: completed}
   - {field: current-status, source: "https://www.caa.go.jp/notice/entry/046298/index.html", certainty: independent, retrieved: primary, as_of: "2026-05-28", tense: completed}
+  - {field: current-status, source: "https://www.maff.go.jp/j/shokusan/sosyutu/", certainty: attested, retrieved: primary, as_of: "2026-11", tense: completed}
+  - {field: current-status, source: "https://www.caa.go.jp/policies/council/fssc/meeting_materials/review_meeting_004/046302.html", certainty: independent, retrieved: primary, as_of: "2026-05-28", tense: completed}
 predictions:
   - {claim: "農林水産省または同等の独立調査が代替肉の食用意向を再計測した場合、「積極的に食べたい」「少しは食べたい」の合計が令和2年度調査の55.6%を大きく下回らない", by: "2029-12", resolved: null, outcome: null}
 channel_scope:
@@ -49,8 +51,10 @@ sources:
   - https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part1/chap2/b1_c2_1_03.html
   - https://food-tech.maff.go.jp/
   - https://www.caa.go.jp/notice/entry/046298/index.html
+  - https://www.caa.go.jp/policies/council/fssc/meeting_materials/review_meeting_004/046302.html
+  - https://www.caa.go.jp/notice/entry/048145
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # フードテックによる新たなたんぱく質源の事業化
@@ -83,6 +87,14 @@ updated: 2026-10-22
 2026年6月時点で約1,900人が参加する枠組みとして更新されている。これは新たなたんぱく質源の販売実績ではないが、
 事業化・安全性・受容性を扱う官民の検討基盤が継続していることを示す。
 
+2026年12月2日、農林水産省のフードテックページ（https://www.maff.go.jp/j/shokusan/sosyutu/ ）を実読した。フードテック官民協議会は
+「約2,500人が参加しています（令和8年11月現在）」と記載が更新されており、令和8年6月時点の約1,900人から増えている。同ページには
+令和8年度第2回総会（第18回、2026年10月19日）のアーカイブ動画・資料の公開も載っている。消費者庁の食品衛生基準審議会新開発食品調査部会は、
+2026年5月28日の令和8年度第2回会合（https://www.caa.go.jp/policies/council/fssc/meeting_materials/review_meeting_004/046302.html ）で
+細胞培養食品（仮称）を議題に、消費者団体等4団体の提供資料と「細胞培養技術により製造される食品に係る安全性の確保に係るガイドライン(案)」を
+配布しており、令和8年度第5回会合（2026年12月4日開催予定、https://www.caa.go.jp/notice/entry/048145 ）でも同じ食品を議題に挙げている。
+ガイドラインが確定したかは未確認である。
+
 ## kind と stage の判定
 
 **kind: tech-enabled とした。** 植物性食品、細胞性食品、精密発酵など、従来と異なる生産・加工技術が、たんぱく質源の選択肢や製造方法を広げる変化を
@@ -109,6 +121,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026-12-02 再確認: 農林水産省 https://www.maff.go.jp/j/shokusan/sosyutu/ （読めた）で協議会参加者が「約2,500人（令和8年11月現在）」に更新されていることを新たに記録（10-22 時点の約1,900人・令和8年6月現在から増加）。同ページの令和8年度ビジネスコンテスト（募集2026年9月14日〜11月13日、本選2027年2月10日）、冷凍技術の国際標準化タスクフォース第1回（2026年9月14日）、第2回総会（2026年10月19日）は原文どおり。https://food-tech.maff.go.jp/about/ （読めた）で2020年10月設立と作業部会12件（令和8年6月時点、細胞農業・Plant Based Food普及推進・発酵菌食品などを含む）を確認。https://food-tech.maff.go.jp/ （読めた）は2026年10〜11月のお知らせが会員向けPDFのみで内容は未確認。食育白書 https://www.maff.go.jp/j/syokuiku/wpaper/r3/r3_h/book/part1/chap2/b1_c2_1_03.html （読めた）の2020年12月調査、代替肉55.6％・特殊冷凍技術64.0％は原文どおり。消費者庁 https://www.caa.go.jp/notice/entry/046298/index.html （読めた）の2026年5月28日の議題は原文どおりで、同会合の資料ページ https://www.caa.go.jp/policies/council/fssc/meeting_materials/review_meeting_004/046302.html （読めた）で安全性確保ガイドライン(案)の配布を、https://www.caa.go.jp/notice/entry/048145 （読めた）で2026年12月4日の第5回会合が同じ議題であることを確認した。ガイドラインの確定・公表、代替たんぱく質の販売量・継続購入率、2020年以降の新しい消費者意向調査は今回も未確認。stage は emerging のまま
 - 2026年10月22日に農林水産省のフードテックページ（https://www.maff.go.jp/j/shokusan/sosyutu/）、フードテック官民協議会のサイト（https://food-tech.maff.go.jp/ 、/about/）を再確認した。参加者は約1,900人（令和8年6月現在）のまま変化なし。新たに確認できたのは、令和8年度第2回総会／提案・報告会（2026年10月19日）の参加者募集、令和8年度「未来を創る！フードテックビジネスコンテスト」（募集期間2026年9月14日〜11月13日、本選2027年2月10日）、日本成長戦略で「新規食品」をフードテックの推進領域の一つと位置付けたうえで設けられた「新規食品の規制等対応に関する事業相談窓口」、冷凍技術の国際標準化タスクフォース（第1回2026年9月14日）である。消費者庁の食品衛生基準審議会新開発食品調査部会は2026年5月28日にも細胞培養食品（仮称）を議題に開かれていた（https://www.caa.go.jp/notice/entry/046298/index.html）が、ガイドラインや規制枠組みが決定したかは確認できなかった。いずれも事業化・制度検討の継続を示すもので、代替たんぱく質の販売量・継続購入率や2020年以降の新しい消費者意向調査は今回も見つからず、stage は emerging のまま
 - 2026年9月20日、令和2年度食育白書のフードテック意向調査を実読し、見出している未来として本文に昇格させた。2020年調査から更新された同種の消費者意向調査は今回も見つけられていない
 - 2026年9月15日に再確認。フードテック官民協議会の総会・参加人数（約1,900人）に更新なし。令和8年度「フードテックビジネス実証事業」の公募開始と、令和7年度「フードテックビジネスコンテスト」（代替たんぱく質活用等がテーマ）の実施を確認したが、事業化支援の継続を示すのみで、代替たんぱく質・細胞性食品の具体的な上市事例や新規消費者調査は確認できなかった

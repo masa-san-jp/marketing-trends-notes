@@ -22,8 +22,8 @@ naming:
   original_label: null
   note: "「クリエイター広告表示の可視化」は、規制と消費者調査で観測される変化を要約するための記述的なラベル。原資料の固有名称ではない"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/", certainty: attested, retrieved: primary, as_of: "2023-10-01", tense: completed}
   - {field: stage, source: "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_240614_15.pdf", certainty: independent, retrieved: primary, as_of: "2023-11", tense: completed}
@@ -45,7 +45,7 @@ sources:
   - https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_240614_15.pdf
   - https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # クリエイター広告表示の可視化
@@ -69,6 +69,8 @@ updated: 2026-10-22
 高めることまでは言えない。
 
 同庁の令和7年度「消費者意識基本調査」（2025年11月10日〜26日調査、全国の満15歳以上から層化2段無作為抽出した10,000人、有効回収5,473人）（https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf）は、「有名人やインフルエンサーなどの第三者が発信する情報」の節を設けたが、令和5年度の「PR」「広告」表示を見た経験の設問は繰り返していない。代わりに情報の信頼度を尋ね、有名人やインフルエンサーによる投稿やレビュー記事を「信頼している」は20.3％、「信頼していない」は64.6％で、一般人によるレビューやクチコミ（40.9％）、販売事業者自身が発信する情報（35.4％）より信頼が低かった。インフルエンサーの投稿を見て購入・申込みをしてトラブルにあった人は0.5％で、その29人のうち「事業者から依頼されてPRしていることが示されておらず、正当なレビューと信じてしまった」は24.1％だった（母数が29人と小さい）。令和5年度調査はインターネット利用者が母数で、設問も違うため、両年の数字を経年変化として並べない。
+
+2026年12月2日、令和7年度「消費者意識基本調査」の「2 調査結果の概要」（https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf）を実読した。問16（2）で有名人やインフルエンサーによる投稿やレビュー記事を見てトラブルにあったことが「ない」は96.3％（「ある」0.5％）、一般人によるレビューやクチコミでは「ある」1.5％・「ない」94.0％だった。問16（3）のトラブル内容（複数回答）では、有名人やインフルエンサーの投稿・記事でトラブルにあった人の「事実より著しく良いように見せるなどの誇大な表示・広告があった」が69.0％で最も多く、「事実と異なる（または虚偽の）説明や表示があった」が27.6％だった（一般人のレビュー・クチコミでは50.6％・38.6％）。この確認では同節の母数（n）と、PR表示が示されていなかったことを理由とする選択肢の値を本文から読み取れておらず、**未確認**のまま残る。
 
 ## kind と stage の判定
 
@@ -102,6 +104,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026-12-02 再確認: 消費者庁 https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/ （読めた。2023年10月1日施行、インフルエンサー等の第三者に依頼・指示する広告も含み、規制対象は広告主で第三者は対象外、と原文どおり）、調査一覧 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/ （読めた。最新は令和7年度のまま、令和8年度は未掲載）、令和5年度概要 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_240614_15.pdf （読めた。43.7％・母数4,439人、63.0％・母数1,941人は原文どおり。ただし同PDF本文から調査時期の明記は読み取れなかった）、令和7年度概要 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf （読めた。信頼している20.3％・信頼していない64.6％・一般人のレビュー40.9％・販売事業者35.4％・トラブル経験0.5％は原文どおり。新たに問16（2）「ない」96.3％、問16（3）誇大表示69.0％・虚偽説明27.6％を記録）、令和7年度調査の概要 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_14.pdf （読めた。2025年11月10日〜26日、標本10,000人、層化2段無作為抽出、有効回収5,473人（54.7％）は原文どおり）。本文の「トラブルにあった29人」「PR表示が示されておらず正当なレビューと信じた24.1％」は令和7年度の概要PDFと集計表PDF（…_260612_17.pdf、取得できた範囲は問4途中まで）からは読み取れず**未確認**（図表内の値の可能性）。執行状況 https://www.caa.go.jp/notice/enforcement/ （読めた。2026年度の景品表示法措置命令8件が並ぶが、見出しからはステマ告示に基づくものかを判別できず、措置命令件数は**未確認**のまま）
 - 2026年10月22日に消費者庁のステマ規制の案内ページ、パンフレット（jp_2026_012.html）、消費者意識基本調査の一覧ページを再確認した。ステマ規制の説明は継続して掲載されている。一覧には令和6年度（2024年11月調査）と令和7年度（2025年11月調査）の報告書が掲載されており、両方の「調査結果の概要」と調査票を開いた。令和6年度にはインフルエンサー投稿に関する設問が見当たらず、令和7年度は情報の信頼度とトラブル経験を尋ねる設問に変わっていたため、令和5年度の基準値（表示を見た経験43.7％、明示する投稿者を信頼63.0％）を同じ設問で更新する数字は無い。令和7年度の結果を足元の根拠と evidence に追記した。規制施行後の措置命令の件数は消費者庁の一覧で確かめておらず**未確認**。数字は同じ設問で動いておらず、規制後の実務変化の経年値もまだ揃わないため、stage は emerging のまま据え置く
 - 2026年9月17日、消費者・広告主・業界団体の「今後の広告表示への意向」を測る独立調査を探したが見つからなかった（**未確認**の理由）。JIAAの2026年4月ガイドライン改定は確認したが、業界団体の完了済み対応で意向調査ではない
 - 2026年9月14日に消費者庁の現行案内を再確認した。ステマ規制の説明は継続して掲載されているが、同じ設問による新しい独立調査は確認できず、2023年調査の基準値を維持する

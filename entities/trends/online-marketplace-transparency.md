@@ -22,13 +22,14 @@ naming:
   original_label: オンラインモール取引透明化法の運用
   note: "「オンラインモール取引透明化の制度化」は、取引条件の開示とモニタリング・レビューの進展を要約するKBラベルであり、利用事業者の自称ではない"
 freshness:
-  valid_as_of: "2026-08-11"
-  recheck_by: "2026-11-11"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-03-02"
 evidence:
   - {field: kind, source: "https://www.online-mall.meti.go.jp/", certainty: attested, retrieved: primary, as_of: "2026-08-11", tense: completed}
   - {field: time, source: "https://www.meti.go.jp/press/2025/12/20251217001/20251217001.html", certainty: attested, retrieved: summary, as_of: "2025-12-17", tense: completed}
   - {field: stage, source: "https://www.meti.go.jp/press/2026/06/20260612004/20260612004.html", certainty: attested, retrieved: summary, as_of: "2026-06-12", tense: completed}
   - {field: current-status, source: "https://www.meti.go.jp/press/2026/06/20260612004/20260612004.html", certainty: attested, retrieved: primary, as_of: "2026-06-12", tense: intended}
+  - {field: current-status, source: "https://www.meti.go.jp/policy/mono_info_service/digitalplatform/evaluation.html", certainty: attested, retrieved: primary, as_of: "2026-12-02", tense: completed}
 predictions:
   - {claim: "2027年度に、eBay Japan・Qoo10が経済産業省の総合物販オンラインモール分野モニタリング・レビューの対象として初めて評価される", by: "2028-06", resolved: null, outcome: null}
 channel_scope:
@@ -45,8 +46,9 @@ sources:
   - https://www.meti.go.jp/policy/mono_info_service/digitalplatform/pdf/2025_hyouka1.pdf
   - https://www.online-mall.meti.go.jp/
   - https://www.meti.go.jp/files/900016748.pdf
+  - https://www.meti.go.jp/policy/mono_info_service/digitalplatform/evaluation.html
 status: verified
-updated: 2026-11-17
+updated: 2026-12-02
 ---
 
 # オンラインモール取引透明化の制度化
@@ -84,6 +86,8 @@ eBay Japanも規制対象に指定され、2027年度以降の報告書提出と
 運営判断を説明可能にし、苦情・相談や評価を通じて改善することが制度上の継続課題になった変化である。透明化の仕組みが整備されたことと、
 出店者の交渉力や消費者の購買体験が実際に改善したことは分けて扱う。
 
+2026年12月2日、経済産業省の2026年6月12日のプレスリリース（https://www.meti.go.jp/press/2026/06/20260612004/20260612004.html ）、2025年12月17日のプレスリリース（https://www.meti.go.jp/press/2025/12/20251217001/20251217001.html ）、提供者一覧ページ（https://www.meti.go.jp/policy/mono_info_service/digitalplatform/provider.html ）、評価ページ（https://www.meti.go.jp/policy/mono_info_service/digitalplatform/evaluation.html ）を実読した。2026年6月12日に指定されたのはeBay Japan合同会社1社で、「規制対象となる事業の内容」欄の記載が「Qoo10（キューテン）」である（上の「eBay JapanとQoo10を指定」は、法人eBay Japan合同会社と、その事業Qoo10を並べた書き方で、指定は1社）。提供者一覧ページは総合物販オンラインモールの運営事業者として、アマゾンジャパン合同会社（Amazon.co.jp）、楽天グループ株式会社（楽天市場）、LINEヤフー株式会社（Yahoo!ショッピング）、eBay Japan合同会社（Qoo10）の4社を挙げている。2025年12月17日の評価は総合物販オンラインモール分野で4回目で、「本評価を踏まえた運営改善が図られていない場合には、透明化法に基づく勧告等の措置を検討します」と記している。評価ページの公表履歴は令和4年12月22日、令和6年2月2日、令和7年2月14日、令和7年12月17日の4回で、2026年12月2日時点で2026年度の評価はまだ掲載されていない。
+
 ## kind と stage の判定
 
 **kind: regulation-driven とした。** 対象事業者に取引条件の開示、手続・体制の整備、自己評価を含む報告、モニタリング・レビューが求められ、
@@ -111,6 +115,7 @@ eBay Japanも規制対象に指定され、2027年度以降の報告書提出と
 
 ## 未着手
 
+- 2026-12-02 再確認: 経済産業省 https://www.meti.go.jp/press/2026/06/20260612004/20260612004.html（読めた。指定はeBay Japan合同会社1社、事業内容欄「Qoo10（キューテン）」、2027年度以降の自己評価付き報告書提出とモニタリング・レビューの文言は原文どおり。11-17に残った「指定は1社か」の読みはこれで確定）、https://www.meti.go.jp/press/2025/12/20251217001/20251217001.html（読めた。オンラインモール分野4回目、対象はアマゾンジャパン・楽天グループ・LINEヤフー、勧告等の文言は原文どおり）、https://www.meti.go.jp/policy/mono_info_service/digitalplatform/provider.html（読めた。オンラインモール4社にeBay Japan合同会社（Qoo10）を含む。開示・体制整備・毎年度の自己評価付き報告書・自主的かつ積極的な運営改善の記述あり）、https://www.meti.go.jp/policy/mono_info_service/digitalplatform/pdf/2025_hyouka1.pdf（読めた。2025年12月17日付・4回目・3社を確認）、https://www.meti.go.jp/files/900016748.pdf（読めた。2024年12月13日付の2024年度評価（案）。ただし取得できた範囲は第2章2-1節の一部で、「期待する取組み」の一覧は含まれず）、https://www.online-mall.meti.go.jp/（読めた。相談対象はAmazon.co.jp・楽天市場・Yahoo!ショッピング・Qoo10、2026年11月11日の4モール登壇セミナーの告知を再確認）、https://www.meti.go.jp/policy/mono_info_service/digitalplatform/evaluation.html（読めた。評価の公表は令和7年12月17日が最新で、2026年度評価は未掲載）。新しい数字はない。未確認のまま残ること: 見出している未来の「期待する取組み」として開示範囲の拡充・異議申立て対応の明確化・検索順位の決定基準の説明を繰り返し示したという記述（2025_hyouka1.pdf・900016748.pdf とも取得できた範囲にその一覧が無かった）、2026年度（5回目）のモニタリング会合意見とりまとめと評価本体の内容、2026年6月公表の2025年度利用事業者アンケート結果（https://www.meti.go.jp/shingikai/mono_info_service/digital_platform_monitoring/pdf/2026_001_s03_01.pdf はクライアントエラーで読めず）
 - 2026年9月17日、経済産業省のeBay Japan・Qoo10指定プレスリリースと2024年度評価報告書（案）を実読して見出している未来を追記した。出店事業者自身の将来期待を独立に測った意識調査は今回見つけられていない
 - 2026年11月17日の再確認（valid_as_ofは据え置き）。経済産業省ドメインは直接取得が403・チャレンジ応答（202）で、Wayback Machine経由で2026年6月12日のプレスリリース（20260612004）を読んだ。本文は「eBay Japan合同会社を…規制対象事業者として指定しました」「2027年度以降は、毎年度、実施した措置について、自己評価を付した報告書を提出することが義務付けられるほか…モニタリング・レビューの対象となります」と記し、指定事業者の表では「eBay Japan合同会社」の隣の「（参考）規制対象となる事業の内容」欄に「Qoo10（キューテン）」とある。したがって指定されたのはeBay Japan合同会社1社で、Qoo10はその社が提供する事業名と読める（上の「eBay JapanとQoo10を指定」という書き方、およびpredictionsの「eBay Japan・Qoo10」は、この読みで要再確認。表の列構造はテキスト抽出のため推測を含む）
 - 2026年11月17日、相談窓口サイト online-mall.meti.go.jp を開き、2026年11月11日14:00〜15:00にオンラインで透明化法セミナー（経済産業省担当者と、Amazon Japan・楽天グループ・LINEヤフー・eBay Japanの4モールが自主的取組を説明）が告知されていることを確認した。同サイトは相談対象のモールとしてAmazon・楽天・Yahoo!ショッピング・Qoo10を挙げている

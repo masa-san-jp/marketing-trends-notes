@@ -22,8 +22,8 @@ naming:
   original_label: デジタルデトックスに関する意識
   note: "「デジタル利用からの距離を求める意識と実践のギャップ」は、消費者庁の設問「デジタルデトックスによってインターネットから離れることに関する、あなたの考えや行動」を要約する記述的なラベル。生活者がこの複合語を自称するかは確認していない"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf", certainty: independent, retrieved: primary, as_of: "2025-11", tense: intended}
   - {field: stage, source: "https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf", certainty: independent, retrieved: primary, as_of: "2025-11", tense: intended}
@@ -46,7 +46,7 @@ sources:
   - https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_14.pdf
   - https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # デジタル利用からの距離を求める意識と実践のギャップ
@@ -107,6 +107,7 @@ SNSを使いすぎていると感じることがある」は56.3%だった。一
 
 ## 未着手
 
+- 2026-12-02 再確認: 消費者庁 調査一覧 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/ （読めた。最新は令和7年度のまま、令和8年度は未掲載）、「2 調査結果の概要」 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_15.pdf （読めた。平日にインターネットを利用する4,230人、「心身の健康に良いと思う」71.2％、「使いすぎていると感じることがある」56.3％、「意識的に…離れる時間をつくるようにしている」に当てはまらない69.7％はいずれも原文どおり）、「1 調査の概要」 https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_260612_14.pdf （読めた。2025年11月10日〜26日、全国の満15歳以上10,000人、層化2段無作為抽出、有効回収5,473人（54.7％）、郵送配布・郵送回収（WEB回答併用））。新しい数字は無し。令和4年度以前の調査票は今回も開いておらず、同一設問の経年比較は**未確認**のまま。stage は emerging のまま
 - 2026年10月22日に消費者庁の調査ページ（https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/）と「2 調査結果の概要」PDFを再確認した。
   最新は引き続き令和7年度（令和7年11月調査）で、令和8年度の結果は未公表。4,230人・71.2%・56.3%・
   69.7% はいずれも前回確認時と同じ値だった。経年比較のため令和6年度（https://www.caa.go.jp/policies/policy/consumer_research/research_report/survey_002/assets/consumer_research_cms201_250613_16.pdf）・

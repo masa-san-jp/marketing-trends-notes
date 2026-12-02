@@ -22,8 +22,8 @@ naming:
   original_label: 資金移動業者口座への賃金支払い
   note: "「賃金デジタル払いの制度化」は、厚生労働省が説明する制度と導入手続を要約する記述的なラベル"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/newpage_55437.html", certainty: independent, retrieved: primary, as_of: "2024-08", tense: completed}
   - {field: stage, source: "https://www.mhlw.go.jp/content/11200000/001478565.pdf", certainty: independent, retrieved: primary, as_of: "2025-03-31", tense: completed}
@@ -46,7 +46,7 @@ sources:
   - https://www.mhlw.go.jp/content/11200000/001478565.pdf
   - https://www.mhlw.go.jp/content/11200000/001690304.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # 賃金デジタル払いの制度化
@@ -63,6 +63,8 @@ updated: 2026-10-22
 別の数字である。既存の足元の根拠にある指定資金移動業者数の減少（83社→4社）に加え、労働者側の
 「今後利用したい」も13.8%にとどまっており、供給側・需要側の双方でまだ利用が広がっていない
 段階にあることを示している。
+
+2026年12月2日、同報告書（https://www.mhlw.go.jp/content/11200000/001690304.pdf）を実読した。労働者調査の実施期間は2026年1月22日〜27日、報告書は令和8年3月（作成はMMDLabo株式会社）である。
 
 ## 足元の根拠（完了した事実）
 
@@ -92,6 +94,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026-12-02 再確認: 厚生労働省 指定資金移動業者一覧 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03_00028.html （読めた。「令和８年７月１日現在」のまま、指定4社（PayPay、リクルートMUFGビジネス、楽天Edy、auフィナンシャルサービス）、指定申請累計4・審査中0は原文どおり。調査研究等の欄は令和6年度・令和7年度のニーズ調査のみ）、ニーズ調査報告書 https://www.mhlw.go.jp/content/11200000/001690304.pdf （読めた。n=10,000、既に利用1.5％・今後利用したい13.8％・利用したくない42.4％・どちらとも言えない42.3％、制度内容を理解している層の今後利用したい28.5％は原文どおり。新たに調査期間2026年1月22日〜27日を記録）、資料 https://www.mhlw.go.jp/content/11200000/001478565.pdf （読めた。「83事業者全て（2025年３月31日時点）」は原文どおりだが、これは資金決済法等で全資金移動業者に課される規制（1階部分）の対象数で、厚生労働大臣の指定業者数ではない。同資料に指定業者数の記載は無い）、制度案内 https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/newpage_55437.html （読めた。導入6手順、強制の禁止、銀行口座・証券総合口座等の併示は原文どおり。施行日とページ更新日は同ページに記載なし）。導入企業数・個別同意率・利用額は**未確認**のまま。stage は emerging のまま
 - 2026年10月22日に指定資金移動業者一覧・審査状況（03_00028.html）を再確認した。一覧は「令和8年7月1日現在」のまま更新されておらず、指定業者数は4社（PayPay、リクルートMUFGビジネス、楽天Edy、auフィナンシャルサービス）で変化なし。同日現在の指定申請があった資金移動業者数（累計）は4、審査中の資金移動業者数は0で、5社目の指定につながる審査中案件は掲載されていない。同ページの調査研究等の欄も令和6年度・令和7年度のニーズ調査報告書のみで、後継調査は確認できなかった。stage は emerging のまま
 - 2026年9月21日、厚生労働省委託「令和7年度賃金のデジタル払いに関するニーズ調査」（001690304.pdf）を実読し、労働者の利用意向（今後利用したい13.8%等）を見出している未来として追記した
 - 2026年9月15日に指定資金移動業者一覧を再確認した。指定業者数は4社（PayPay、リクルートMUFGビジネス、楽天Edy、auフィナンシャルサービス）のまま変化なし。5社目の新規指定情報も確認できなかった

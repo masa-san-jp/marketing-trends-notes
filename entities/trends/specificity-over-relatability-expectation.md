@@ -99,6 +99,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026-12-02 再確認: 主要出典 https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking は2回とも取得できず（client_error）、トレンド2の文言・最終更新日は今回読めていない（未確認）。このため freshness と updated は変えない。同じ発行元の https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in は読めた。ページに発行日・著者の明記は無く（末尾に Dr. Rebecca Swift の紹介のみ）、トレンド2（authenticity）について「Craft is no longer just an aesthetic choice. It's a credibility cue.」「Specificity and ritual over simple local casting」「Imperfections and messy compositions help create a more human, credible feel」と書き、APACでは本物らしさが個人の自己表現より家族・共同体に根ざすことが多いとしている。調査への言及は「A new global survey confirms consumer attitudes are consistent across markets」の1文だけで、調査名・n・時期は書かれておらず数字の裏づけにならない（vendor・未確認）。2027年版レポートは公式ドメインの検索で見つからず、predictions は未判定
 - 2026年10月22日にゲッティイメージズのレポート（https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking）を再確認した。最終更新日の表示が
   2026年9月14日から2026年10月20日に変わっていたが、トレンド2の本文と「真正性に関する重要な洞察」
   3項目（個性の表現、自然なインクルージョン、若い世代の複雑さへの選好）は前回確認時と同じ文言で、

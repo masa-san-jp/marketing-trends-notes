@@ -22,14 +22,15 @@ naming:
   original_label: サステナブルファッション
   note: "「サステナブルファッションへの関心・循環行動」は、環境省の調査項目と衣類の循環フローを要約するための記述的なラベル。生活者がこの複合語を自称するかは確認していない"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-02"
+  recheck_by: "2027-01-02"
 evidence:
   - {field: kind, source: "https://www.env.go.jp/policy/sustainable_fashion/about/", certainty: independent, retrieved: primary, as_of: "2025", tense: completed}
   - {field: stage, source: "https://www.env.go.jp/policy/sustainable_fashion/resources/", certainty: independent, retrieved: primary, as_of: "2026-03", tense: completed}
   - {field: time, source: "https://www.env.go.jp/content/000389225.pdf", certainty: independent, retrieved: primary, as_of: "2025", tense: completed}
   - {field: current-status, source: "https://www.env.go.jp/policy/sustainable_fashion/resources/", certainty: independent, retrieved: primary, as_of: "2026-10-22", tense: completed}
   - {field: current-status, source: "https://www.env.go.jp/content/000389225.pdf", certainty: attested, retrieved: primary, as_of: "2026-03", tense: intended}
+  - {field: current-status, source: "https://www.env.go.jp/content/000416821.pdf", certainty: independent, retrieved: primary, as_of: "2025", tense: completed}
 predictions:
   - {claim: "次回の同テーマ独立調査で、サステナブルファッションの認知・関心層が2025年調査の約6割・約4割を大きく下回らない", by: "2027-12", resolved: null, outcome: null}
   - {claim: "環境省の次回フォローアップで、フリマアプリ・リユースショップ等を介したリユース取引量が2020年度比30%拡大という達成イメージに向けた進捗が示される", by: "2028-03", resolved: null, outcome: null}
@@ -45,8 +46,11 @@ sources:
   - https://www.env.go.jp/policy/sustainable_fashion/resources/
   - https://www.env.go.jp/content/000389225.pdf
   - https://www.env.go.jp/press/press_03475.html
+  - https://www.env.go.jp/policy/sustainable_fashion/goodpractice/materialflow_reiwa7.pdf
+  - https://www.env.go.jp/recycle/recycling/fashion/page_00004.html
+  - https://www.env.go.jp/content/000416821.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-02
 ---
 
 # サステナブルファッションへの関心・循環行動
@@ -91,6 +95,10 @@ updated: 2026-10-22
 環境省は2026年3月に、家庭から廃棄される衣類を2030年度までに2020年度比25％削減するためのアクションプランを取りまとめた。
 方針と目標が更新されても、生活者の関心が実際の回収・リユース・リペアへ転換したことまでは示さない。
 
+2026年12月2日、環境省「自治体向け衣類回収ガイドラインに関する検討会」（第1回、2026年7月21日開催、https://www.env.go.jp/recycle/recycling/fashion/page_00004.html ）の資料3「サステナブルファッション及び衣類回収を巡る状況について」（2026年7月、https://www.env.go.jp/content/000416821.pdf ）を実読した。家庭から手放され焼却等で処理される衣類は2025年度の推計で46万トン（国内新規供給量82万トン）とされ、2025年版マテリアルフローと同じ値である。同資料は令和6年度調査（2023年時点）として、所有する新品衣類の約45％が退蔵していると推計し、家庭から可燃・不燃ごみとして廃棄される衣類のうち約93千トンにリユースポテンシャルがあるとしている。2020年度基準値から2030年度目標への進捗を時系列で示す数字は同資料に無く、生活者の認知・関心の新しい調査値も無い。同検討会は、自治体向け衣類回収ガイドライン（仮称）の骨子案と、その策定に向けた調査方針を議題にしている。
+
+2026年12月2日にアクションプラン（https://www.env.go.jp/content/000389225.pdf ）を読み直したところ、リユースについての原文は「フリマアプリを介したリユース等の世帯間のリユース、及び、リユースショップ（古着屋等）を介したリユースの取引量が30%（2020年度比）拡大した場合、約3万トンのリユース量増加が見込まれる」であり、達成イメージ図のリユース量は「約7.0万t」である。上の「約3〜7万トン」は、増加分（約3万トン）と達成イメージ上のリユース量（約7.0万トン）を並べた表記で、原文にこの範囲表記は無い。行政回収の約3.5万トン・民間回収の約2.5万トンは、それぞれ増加見込み約4.1万トン・約2.6万トンから焼却・埋立分（14％・1％）を除いた値である。
+
 ## kind と stage の判定
 
 **kind: demand-shift とした。** 観測しているのは、衣類の購入・使用・廃棄に関する生活者の認知、関心、行動意向と、家庭から
@@ -119,6 +127,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026-12-02 再確認: 環境省 https://www.env.go.jp/policy/sustainable_fashion/about/ （読めた。令和7年度調査の認知層約6割〈非認知層40.0％〉、関心・取組層約4割〈継続3.3％・実行0.6％・準備4.2％・関心31.3％〉、85.7％・77.4％・65.7％・60.3％・41.5％、「年間で約46万トン」が原文どおり。最終更新日の表示は無い）、https://www.env.go.jp/policy/sustainable_fashion/resources/ （読めた。「2026年3月現在」の表示で、令和8年度の調査・進捗報告の掲載は無い。アクションプランのリンク先は https://www.env.go.jp/content/000386610.pdf で、これも開いて同じ表紙〈2026年3月〉・同じ25％削減目標の文言を確認）、https://www.env.go.jp/content/000389225.pdf （読めた。2030年度25％削減目標、行政回収約3.5万t・民間回収約2.5万t・リデュース約4万tは原文どおり。リユースは「約3〜7万トン」の範囲表記が原文に無く、増加分約3万t・達成イメージ約7.0万tと本文に追記）、https://www.env.go.jp/policy/sustainable_fashion/goodpractice/materialflow_reiwa7.pdf （読めた。令和8年3月、新規供給量82万t〈82.1万t〉、焼却等50万t〈49.9万t〉、うち家庭分46.1万t、家庭から手放された79.6万tのリユース35％・リサイクル7％・焼却等58％が原文どおり）、https://www.env.go.jp/press/press_03475.html （読めた。2026年3月24日発表）。新しく https://www.env.go.jp/recycle/recycling/fashion/page_00004.html と https://www.env.go.jp/content/000416821.pdf （2026年7月）を読んだ。未確認のまま残ること：令和8年度の生活者調査、2030年度目標への年次進捗、リユース取引量の2020年度比の実績値
 - 2026年10月22日に環境省のサステナブルファッションのページ（about・resources）と、令和7年度調査業務の報告書概要版（マテリアルフロー、materialflow_reiwa7.pdf）を再確認した。aboutページの令和7年度調査の掲載（認知層約6割、関心・取組層約4割、「本当に必要かどうか考えて購入する」は8割以上）は変わらず、マテリアルフローの数値（国内新規供給量82万トン〈82.1万トン〉、焼却等で処理される量50万トン〈49.9万トン〉、家庭から手放された衣類のリユース35％・リサイクル7％・焼却等58％）も同じだった。なお、aboutページの「年間で約46万トン」は家庭から手放され最終的に焼却等で処理される量で、事業所分を含む50万トンとは範囲が違う。resourcesページの最新資料は引き続き2026年3月のアクションプランと令和7年度報告書概要版で、令和8年度の同テーマ独立調査や目標の進捗報告は掲載されていない。数字が動いていないため stage は emerging のまま据え置く
 - resourcesページには令和7年度の「アパレル事業者アンケート」概要版（questionnaire_reiwa7.pdf、2026年3月、JAFIC・JSFA加盟企業対象、有効回答41件）も掲載されている。供給側の取組の調査なので、応答するpracticeの確認時に読む
 - 2026年9月20日、環境省「サステナブルファッションの推進に向けたアクションプラン」（000389225.pdf、2026年3月公表）を実読し、2030年度25％削減目標の内訳と生活者に期待するアクションを見出している未来として追記した。目標に対する年次進捗の公式な中間報告はまだ確認できていない
