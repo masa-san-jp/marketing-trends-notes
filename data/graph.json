@@ -6608,8 +6608,8 @@
         "note": "「オンラインゲーム課金・未成年者保護の運用強化」は、消費者庁の相談・注意喚起・教材・関係機関の取組を要約する記述的なラベル。利用者や事業者がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2026-11-11"
+        "valid_as_of": "2026-12-04",
+        "recheck_by": "2027-03-04"
       },
       "evidence": [
         {
@@ -6643,6 +6643,14 @@
           "retrieved": "primary",
           "as_of": "2026-09-21",
           "tense": "intended"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.caa.go.jp/notice/assets/future_caa_cms201_220629_16.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2022-03-31",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -6664,10 +6672,11 @@
         "https://www.caa.go.jp/policies/policy/consumer_policy/caution/internet/trouble/online.html",
         "https://www.caa.go.jp/notice/entry/029257/",
         "https://www.kportal.caa.go.jp/teaching-material/001514/",
-        "https://www.kportal.caa.go.jp/teaching-material/000509/"
+        "https://www.kportal.caa.go.jp/teaching-material/000509/",
+        "https://www.caa.go.jp/notice/assets/future_caa_cms201_220629_16.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-17",
+      "updated": "2026-12-04",
       "path": "entities/trends/online-game-spending-protection.md"
     },
     "trend/online-marketplace-transparency": {
