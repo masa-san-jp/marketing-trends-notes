@@ -8384,8 +8384,8 @@
         "note": "「スポーツ実施率の高原化と世代差」は、スポーツ庁の世論調査を要約する記述的なラベルで、参加者が自称する名称ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2027-02-10"
+        "valid_as_of": "2026-12-06",
+        "recheck_by": "2027-06-06"
       },
       "evidence": [
         {
@@ -8443,10 +8443,12 @@
       "relations": [],
       "sources": [
         "https://www.mext.go.jp/sports/b_menu/houdou/jsa_00234.html",
-        "https://www.mext.go.jp/sports/content/000021299_20220316_1.pdf"
+        "https://www.mext.go.jp/sports/content/000021299_20220316_1.pdf",
+        "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_1.pdf",
+        "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf"
       ],
       "status": "verified",
-      "updated": "2026-09-21",
+      "updated": "2026-12-06",
       "path": "entities/trends/sports-participation-plateau.md"
     },
     "trend/sustainable-fashion-behavior": {
