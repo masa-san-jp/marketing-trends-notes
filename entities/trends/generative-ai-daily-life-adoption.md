@@ -22,13 +22,14 @@ naming:
   original_label: 生成AI利用者の日常利用
   note: "「生成AIの日常利用の拡大」は、消費者委員会の生成AI利用者調査を要約する記述的なラベル。調査対象者が生成AI利用者に限定される点を含む"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2027-01-22"
+  valid_as_of: "2026-12-08"
+  recheck_by: "2027-03-08"
 evidence:
   - {field: kind, source: "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/004_260604_sankou1.pdf", certainty: independent, retrieved: primary, as_of: "2026-02", tense: completed}
   - {field: stage, source: "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/004_260604_sankou1.pdf", certainty: independent, retrieved: primary, as_of: "2026-02", tense: completed}
   - {field: time, source: "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/004_260604_sankou1.pdf", certainty: independent, retrieved: primary, as_of: "2026-02", tense: completed}
   - {field: current-status, source: "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/009/shiryou/index.html", certainty: independent, retrieved: summary, as_of: "2026-09-09", tense: completed}
+  - {field: current-status, source: "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/015_261126_shiryou1.pdf", certainty: independent, retrieved: primary, as_of: "2026-11-26", tense: completed}
   - {field: current-status, source: "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/004_260604_sankou1.pdf", certainty: independent, retrieved: primary, as_of: "2026-02", tense: intended}
   - {field: stage, source: "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/pdf/n1110000.pdf", certainty: independent, retrieved: primary, as_of: "2025年度", tense: completed}
 predictions:
@@ -45,8 +46,9 @@ sources:
   - https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/004/shiryou/index.html
   - https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/004_260604_sankou1.pdf
   - https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/pdf/n1110000.pdf
+  - https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/015_261126_shiryou1.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-08
 ---
 
 # 生成AIの日常利用の拡大
@@ -95,6 +97,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026年12月8日に再確認した。総務省「令和8年版情報通信白書」で日本の利用経験率58.8%（20歳以上52.2%、2024年度調査26.7%、2023年度調査9.1%）、米国・ドイツ75.6%、中国93.6%を、消費者委員会事務局調査（004_260604_sankou1.pdf）でQ20の17.9%・31.8%・26.8%・11.7%・1.4%（n=1,442）と毎日利用約20%を、いずれもPDF本体で読み直し、数字に変化は無い。専門調査会は第12回（2026-10-22）〜第15回（2026-11-26）まで開かれ、第12回は内閣府AI政策推進室と名古屋市消費生活課の提出資料、第13・14回は大学教員の提出資料、第15回は報告書骨子案（https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/015_261126_shiryou1.pdf）だった。このうち第12回の2資料と第15回骨子案を読み、利用頻度・利用目的を更新する定量調査は含まれていなかった。骨子案は第1章1(1)ア「ＡＩ技術の利用の拡大と日常への定着」を立て、生成AIの提供後に利用が国民の間で急速に拡大し、生成AIからエージェント型AIへ展開して消費者の日常へ広がりつつあると記す（骨子案であり、数字は付いていない）。stage は growing のまま変えない。**未読**: 第13回資料1・2と第14回資料1（大学教員の提出資料）は本文を開いていない。第12回議事録・第13〜15回の議事録も開いていない
 - 2026年10月22日に再確認した。消費者委員会の専門調査会は第10回（2026-09-18）・第11回（2026-10-08）と継続開催されているが、第11回資料1「検討状況（案）」（https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/011_261008_shiryou1.pdf）はAIガバナンス等の論点整理で、2026年2月調査を更新する利用頻度・利用目的の定量調査は含まれていなかった。2026年2月調査の数字（日常生活での毎日利用約20%、Q20の17.9%・31.8%・26.8%等）は 004_260604_sankou1.pdf で改めて確認し、変化はない。新たに総務省「令和8年版情報通信白書」（https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/pdf/n1110000.pdf）で個人の生成AI利用経験率58.8%（20歳以上52.2%、前年度26.7%）を確認し、stage を emerging から growing に変更した（理由は「kind と stage の判定」）。報道で見かけた回答者数（日本1,236人）や「利用経験者の約3割がほぼ毎日利用」は白書本体で確認できておらず未確認
 - 2026年9月21日、既存sourcesにあった消費者委員会事務局調査PDF（004_260604_sankou1.pdf）のQ20を実読し、今後の利用意向を見出している未来として追記した
 - 2026年9月15日に消費者委員会の専門調査会を再確認した。第9回（2026-09-09）まで継続開催されているが、同じ設問による新しい利用頻度・利用目的の定量調査は公表されておらず、2026年2月調査の基準値を維持する

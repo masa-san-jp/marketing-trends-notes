@@ -5739,8 +5739,8 @@
         "note": "「生成AIの日常利用の拡大」は、消費者委員会の生成AI利用者調査を要約する記述的なラベル。調査対象者が生成AI利用者に限定される点を含む"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2027-01-22"
+        "valid_as_of": "2026-12-08",
+        "recheck_by": "2027-03-08"
       },
       "evidence": [
         {
@@ -5773,6 +5773,14 @@
           "certainty": "independent",
           "retrieved": "summary",
           "as_of": "2026-09-09",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/015_261126_shiryou1.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-11-26",
           "tense": "completed"
         },
         {
@@ -5821,10 +5829,11 @@
       "sources": [
         "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/004/shiryou/index.html",
         "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/004_260604_sankou1.pdf",
-        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/pdf/n1110000.pdf"
+        "https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/pdf/n1110000.pdf",
+        "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/doc/015_261126_shiryou1.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-08",
       "path": "entities/trends/generative-ai-daily-life-adoption.md"
     },
     "trend/giga-learning-platform-renewal": {
