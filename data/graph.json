@@ -6814,8 +6814,8 @@
         "note": "「オンライン診療の制度対応と利用拡大」は、厚生労働省の制度資料と調査結果をまとめるための記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-09",
+        "recheck_by": "2027-01-09"
       },
       "evidence": [
         {
@@ -6847,7 +6847,7 @@
           "source": "https://www.mhlw.go.jp/stf/index_0024_00004.html",
           "certainty": "attested",
           "retrieved": "primary",
-          "as_of": "2026-10-22",
+          "as_of": "2026-12-09",
           "tense": "completed"
         },
         {
@@ -6879,7 +6879,7 @@
         "https://www.mhlw.go.jp/content/10800000/001233107.pdf"
       ],
       "status": "verified",
-      "updated": "2026-10-22",
+      "updated": "2026-12-09",
       "path": "entities/trends/online-medical-consultation-adoption.md"
     },
     "trend/online-news-platform-dependence": {
