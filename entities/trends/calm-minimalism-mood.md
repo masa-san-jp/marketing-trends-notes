@@ -22,15 +22,16 @@ naming:
   original_label: "PANTONE 11-4201 Cloud Dancer"
   note: "パントンが毎年発表する「Pantone Color of the Year」の2026年版。生活者自身がこの気分を「静けさ・簡素さ」と自称する調査は無く、パントンという一企業の解説文がこのラベル付けの起点である"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-10"
+  recheck_by: "2027-01-10"
 evidence:
   - {field: kind, source: "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer", certainty: vendor, retrieved: primary, as_of: "2025-12-04", tense: intended}
   - {field: stage, source: "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer", certainty: vendor, retrieved: primary, as_of: "2025-12-04", tense: intended}
   - {field: time, source: "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer", certainty: attested, retrieved: primary, as_of: "2025-12-04", tense: completed}
-  - {field: current-status, source: "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer", certainty: attested, retrieved: primary, as_of: "2026-10-22", tense: completed}
+  - {field: current-status, source: "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer", certainty: attested, retrieved: primary, as_of: "2026-12-10", tense: completed}
+  - {field: predictions, source: "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash", certainty: attested, retrieved: primary, as_of: "2026-12-01", tense: completed}
 predictions:
-  - {claim: "Pantone（色彩研究所）が2026年12月頃に発表するPantone Color of the Year 2027の解説文でも、2026年のCloud Dancerと同様に「静けさ」「簡素化」「内省」「過剰からの解放」に類する語が用いられる（同社が毎年同種の意味づけを与え続けているかを確認できる）", by: "2026-12-31", resolved: null, outcome: null}
+  - {claim: "Pantone（色彩研究所）が2026年12月頃に発表するPantone Color of the Year 2027の解説文でも、2026年のCloud Dancerと同様に「静けさ」「簡素化」「内省」「過剰からの解放」に類する語が用いられる（同社が毎年同種の意味づけを与え続けているかを確認できる）", by: "2026-12-31", resolved: "2026-12-10", outcome: miss}
 channel_scope:
   status: not-applicable
   note: >-
@@ -42,9 +43,10 @@ channels: []
 relations: []
 sources:
   - https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer
+  - https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash
   - https://www.wikidata.org/wiki/Q2050040
 status: draft
-updated: 2026-10-22
+updated: 2026-12-10
 ---
 
 # 静けさ・簡素さを求める気分の高まり（Pantone Color of the Year 2026）
@@ -101,7 +103,22 @@ Cloud Dancer）は、パントンのプレスリリースという当事者の�
 
 ## 未着手
 
-- 2026-12-02 再確認: 主要出典 https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer を WebFetch で2回開こうとしたが、いずれもサイト側のクライアントエラー（4xx、コード番号は取得できず）で読めなかった。curl はこの環境の送信プロキシが pantone.com への接続を403で拒否した。このため本文の発表日・色番号・発言は今回確認できておらず、freshness は更新していない。pantone.com 上の検索結果に Color of the Year 2027 のプレスリリース https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash と https://www.pantone.com/na/en-us/color-of-the-year/2027 が出たが、どちらも WebFetch でクライアントエラーとなり開けなかった。**未確認**: 検索結果の要約では、2026年12月1日付で「PANTONE 14-4812 Aqua Splash」（青と緑の混色）が2027年の色とされ、適応性・生態系の保護（海洋）を軸にした解説とされているが、原文は読んでいない。解説文に「静けさ」「簡素化」「内省」「過剰からの解放」に類する語があるかは未確認で、predictions は未判定のまま
+- 2026-12-10 再確認: 2026-12-02 は pantone.com を開けなかったが、今回は両方を実読できた。2026年版
+  （https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer）
+  は発表日（2025年12月4日）、色名・色番号（PANTONE 11-4201 Cloud Dancer）、Leatrice Eiseman 氏・
+  Laurie Pressman 氏の発言とも本文どおりで、変化は無かった。同じ本文には Motorola・PLAY-DOH・
+  Post-it・Command・Pura・Mandarin Oriental などの協業製品の記載があるが、いずれも当事者（パントンと
+  協業企業）の告知であり、実際の販売・採用の数字は無い。
+- 2027年版（https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash）
+  を実読した。発表は2026年12月1日、色は「PANTONE 14-4812 Aqua Splash」（青と緑の混色）。解説の中心は
+  「refreshes and revitalizes」「invigorates」「fluidity, agility and adaptability」「環境資源・海洋」で、
+  「calming」「soothing」「restorative」は青・緑の性質として出るが、2026年版の中核だった「簡素化」
+  「内省」「過剰のない未来」に当たる語は本文に無い。predictions の「同様の語が用いられる」は、意味づけの
+  中心が静けさ・簡素さから活力・流動性・環境へ移ったと読み、`miss` と判定した（「静けさ」に類する語が
+  従属的に出る点は判定の揺れとして残る）。この判定は `by` の2026-12-31より前だが、発表が済んだので確定とした
+- 2027年の発表で意味づけの中心が変わったことは、本 trend の反証条件1（2027年の解説文が正反対の方向性を
+  採用する）には当たらない（Aqua Splash は「calming」も述べ、刺激・彩度を強調する語でもない）。
+  kind・stage は変えない。2026年版 Cloud Dancer の局面が2027年版へ移ることで終わるかは未確認
 - 2026年10月22日にパントンのプレスリリース（https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer）を再確認した。発表日（2025年12月4日）、
   色名・色番号（PANTONE 11-4201 Cloud Dancer）、Leatrice Eiseman 氏・Laurie Pressman 氏の発言、
   「過剰のない未来への願望」の記述は前回確認時と同じで、変化は無かった。Pantone Color of the Year
