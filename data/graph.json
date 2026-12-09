@@ -8393,8 +8393,8 @@
         "note": "「スポーツ実施率の高原化と世代差」は、スポーツ庁の世論調査を要約する記述的なラベルで、参加者が自称する名称ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2027-02-10"
+        "valid_as_of": "2026-12-06",
+        "recheck_by": "2027-06-06"
       },
       "evidence": [
         {
@@ -8452,10 +8452,12 @@
       "relations": [],
       "sources": [
         "https://www.mext.go.jp/sports/b_menu/houdou/jsa_00234.html",
-        "https://www.mext.go.jp/sports/content/000021299_20220316_1.pdf"
+        "https://www.mext.go.jp/sports/content/000021299_20220316_1.pdf",
+        "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_1.pdf",
+        "https://www.mext.go.jp/sports/content/260310-spt_kensport01-000048090_2.pdf"
       ],
       "status": "verified",
-      "updated": "2026-09-21",
+      "updated": "2026-12-06",
       "path": "entities/trends/sports-participation-plateau.md"
     },
     "trend/sustainable-fashion-behavior": {
@@ -8783,8 +8785,8 @@
         "note": "業界内で自然発生的に定着した呼称で、当事者（広告主・媒体・代理店）自身が使う。初出の特定は未確認。「クッキーレス」はブラウザ側、ATT はアプリ側と、指す範囲が呼称ごとに微妙に違う点に注意"
       },
       "freshness": {
-        "valid_as_of": "2026-08-11",
-        "recheck_by": "2027-02-10"
+        "valid_as_of": "2026-12-07",
+        "recheck_by": "2027-06-06"
       },
       "evidence": [
         {
@@ -8898,6 +8900,30 @@
           "retrieved": "primary",
           "as_of": "2026-01-09",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-07-17",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-07-17",
+          "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2025-10-17",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -8910,8 +8936,8 @@
         {
           "claim": "個人情報保護委員会の2026年1月9日付制度改正方針に基づく法律案が国会に提出され、特定の個人に対する働きかけが可能な個人関連情報の不適正利用・不正取得の禁止規定が法制化される",
           "by": "2027-06",
-          "resolved": null,
-          "outcome": null
+          "resolved": "2026-12-07",
+          "outcome": "hit"
         }
       ],
       "channel_scope": {
@@ -8926,15 +8952,19 @@
         "https://webkit.org/tracking-prevention/",
         "https://webkit.org/blog/10247/new-webkit-features-in-safari-13-1/",
         "https://privacysandbox.google.com/blog/privacy-sandbox-next-steps",
+        "https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies",
         "https://privacysandbox.google.com/cookies/prepare/overview",
         "https://www.ftc.gov/system/files/ftc_gov/pdf/3-Skiera-Economic-Impact-of-Opt-in-versus-Opt-out-Requirements-for-Personal-Data-Usage.pdf",
         "https://www.usenix.org/system/files/usenixsecurity24-mohamed.pdf",
         "https://www.adjust.com/ja/resources/ebooks/japan-app-trends-2024/",
         "https://marketing.itmedia.co.jp/mm/articles/2409/09/news063.html",
-        "https://www.ppc.go.jp/files/pdf/01-1_seidokaiseihousin.pdf"
+        "https://www.ppc.go.jp/files/pdf/01-1_seidokaiseihousin.pdf",
+        "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou",
+        "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf",
+        "https://www.ppc.go.jp/files/pdf/260717_kaiseihounitsuite.pdf"
       ],
       "status": "draft",
-      "updated": "2026-09-22",
+      "updated": "2026-12-07",
       "path": "entities/trends/tracking-restrictions.md"
     },
     "trend/vacant-housing-expansion": {
