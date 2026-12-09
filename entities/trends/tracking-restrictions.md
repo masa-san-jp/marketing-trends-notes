@@ -22,8 +22,8 @@ naming:
   original_label: クッキーレス／ポストクッキー
   note: "業界内で自然発生的に定着した呼称で、当事者（広告主・媒体・代理店）自身が使う。初出の特定は未確認。「クッキーレス」はブラウザ側、ATT はアプリ側と、指す範囲が呼称ごとに微妙に違う点に注意"
 freshness:
-  valid_as_of: "2026-08-11"
-  recheck_by: "2027-02-10"
+  valid_as_of: "2026-12-07"
+  recheck_by: "2027-06-06"
 evidence:
   - {field: kind, source: "https://developer.apple.com/app-store/user-privacy-and-data-use/", certainty: attested, retrieved: primary, as_of: "2026-08-10", tense: completed}
   - {field: kind, source: "https://eur-lex.europa.eu/eli/reg/2016/679/oj", certainty: attested, retrieved: primary, as_of: "2018-05-25", tense: completed}
@@ -39,9 +39,12 @@ evidence:
   - {field: stage, source: "https://www.adjust.com/ja/resources/ebooks/japan-app-trends-2024/", certainty: vendor, retrieved: primary, as_of: "2024-Q1", tense: completed}
   - {field: stage, source: "https://marketing.itmedia.co.jp/mm/articles/2409/09/news063.html", certainty: vendor, retrieved: primary, as_of: "2024-Q1", tense: completed}
   - {field: current-status, source: "https://www.ppc.go.jp/files/pdf/01-1_seidokaiseihousin.pdf", certainty: attested, retrieved: primary, as_of: "2026-01-09", tense: intended}
+  - {field: current-status, source: "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou", certainty: attested, retrieved: primary, as_of: "2026-07-17", tense: completed}
+  - {field: current-status, source: "https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf", certainty: attested, retrieved: primary, as_of: "2026-07-17", tense: completed}
+  - {field: stage, source: "https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies", certainty: attested, retrieved: primary, as_of: "2025-10-17", tense: completed}
 predictions:
   - {claim: "2027年末までに、日本の主要広告主の間で計測の主軸がユーザー単位のトラッキングからMMM・インクリメンタリティ計測側へ寄る（業界団体・独立調査でその旨が確認できる）", by: "2027-12", resolved: null, outcome: null}
-  - {claim: "個人情報保護委員会の2026年1月9日付制度改正方針に基づく法律案が国会に提出され、特定の個人に対する働きかけが可能な個人関連情報の不適正利用・不正取得の禁止規定が法制化される", by: "2027-06", resolved: null, outcome: null}
+  - {claim: "個人情報保護委員会の2026年1月9日付制度改正方針に基づく法律案が国会に提出され、特定の個人に対する働きかけが可能な個人関連情報の不適正利用・不正取得の禁止規定が法制化される", by: "2027-06", resolved: "2026-12-07", outcome: hit}
 channel_scope:
   status: not-applicable
   note: >-
@@ -55,14 +58,18 @@ sources:
   - https://webkit.org/tracking-prevention/
   - https://webkit.org/blog/10247/new-webkit-features-in-safari-13-1/
   - https://privacysandbox.google.com/blog/privacy-sandbox-next-steps
+  - https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies
   - https://privacysandbox.google.com/cookies/prepare/overview
   - https://www.ftc.gov/system/files/ftc_gov/pdf/3-Skiera-Economic-Impact-of-Opt-in-versus-Opt-out-Requirements-for-Personal-Data-Usage.pdf
   - https://www.usenix.org/system/files/usenixsecurity24-mohamed.pdf
   - https://www.adjust.com/ja/resources/ebooks/japan-app-trends-2024/
   - https://marketing.itmedia.co.jp/mm/articles/2409/09/news063.html
   - https://www.ppc.go.jp/files/pdf/01-1_seidokaiseihousin.pdf
+  - https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou
+  - https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf
+  - https://www.ppc.go.jp/files/pdf/260717_kaiseihounitsuite.pdf
 status: draft
-updated: 2026-09-22
+updated: 2026-12-07
 ---
 
 # 広告トラッキング制約の常態化
@@ -77,9 +84,20 @@ updated: 2026-09-22
 対象とすることを明文化し、未成年者の個人情報等の取扱いについて本人の最善の利益を優先する責務
 規定を設けるとしている。
 
-これは個人情報保護委員会が自ら示した制度改正方針であり（`attested`）、広告主・生活者本人が
-「今後どこまでトラッキングを許容したいか」に答えた意向調査ではない。この方針に基づく法律案の
-国会審議の進捗、成立・公布・施行の状況はこの記録では確認できていない。
+この方針に基づく「個人情報の保護に関する法律等の一部を改正する法律案」は2026年4月7日に第221回国会
+（特別会）へ提出され、7月10日に成立、7月17日に公布された（[個人情報保護委員会「令和8年 改正個人情報保護法について」](https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou)、
+[法律本文PDF](https://www.ppc.go.jp/files/pdf/260717_houritsu.pdf)、2026-12-07 実読）。条文には第31条の2として、
+個人関連情報取扱事業者は、違法または不当な行為を助長・誘発するおそれがある方法で「連絡可能個人関連情報」を利用してはならず、
+偽りその他不正の手段で取得してはならない旨の規定が置かれている（同PDF）。委員会の概要資料は、対象を特定の個人の所在地・電話番号・メールアドレス・Cookie ID等の記述等を
+含む個人関連情報とし、「不適正利用及び不正取得に限って」個人情報と同様の禁止を導入すると説明している
+（[改正法の概要PDF](https://www.ppc.go.jp/files/pdf/260717_kaiseihounitsuite.pdf)、2026-12-07 実読）。
+
+施行は公布から2年を超えない範囲で政令が定める日で、一部の規定のみ公布から6か月後に施行される（法律本文の附則第1条）。
+本規定の施行日は政令待ちで、委員会は政令・規則・ガイドラインの整備を進めている途中である。委員会の更新済み
+スケジュール資料（2026年11月25日更新）は、図の判読が難しく施行日の読み取りを行っていない。
+
+これは個人情報保護委員会と国会が示した制度の方向であり（`attested`）、広告主・生活者本人が「今後どこまで
+トラッキングを許容したいか」に答えた意向調査ではない。
 
 ## 足元の根拠（完了した事実）
 
@@ -109,6 +127,10 @@ Chromeは、第三者Cookieを一律に廃止する方針へ一直線に進ん�
 シークレットモードでは第三者Cookieをデフォルトでブロックし、公式移行ガイドでは第三者Cookieが無い前提で
 監査・破損テスト・Privacy Sandbox等への移行を案内している（[Chromeの方針更新](https://privacysandbox.google.com/blog/privacy-sandbox-next-steps)、
 [第三者Cookie移行ガイド](https://privacysandbox.google.com/cookies/prepare/overview)、2026-08-11 実読）。
+その後Googleは2025年10月17日、Attribution Reporting API・IP Protection・Protected Audience・Topicsなど
+Privacy Sandboxの複数の技術を、採用の低さを理由に廃止すると公表した。同じ投稿で、CHIPSとFedCM、Private State Tokensは
+維持するとしている（[Update on Plans for Privacy Sandbox Technologies](https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies)、
+2026-12-07 実読）。すなわち、第三者Cookieの代替としてChromeが用意した広告API群は廃止側に回った。
 したがって、ブラウザ側の制約は常態化しているが、実装はブラウザごとに異なると記録する。
 
 ATTの許可率に近い第三者測定として、Kraft・Skiera・Koschella（2023）は、19か国・数十億件規模の広告
@@ -172,7 +194,8 @@ ATT（2021）でモバイルアプリ側に波及した。以降も第三者提�
 
 ## 未着手
 
-- 2026年9月22日、個人情報保護委員会「個人情報保護法 いわゆる3年ごと見直しの制度改正方針」（2026年1月9日）を実読し、個人関連情報の不適正利用・不正取得禁止の方針を見出している未来として追記した。法律案の国会審議・成立状況はまだ確認できていない
+- 2026年12月7日、個人情報保護委員会の改正法ページ・法律本文・概要資料を実読し、成立（7月10日）・公布（7月17日）を確認した。個人関連情報に関する第31条の2の施行日と、委員会規則・ガイドラインでの対象範囲の具体化は**未確認**（政令待ち）
+- 2025年10月のPrivacy Sandbox技術廃止後に、Chromeで第三者Cookieの扱いを変える新たな発表があるかは、Chromeのリリースノート・Privacy Sandboxサイトを読んでいない部分が残る
 - Safari・Chromeのバージョン別挙動と、サイト側の対応状況を同じ定義で追跡する
 - ATTの2024年以降の独立した許諾率測定と、日本のアプリ・カテゴリ別の独立時系列を探す。2024年の独立研究は
   許諾画面のダークパターンを測定し、日本のカテゴリ別数値は現時点ではベンダー資料のみである

@@ -51,7 +51,7 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 - per_category_min: 12/12 カテゴリが 2件以上
 - stale_ratio: 0.05（上限 0.15・as_of=2026-12-09 時点）
 - practice_linked: 60/61 の practice が responds_to を持つ（下限比率 0.5）
-- resolved_predictions: 11/5 件の予測が答え合わせ済み
+- resolved_predictions: 12/5 件の予測が答え合わせ済み
 - forward_stated_ratio: 1.00（下限 1.0・第一節とpredictionsを持つtrend）
 - intended_evidence_ratio: 0.92（下限 0.3・tense: intendedの根拠を持つtrend）
 
