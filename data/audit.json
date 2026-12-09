@@ -1,15 +1,10 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-10",
   "findings": [
     {
       "kind": "stale",
       "about": "trend/ai-visual-trust-expectation",
       "text": "AI表現に人間的文脈と倫理的信頼を求める視線（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
-    },
-    {
-      "kind": "stale",
-      "about": "trend/calm-minimalism-mood",
-      "text": "静けさ・簡素さを求める気分の高まり（Pantone Color of the Year 2026）（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
     },
     {
       "kind": "stale",

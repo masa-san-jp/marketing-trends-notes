@@ -3447,8 +3447,8 @@
         "note": "パントンが毎年発表する「Pantone Color of the Year」の2026年版。生活者自身がこの気分を「静けさ・簡素さ」と自称する調査は無く、パントンという一企業の解説文がこのラベル付けの起点である"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-10",
+        "recheck_by": "2027-01-10"
       },
       "evidence": [
         {
@@ -3480,7 +3480,15 @@
           "source": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer",
           "certainty": "attested",
           "retrieved": "primary",
-          "as_of": "2026-10-22",
+          "as_of": "2026-12-10",
+          "tense": "completed"
+        },
+        {
+          "field": "predictions",
+          "source": "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-12-01",
           "tense": "completed"
         }
       ],
@@ -3488,8 +3496,8 @@
         {
           "claim": "Pantone（色彩研究所）が2026年12月頃に発表するPantone Color of the Year 2027の解説文でも、2026年のCloud Dancerと同様に「静けさ」「簡素化」「内省」「過剰からの解放」に類する語が用いられる（同社が毎年同種の意味づけを与え続けているかを確認できる）",
           "by": "2026-12-31",
-          "resolved": null,
-          "outcome": null
+          "resolved": "2026-12-10",
+          "outcome": "miss"
         }
       ],
       "channel_scope": {
@@ -3500,10 +3508,11 @@
       "relations": [],
       "sources": [
         "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2026-cloud-dancer",
+        "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
         "https://www.wikidata.org/wiki/Q2050040"
       ],
       "status": "draft",
-      "updated": "2026-10-22",
+      "updated": "2026-12-10",
       "path": "entities/trends/calm-minimalism-mood.md"
     },
     "trend/care-service-utilization-expansion": {
