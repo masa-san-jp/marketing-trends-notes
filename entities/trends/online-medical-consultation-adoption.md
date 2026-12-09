@@ -22,13 +22,13 @@ naming:
   original_label: オンライン診療の実施・制度整備
   note: "「オンライン診療の制度対応と利用拡大」は、厚生労働省の制度資料と調査結果をまとめるための記述的なラベル"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-09"
+  recheck_by: "2027-01-09"
 evidence:
   - {field: kind, source: "https://www.mhlw.go.jp/stf/index_0024_00004.html", certainty: attested, retrieved: primary, as_of: "2026-04-01", tense: completed}
   - {field: stage, source: "https://www.mhlw.go.jp/stf/shingi2/0000190167_00062.html", certainty: independent, retrieved: primary, as_of: "2024年度", tense: completed}
   - {field: time, source: "https://www.mhlw.go.jp/stf/shingi2/0000190167_00062.html", certainty: independent, retrieved: primary, as_of: "2024年度-2026-04", tense: completed}
-  - {field: current-status, source: "https://www.mhlw.go.jp/stf/index_0024_00004.html", certainty: attested, retrieved: primary, as_of: "2026-10-22", tense: completed}
+  - {field: current-status, source: "https://www.mhlw.go.jp/stf/index_0024_00004.html", certainty: attested, retrieved: primary, as_of: "2026-12-09", tense: completed}
   - {field: current-status, source: "https://www.mhlw.go.jp/content/10800000/001233107.pdf", certainty: attested, retrieved: primary, as_of: "2023-06", tense: intended}
 predictions:
   - {claim: "次回の厚生労働省調査または同等の公的調査で、患者のオンライン診療経験率と医療機関の実施割合が再計測される", by: "2028-12", resolved: null, outcome: null}
@@ -43,7 +43,7 @@ sources:
   - https://www.mhlw.go.jp/stf/shingi2/0000190167_00062.html
   - https://www.mhlw.go.jp/content/10800000/001233107.pdf
 status: verified
-updated: 2026-10-22
+updated: 2026-12-09
 ---
 
 # オンライン診療の制度対応と利用拡大
@@ -92,6 +92,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026年12月9日、前回（12月2日）に読めなかった議事録 https://www.mhlw.go.jp/stf/shingi2/0000190167_00062.html の本文を取得し直し、139〜141ページ目の説明で、令和6年調査の患者票でオンライン診療の受診歴があったのは3.5％、オンライン診療が1割を超える医療機関は18.6％、5割を超える医療機関は5.4％、いずれも2年前（142ページ目）より多い、と読めた。足元の根拠の数値は原文どおり。厚生労働省「オンライン診療について」のページの最新掲載は2026年7月28日付の事務連絡で、12月2日から変わっていない。令和7年度の入院・外来医療等の調査結果（速報、診調組 入－１、2025年8月28日、https://www.mhlw.go.jp/content/10808000/001571786.pdf）も開いたが、オンライン診療の受診経験率や実施医療機関の割合を更新する数値は見当たらなかった。同資料に、生活習慣病患者が治療管理を続ける上で「オンライン診療が受けられること」を必要と思う割合（7.0％と4.3％の2系列）があるが、系列の凡例を読み取れておらず、本文には採らない（未確認）。同分科会の中間とりまとめ案（001530876.pdf）、とりまとめ案（001568155.pdf）は今回も数値の該当箇所を確認していない（未読）。stage は emerging のまま据え置く
 - 2026-12-02 再確認: 厚生労働省「オンライン診療について」 https://www.mhlw.go.jp/stf/index_0024_00004.html を開いて読めた。2026年4月1日施行の医療法上の規定、2026年4月2日付の指針改訂通知（医政発0402第3号）、2026年7月23日付の自治体導入事例集（令和8年3月版）の掲載は原文どおりで、新たに2026年7月28日付の事務連絡「令和8年熊本地震におけるオンライン診療を実施するための研修受講の取扱いについて」が掲載されていた。2026年8月以降の新しい掲載は無かった。基本方針 https://www.mhlw.go.jp/content/10800000/001233107.pdf も読めて、策定時期（令和5年6月）と「必ずしも幅広く普及が進んでいるとは言えない状況にある」「オンライン診療その他の遠隔医療の適正かつ幅広い普及に資することを目的としている」は原文どおり。一方、stage と time の根拠である検討会議事録 https://www.mhlw.go.jp/stf/shingi2/0000190167_00062.html（令和7年度第4回入院・外来医療等の調査・評価分科会、2025年6月19日）は開けたが、取得できた本文は132ページ目の説明の途中で切れており、患者の受診経験3.5％・外来の1割超をオンラインで行う医療機関18.6％・5割超5.4％の記述はその範囲に無く、今回は原文で確認できていない（未確認）。同分科会の中間とりまとめ案 https://www.mhlw.go.jp/content/12404000/001530876.pdf ととりまとめ案 https://www.mhlw.go.jp/content/12404000/001568155.pdf も開けたが、どちらも取得できた本文が「情報通信機器を用いた診療」の節より前で切れており、数値は読めなかった。これらを更新する令和7年度以降の公的調査の数値も見つからなかった。主要な数値の出典を読めていないため、freshness と updated は更新していない
 - 2026年10月22日に厚生労働省「オンライン診療について」のページと検討会議事録（0000190167_00062）を再確認した。ページの掲載内容（2026年4月1日施行の医療法上の規定、2026年4月2日付の指針改訂通知、2026年7月23日付で掲載された自治体導入事例集〈令和8年3月版〉）は前回確認時から変わっておらず、議事録の数値（患者のオンライン診療受診歴3.5％、外来の1割超をオンラインで行う医療機関18.6％、5割超5.4％）も同じだった。これらを更新する令和7年度以降の公的調査の数値は、検索でも確認できなかった。数字が動いていないため stage は emerging のまま据え置く
 - 2026年9月21日、厚生労働省「オンライン診療その他の遠隔医療の推進に向けた基本方針」（2023年6月）を実読し、「幅広い普及」を目指す方針を見出している未来として追記した
