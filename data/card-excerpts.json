@@ -1763,7 +1763,7 @@
       "source_sha256": "336b17f22f64475d3bc5e041460c005316b68d95b5f42c87fc00abd6ca095177"
     },
     "trend/specificity-over-relatability-expectation": {
-      "body_sha256": "47fa4b016482592225a337ffda128eb3c73c0938fcb23fa7f1e4e50f3e802b2e",
+      "body_sha256": "6811796f8603e8c2f30bacb042502733db45a3573964d269248f86ef805f51cf",
       "elements": {
         "1": {
           "accepted": "ゲッティイメージズが向かっていると主張する先は、誰にでも当てはまる一般化された「共感」表現から、特定の個人・状況に根ざした具体性の高い表現への移行である。",
@@ -1788,8 +1788,8 @@
           ]
         }
       },
-      "source_commit": "62a0eadd8511cbba157ea7c8f2931ab5843d9ce2",
-      "source_sha256": "1f6cf4ecc1f77424f3103df0ad5e4b2b094780dd3ac563e4f705d78b891af05c",
+      "source_commit": "51591e7a11c30d1d257ca7e64e210a9fb44f5a08",
+      "source_sha256": "824a67e2287293a66dfeb6520da600f53587b9f51cca141efa5a4a98bd4451ca",
       "superseded": [
         {
           "body_sha256": "a39300ff8feaf8c7a3831cb34fd9fb6e71bbba064914b8cb3b60c1435c1f89c9",
@@ -1819,6 +1819,35 @@
           },
           "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
           "source_sha256": "3e677feffd0a5e1fd5a9722dcdaa2469620e0a1461604de1d4ac8c6a0351e363"
+        },
+        {
+          "body_sha256": "47fa4b016482592225a337ffda128eb3c73c0938fcb23fa7f1e4e50f3e802b2e",
+          "elements": {
+            "1": {
+              "accepted": "ゲッティイメージズが向かっていると主張する先は、誰にでも当てはまる一般化された「共感」表現から、特定の個人・状況に根ざした具体性の高い表現への移行である。",
+              "accepted_sha256": "5b7c2fe9b558f26464bf00a35e1419bdbf42e6a285b906ca63f089746f700670",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "ゲッティイメージズが向かっていると主張する先は、誰にでも当てはまる一般化された「共感」表現から、特定の個人・状況に根ざした具体性の高い表現への移行である。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "2026年には、視聴者は広く「共感できる」画一的なイメージにはもはや感動せず、「独特で個人的、かつ具体的なイメージ」に惹かれるようになるという。",
+              "accepted_sha256": "e88248481c98de8775af02bafb2eba26a33cf7437fd41a86fb30b27f59382cc3",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "2026年には、視聴者は広く「共感できる」画一的なイメージにはもはや感動せず、「独特で個人的、かつ具体的なイメージ」に惹かれるようになるという。"
+                }
+              ]
+            }
+          },
+          "source_commit": "62a0eadd8511cbba157ea7c8f2931ab5843d9ce2",
+          "source_sha256": "1f6cf4ecc1f77424f3103df0ad5e4b2b094780dd3ac563e4f705d78b891af05c"
         }
       ]
     },
