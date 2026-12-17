@@ -218,33 +218,64 @@
       "source_sha256": "d7c97ace30e7b0cd6b0aebb1273003b2f632806de0296419babf50b185023e9e"
     },
     "trend/care-service-utilization-expansion": {
-      "body_sha256": "3cacbf1a29513b1b92c49e8f6a3cad0bbb4c0d948247aae15bf80124c8f8a21e",
+      "body_sha256": "5193461b2d97ca3bef4f050dbeda13815d0dfd40476953787070dea960c119f8",
       "elements": {
         "1": {
-          "accepted": "本人・家族・自治体・事業者が、在宅・通所・施設・予防を組み合わせて生活を支える前提が大きくなっている",
-          "accepted_sha256": "110ea91c4fff497f31010314f85e6a423cd3e139c4eca26f28ae5a1b96af31fd",
+          "accepted": "本人・家族・自治体・事業者が、在宅・通所・施設・予防を組み合わせて生活を支える前提が大きくなっている。",
+          "accepted_sha256": "0845d37465f7462c0f8b69e6129d519106612c2b4e23a18c4f6c5e5fd4c38551",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "本人・家族・自治体・事業者が、在宅・通所・施設・予防を組み合わせて生活を支える前提が大きくなっている"
+              "value": "本人・家族・自治体・事業者が、在宅・通所・施設・予防を組み合わせて生活を支える前提が大きくなっている。"
             }
           ]
         },
         "2": {
-          "accepted": "介護サービスの利用者数と費用額が増加し",
-          "accepted_sha256": "e4e4ca361b292418c679d1b1ed07abf48509e1af5d2163e1083b476d23e6e350",
+          "accepted": "前年同月を上回る推移は変わっていない",
+          "accepted_sha256": "f044a3fe212c4802e55961527d096656b335638074f29d8bc3945d9efd08c4be",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "介護サービスの利用者数と費用額が増加し"
+              "value": "前年同月を上回る推移は変わっていない"
             }
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "fd5709caee779726331fdaea42e63840cc6ff4da510d2ec3f3773f9ac06338dc"
+      "source_commit": "512151fd84cc1823a64f2cff1239016540a69e5a",
+      "source_sha256": "311f68ea68f32a0b92422750caed329cbe9608dfe8d76a2615bcfc044d38a37a",
+      "superseded": [
+        {
+          "body_sha256": "3cacbf1a29513b1b92c49e8f6a3cad0bbb4c0d948247aae15bf80124c8f8a21e",
+          "elements": {
+            "1": {
+              "accepted": "本人・家族・自治体・事業者が、在宅・通所・施設・予防を組み合わせて生活を支える前提が大きくなっている",
+              "accepted_sha256": "110ea91c4fff497f31010314f85e6a423cd3e139c4eca26f28ae5a1b96af31fd",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "本人・家族・自治体・事業者が、在宅・通所・施設・予防を組み合わせて生活を支える前提が大きくなっている"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "介護サービスの利用者数と費用額が増加し",
+              "accepted_sha256": "e4e4ca361b292418c679d1b1ed07abf48509e1af5d2163e1083b476d23e6e350",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "介護サービスの利用者数と費用額が増加し"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "fd5709caee779726331fdaea42e63840cc6ff4da510d2ec3f3773f9ac06338dc"
+        }
+      ]
     },
     "trend/care-workforce-shortage": {
       "body_sha256": "9152a776f123c7c3f1206782d16636ac323ffb6ae33e5213f2e098537c512fea",
