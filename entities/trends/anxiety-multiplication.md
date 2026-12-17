@@ -22,15 +22,15 @@ naming:
   original_label: null
   note: "「不安の多重化」は現象を指すために私が付けた記述的なラベルで、当事者も媒体も官庁もこの語を使っていない。原資料にあるのは『日常生活での悩みや不安』と『悩みや不安の内容』という設問名だけ"
 freshness:
-  valid_as_of: "2026-11-14"
-  recheck_by: "2027-02-14"
+  valid_as_of: "2026-12-11"
+  recheck_by: "2027-03-11"
 evidence:
   - {field: kind, source: "https://survey.gov-online.go.jp/assets/r07/r07-life/h14-2.csv", certainty: independent, retrieved: primary, as_of: "2025-08", tense: completed}
   - {field: stage, source: "https://survey.gov-online.go.jp/assets/r07/r07-life/h14-2.csv", certainty: independent, retrieved: primary, as_of: "2025-08", tense: completed}
   - {field: time, source: "https://survey.gov-online.go.jp/assets/r07/r07-life/h13-2.csv", certainty: independent, retrieved: primary, as_of: "2025-08", tense: completed}
   - {field: current-status, source: "https://survey.gov-online.go.jp/living/202509/r07/r07-life/index.html", certainty: independent, retrieved: primary, as_of: "2025-08", tense: intended}
   - {field: current-status, source: "https://www.boj.or.jp/research/o_survey/ishiki2610.htm", certainty: independent, retrieved: primary, as_of: "2026-09", tense: completed}
-  - {field: current-status, source: "https://www.esri.cao.go.jp/jp/stat/shouhi/gaiyou.pdf", certainty: independent, retrieved: primary, as_of: "2026-10", tense: completed}
+  - {field: current-status, source: "https://www.esri.cao.go.jp/jp/stat/shouhi/gaiyou.pdf", certainty: independent, retrieved: primary, as_of: "2026-11", tense: completed}
 predictions:
   - {claim: "令和8年の同調査で、悩みや不安の内容の計（M.T.）が令和7年の379.8を下回らない", by: "2026-12", resolved: null, outcome: null}
   - {claim: "令和8年の同調査で、『現在の収入や資産について』が令和7年の47.9％を下回らない", by: "2026-12", resolved: null, outcome: null}
@@ -55,7 +55,7 @@ sources:
   - https://www.boj.or.jp/research/o_survey/ishiki2610.htm
   - https://www.esri.cao.go.jp/jp/stat/shouhi/gaiyou.pdf
 status: draft
-updated: 2026-11-14
+updated: 2026-12-11
 ---
 
 # 不安の多重化
@@ -126,9 +126,12 @@ updated: 2026-11-14
 （結果ページの表を読んだ。全文PDFは未読）
 
 内閣府の消費動向調査は、消費者の暮らし向きや物価見通しなどを毎月測定し、消費者態度指数として公表する。
-令和8（2026）年10月実施分（2026年10月29日公表）の消費者態度指数（二人以上の世帯・季節調整値）は35.0で、
-前月差▲0.4ポイント、2か月連続の小幅な低下だった。2026年4月の32.2から8月の35.5までは上がっている。
-同概要は「１年後の物価について、『上昇する』と見込む割合は９割を超えている」と述べている。
+令和8（2026）年11月実施分（2026年12月2日公表、調査基準日11月15日）の消費者態度指数（二人以上の世帯・
+季節調整値）は34.5で、前月差▲0.5ポイント、9月（▲0.1）・10月（▲0.4）に続く3か月連続の低下だった。
+同概要は消費者マインドを「持ち直しのテンポが緩やかになっている」とし、基調判断を前月の「持ち直しの動きが
+みられる」から下方修正している。2026年5月の33.6から8月の35.5までは上がっていた。
+1年後の物価について「上昇する」と見込む割合（二人以上の世帯・原数値）は、10月の90.8％から11月は
+89.9％で、同概要は「約９割を占めている」と述べている（「５％以上 上昇する」は47.9％）。
 [結果の概要](https://www.esri.cao.go.jp/jp/stat/shouhi/gaiyou.pdf)
 ただし、同指数は「暮らし向き」「収入の増え方」「雇用環境」「耐久消費財の買い時判断」の5段階評価から
 作られ、内閣府世論調査の複数回答 M.T.（一人が挙げる不安項目数）とは質問・集計単位が異なる。
@@ -183,6 +186,8 @@ updated: 2026-11-14
   M.T. と質問・集計単位が異なるため、同じ系列へ統合していない。比較可能な補助指標としての扱いを次回再検証する
 - 令和3年より前の長期系列
 - 2026年11月14日の再検証: 内閣府世論調査の時系列表（表13-2・表14-2）は前回記録と同じ5回分で、数値の変更は無かった。令和8年調査の結果は、同日時点で当該ページに見当たらない（**未確認**: 公開予定日）。stage は growing のまま。令和8年調査が出た時点で predictions の3件を答え合わせする
-- 日本銀行の第107回全文PDFと、消費動向調査10月分の報告書本文は未読。補助指標の数字は結果ページと概要PDFから採った
+- 2026年12月11日の再検証: 内閣府世論調査の時系列表（表13-2・表14-2のCSV）は前回記録と同じ5回分で、数値の変更は無かった。令和8年調査の結果は、同日時点で内閣府世論調査トップの「最近公開した調査」（2026年11月25日〜12月8日掲載の3件は別調査）に見当たらない（**未確認**: 公開予定日）。predictions の3件は答え合わせ待ちで、stage は growing のまま
+- 補助指標は更新した。消費動向調査は11月実施分（消費者態度指数34.5、3か月連続の低下、基調判断は下方修正）に差し替えた。日本銀行は第107回が最新のままで、第108回（調査期間2026年11月2日〜12月4日、郵送4,000人、住民基本台帳からの層化二段無作為抽出）の公表予定は2027年1月18日。第108回の数字は未公表
+- 日本銀行の第107回全文PDFと、消費動向調査11月分の報告書本文（699KB）は未読。補助指標の数字は結果ページと概要PDFから採った。なお上の「標本抽出方法の実読」は内閣府世論調査についてのもので、日本銀行調査の抽出方法は別物であり、そちらを読んでも stage の暫定は外れない
 - **この trend に応答する practice として、recurring-cost-transparency を接続済み。**
   金銭不安の増加に対するその施策の採用効果や、他の供給側の応答は未確認である
