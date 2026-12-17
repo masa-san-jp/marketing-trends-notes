@@ -3354,7 +3354,7 @@
         "note": "「建築物リフォーム・リニューアル需要の拡大」は、国土交通省の受注高調査を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
+        "valid_as_of": "2026-12-12",
         "recheck_by": "2027-02-15"
       },
       "evidence": [
@@ -3389,6 +3389,14 @@
           "retrieved": "primary",
           "as_of": "2025",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mlit.go.jp/report/press/joho04_hh_001392.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026年度第1四半期",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -3414,10 +3422,11 @@
       "sources": [
         "https://www.mlit.go.jp/report/press/joho04_hh_001375.html",
         "https://www.mlit.go.jp/report/press/content/002005995.pdf",
-        "https://j-reform.com/publish/pdf/jitsurei-R7-c.pdf"
+        "https://j-reform.com/publish/pdf/jitsurei-R7-c.pdf",
+        "https://www.mlit.go.jp/report/press/joho04_hh_001392.html"
       ],
       "status": "verified",
-      "updated": "2026-09-16",
+      "updated": "2026-12-12",
       "path": "entities/trends/building-renovation-market-expansion.md"
     },
     "trend/calm-minimalism-mood": {
