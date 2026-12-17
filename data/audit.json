@@ -2,11 +2,6 @@
   "as_of": "2026-12-14",
   "findings": [
     {
-      "kind": "stale",
-      "about": "trend/ai-visual-trust-expectation",
-      "text": "AI表現に人間的文脈と倫理的信頼を求める視線（emerging）の再検証期限 2026-11-22 を過ぎている。実データで確かめて valid_as_of を更新するか、stage を動かす"
-    },
-    {
       "kind": "unanswered",
       "about": "trend/ai-visual-trust-expectation",
       "text": "AI表現に人間的文脈と倫理的信頼を求める視線 に応答する practice が無い。打ち手に落ちていない（判断材料として未完成）",

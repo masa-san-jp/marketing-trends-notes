@@ -2960,8 +2960,8 @@
         "note": "ゲッティイメージズのVisualGPSチームが年次レポートで示した3トレンドの1つ。視聴者・受け手自身がこの視線を自称する調査ではなく、素材販売企業が自社のリサーチとして提示している"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-13",
+        "recheck_by": "2027-01-13"
       },
       "evidence": [
         {
@@ -2993,8 +2993,16 @@
           "source": "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking",
           "certainty": "attested",
           "retrieved": "primary",
-          "as_of": "2026-10-20",
+          "as_of": "2026-12-10",
           "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.gettyimages.co.jp/visualgps/%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/ai-real-is-rare-how-brands-build-trust",
+          "certainty": "vendor",
+          "retrieved": "primary",
+          "as_of": "2026-11-11",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -3013,10 +3021,11 @@
       "relations": [],
       "sources": [
         "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking",
+        "https://www.gettyimages.co.jp/visualgps/%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89/%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC/ai-real-is-rare-how-brands-build-trust",
         "https://www.wikidata.org/wiki/Q1520122"
       ],
       "status": "draft",
-      "updated": "2026-10-22",
+      "updated": "2026-12-13",
       "path": "entities/trends/ai-visual-trust-expectation.md"
     },
     "trend/algorithmic-trust-erosion": {
@@ -3148,8 +3157,8 @@
         "note": "「不安の多重化」は現象を指すために私が付けた記述的なラベルで、当事者も媒体も官庁もこの語を使っていない。原資料にあるのは『日常生活での悩みや不安』と『悩みや不安の内容』という設問名だけ"
       },
       "freshness": {
-        "valid_as_of": "2026-11-14",
-        "recheck_by": "2027-02-14"
+        "valid_as_of": "2026-12-11",
+        "recheck_by": "2027-03-11"
       },
       "evidence": [
         {
@@ -3197,7 +3206,7 @@
           "source": "https://www.esri.cao.go.jp/jp/stat/shouhi/gaiyou.pdf",
           "certainty": "independent",
           "retrieved": "primary",
-          "as_of": "2026-10",
+          "as_of": "2026-11",
           "tense": "completed"
         }
       ],
@@ -3238,7 +3247,7 @@
         "https://www.esri.cao.go.jp/jp/stat/shouhi/gaiyou.pdf"
       ],
       "status": "draft",
-      "updated": "2026-11-14",
+      "updated": "2026-12-11",
       "path": "entities/trends/anxiety-multiplication.md"
     },
     "trend/b2b-ecommerce-expansion": {
@@ -3354,7 +3363,7 @@
         "note": "「建築物リフォーム・リニューアル需要の拡大」は、国土交通省の受注高調査を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
+        "valid_as_of": "2026-12-12",
         "recheck_by": "2027-02-15"
       },
       "evidence": [
@@ -3389,6 +3398,14 @@
           "retrieved": "primary",
           "as_of": "2025",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mlit.go.jp/report/press/joho04_hh_001392.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026年度第1四半期",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -3414,10 +3431,11 @@
       "sources": [
         "https://www.mlit.go.jp/report/press/joho04_hh_001375.html",
         "https://www.mlit.go.jp/report/press/content/002005995.pdf",
-        "https://j-reform.com/publish/pdf/jitsurei-R7-c.pdf"
+        "https://j-reform.com/publish/pdf/jitsurei-R7-c.pdf",
+        "https://www.mlit.go.jp/report/press/joho04_hh_001392.html"
       ],
       "status": "verified",
-      "updated": "2026-09-16",
+      "updated": "2026-12-12",
       "path": "entities/trends/building-renovation-market-expansion.md"
     },
     "trend/calm-minimalism-mood": {

@@ -3,7 +3,7 @@
   "contract_version": "card-excerpts/v1",
   "entries": {
     "trend/ai-visual-trust-expectation": {
-      "body_sha256": "42236bb6e65aa58a5b96cbda5da4a05337462e18bed7840283a6f1cd2f31a8ba",
+      "body_sha256": "56a113b49ab3d58e1d7036963dd6c745583254042920df5eac7ef922fe4e2cf9",
       "elements": {
         "1": {
           "accepted": "ゲッティイメージズが向かっていると主張する先は、AIを抽象的な象徴として描くのではなく、信頼・プライバシー・データ倫理への配慮を伴う人間中心の文脈で描くことへの期待である。",
@@ -28,8 +28,8 @@
           ]
         }
       },
-      "source_commit": "62a0eadd8511cbba157ea7c8f2931ab5843d9ce2",
-      "source_sha256": "bb52d9710796452fbee24bca68d8e89a32479d78f36620387cf8a3fad181c6f3",
+      "source_commit": "9973e5c9e6630eb2a277a49335cf42b90e6ca724",
+      "source_sha256": "daa799e470fd4819ccdc2881a67fdef316d97ea78ba6ec389812f07f05db065b",
       "superseded": [
         {
           "body_sha256": "cc44b4fd92be1664ae9c5025c529b1c304a016c6289cfb2db11542c678dde30a",
@@ -59,6 +59,35 @@
           },
           "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
           "source_sha256": "37fb11d85d27be9b601b16844d86ac99b9b2234434ae9f1249316c44c29bc9ac"
+        },
+        {
+          "body_sha256": "42236bb6e65aa58a5b96cbda5da4a05337462e18bed7840283a6f1cd2f31a8ba",
+          "elements": {
+            "1": {
+              "accepted": "ゲッティイメージズが向かっていると主張する先は、AIを抽象的な象徴として描くのではなく、信頼・プライバシー・データ倫理への配慮を伴う人間中心の文脈で描くことへの期待である。",
+              "accepted_sha256": "fe7bd3209947b0c216fe7d2a01e96cd1ee8f6cab13e5dfbecfe8f42b7636f8be",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "ゲッティイメージズが向かっていると主張する先は、AIを抽象的な象徴として描くのではなく、信頼・プライバシー・データ倫理への配慮を伴う人間中心の文脈で描くことへの期待である。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "AIを表現するビジュアルが「概念」から「人間の文脈」へ移行すると主張している。",
+              "accepted_sha256": "b1146b873f93d43fbb82492f5a40e4e110d8262762bfaabd01e70ac28b3a29cb",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "AIを表現するビジュアルが「概念」から「人間の文脈」へ移行すると主張している。"
+                }
+              ]
+            }
+          },
+          "source_commit": "62a0eadd8511cbba157ea7c8f2931ab5843d9ce2",
+          "source_sha256": "bb52d9710796452fbee24bca68d8e89a32479d78f36620387cf8a3fad181c6f3"
         }
       ]
     },
