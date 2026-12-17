@@ -22,13 +22,14 @@ naming:
   original_label: "トレンド2: 本物であることは今や具体性にこそある"
   note: "ゲッティイメージズのVisualGPSチームが年次レポートで示した3トレンドの1つ。視聴者・受け手自身がこの視線を自称する調査ではなく、素材販売企業が自社のリサーチとして提示している"
 freshness:
-  valid_as_of: "2026-10-22"
-  recheck_by: "2026-11-22"
+  valid_as_of: "2026-12-14"
+  recheck_by: "2027-01-14"
 evidence:
   - {field: kind, source: "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking", certainty: vendor, retrieved: primary, as_of: "2026-01-28", tense: intended}
   - {field: stage, source: "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking", certainty: vendor, retrieved: primary, as_of: "2026-01-28", tense: intended}
   - {field: time, source: "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking", certainty: attested, retrieved: primary, as_of: "2026-01-28", tense: completed}
-  - {field: current-status, source: "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking", certainty: attested, retrieved: primary, as_of: "2026-10-20", tense: completed}
+  - {field: current-status, source: "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking", certainty: attested, retrieved: primary, as_of: "2026-12-10", tense: completed}
+  - {field: current-status, source: "https://www.gettyimages.co.jp/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in", certainty: vendor, retrieved: primary, as_of: "2026-12-10", tense: intended}
 predictions:
   - {claim: "ゲッティイメージズ（VisualGPSチーム）が2027年前後に発表する次年度のクリエイティブトレンドレポートでも、「広く共感できる一般的なビジュアル」ではなく「具体性・個別性のあるビジュアル」を推奨する主張が継続する", by: "2027-06-30", resolved: null, outcome: null}
 channel_scope:
@@ -41,9 +42,10 @@ channels: []
 relations: []
 sources:
   - https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking
+  - https://www.gettyimages.co.jp/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in
   - https://www.wikidata.org/wiki/Q1520122
 status: draft
-updated: 2026-10-22
+updated: 2026-12-14
 ---
 
 # 「共感できる」一般性より具体性・個別性を求める視線
@@ -69,6 +71,14 @@ updated: 2026-10-22
 ゲッティイメージズという当事者の一次言明として確認できる事実である（`attested`）。一方、
 「視聴者が具体性・個別性のあるビジュアルにより強く反応する」という主張自体を裏づける独立した
 消費者調査・行動データは、今回の調査では確認できていない（`vendor`）。
+
+同じ発行元の「2026年クリエイティブトレンド中間チェック」（Dr. Rebecca Swift 紹介付き）は、本物志向について
+「磨き」や「演出」はもはや美学ではなく欠点と見なされ、「不完全さや具体性は、それ自体が信頼の手がかりとして機能する」と書く
+（ゲッティイメージズ自身の主張で `vendor`）。同じ箇所はアジア太平洋について、年初には本物らしさがより個人的・個別的に
+なっていると述べたがそれは今も変わらないとしたうえで、多くの市場では純粋な個人の自己表現よりも、他者・家族・コミュニティとの
+つながりを通じて集団的に表現されることが多い、と加える。例として台湾の伝統的な手作りの薬の写真と、「サラリーマン」の
+固定観念に反して家庭に深く関わる日本の父親像の写真を挙げる。「新たな世界規模の調査」で消費者の意識が各市場で一貫していると
+するが、調査名・n・時期は書かれておらず、数字の裏づけにならない。
 
 ## kind と stage の判定
 
@@ -99,6 +109,7 @@ updated: 2026-10-22
 
 ## 未着手
 
+- 2026-12-14 再確認: 主要出典はgettyimages.com では403で読めなかったが、日本語ミラー（gettyimages.co.jp の同一記事）はHTTP 200で本文を読んだ。トレンド2の本文と「真正性に関する重要な洞察」3項目は前回（10月22日）と同じ文言で、最終更新表示だけが2026年10月20日から2026年12月10日になっていた。中間チェック記事（同じく .co.jp）も読み、APAC では本物らしさが集団的に表現されるという但し書きを足元の根拠に加えた（`vendor`）。クリエイティブトレンド一覧（.co.jp）に2027年版は見当たらず、predictions は未判定のまま。独立した消費者調査・広告効果測定による裏づけは今回も得ていないので、kind・stage は変えない。**未読**: 中間チェック記事が言う「新たな世界規模の調査」の調査設計（名称・n・時期）
 - 2026-12-02 再確認: 主要出典 https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking は2回とも取得できず（client_error）、トレンド2の文言・最終更新日は今回読めていない（未確認）。このため freshness と updated は変えない。同じ発行元の https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in は読めた。ページに発行日・著者の明記は無く（末尾に Dr. Rebecca Swift の紹介のみ）、トレンド2（authenticity）について「Craft is no longer just an aesthetic choice. It's a credibility cue.」「Specificity and ritual over simple local casting」「Imperfections and messy compositions help create a more human, credible feel」と書き、APACでは本物らしさが個人の自己表現より家族・共同体に根ざすことが多いとしている。調査への言及は「A new global survey confirms consumer attitudes are consistent across markets」の1文だけで、調査名・n・時期は書かれておらず数字の裏づけにならない（vendor・未確認）。2027年版レポートは公式ドメインの検索で見つからず、predictions は未判定
 - 2026年10月22日にゲッティイメージズのレポート（https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking）を再確認した。最終更新日の表示が
   2026年9月14日から2026年10月20日に変わっていたが、トレンド2の本文と「真正性に関する重要な洞察」

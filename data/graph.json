@@ -8334,8 +8334,8 @@
         "note": "ゲッティイメージズのVisualGPSチームが年次レポートで示した3トレンドの1つ。視聴者・受け手自身がこの視線を自称する調査ではなく、素材販売企業が自社のリサーチとして提示している"
       },
       "freshness": {
-        "valid_as_of": "2026-10-22",
-        "recheck_by": "2026-11-22"
+        "valid_as_of": "2026-12-14",
+        "recheck_by": "2027-01-14"
       },
       "evidence": [
         {
@@ -8367,8 +8367,16 @@
           "source": "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking",
           "certainty": "attested",
           "retrieved": "primary",
-          "as_of": "2026-10-20",
+          "as_of": "2026-12-10",
           "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.gettyimages.co.jp/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in",
+          "certainty": "vendor",
+          "retrieved": "primary",
+          "as_of": "2026-12-10",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -8387,10 +8395,11 @@
       "relations": [],
       "sources": [
         "https://www.gettyimages.com/visualgps/creative-trends/technology/2026-visual-trends-were-tracking",
+        "https://www.gettyimages.co.jp/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in",
         "https://www.wikidata.org/wiki/Q1520122"
       ],
       "status": "draft",
-      "updated": "2026-10-22",
+      "updated": "2026-12-14",
       "path": "entities/trends/specificity-over-relatability-expectation.md"
     },
     "trend/sports-participation-plateau": {
