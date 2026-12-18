@@ -276,7 +276,7 @@
       "source_sha256": "fd5709caee779726331fdaea42e63840cc6ff4da510d2ec3f3773f9ac06338dc"
     },
     "trend/care-workforce-shortage": {
-      "body_sha256": "9152a776f123c7c3f1206782d16636ac323ffb6ae33e5213f2e098537c512fea",
+      "body_sha256": "bc15046ada9e4e900a5b49b49d31182de1578875718fd31940fc4a5a64a72e1f",
       "elements": {
         "1": {
           "accepted": "厚生労働省は、介護人材を量と質の両面で確保するため、国と地域が「参入促進」「資質の向上」「労働環境・処遇の改善」を進めるための対策に総合的・計画的に取り組むとしている。",
@@ -301,8 +301,39 @@
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "2360fa1e759e0e49390f063eb38c7d7fe1f7305b8334da497f6ca9b1a207db06"
+      "source_commit": "c260e2c108992e8f7e73f175116080e51c150286",
+      "source_sha256": "73fc9f49da16fb9442a7c83201ea76a8fd94f298f3465f082013df62d06cf7d1",
+      "superseded": [
+        {
+          "body_sha256": "9152a776f123c7c3f1206782d16636ac323ffb6ae33e5213f2e098537c512fea",
+          "elements": {
+            "1": {
+              "accepted": "厚生労働省は、介護人材を量と質の両面で確保するため、国と地域が「参入促進」「資質の向上」「労働環境・処遇の改善」を進めるための対策に総合的・計画的に取り組むとしている。",
+              "accepted_sha256": "72d8215632f13c3b6517b704acf4547ae8113f04389f6146e35609cd17fcc02e",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "厚生労働省は、介護人材を量と質の両面で確保するため、国と地域が「参入促進」「資質の向上」「労働環境・処遇の改善」を進めるための対策に総合的・計画的に取り組むとしている。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "介護サービスの見込み量に対して必要な職員数が増え、利用者数の増加だけでなく、採用、育成、定着、外国人材、業務分担、テクノロジー活用を同時に設計する必要が高まっている。",
+              "accepted_sha256": "0cf7e1421db4ef041bd8c2a5aa065373f01b9e56d2f9ef923f1336f3fea76bef",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "介護サービスの見込み量に対して必要な職員数が増え、利用者数の増加だけでなく、採用、育成、定着、外国人材、業務分担、テクノロジー活用を同時に設計する必要が高まっている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "2360fa1e759e0e49390f063eb38c7d7fe1f7305b8334da497f6ca9b1a207db06"
+        }
+      ]
     },
     "trend/cashless-payment-expansion": {
       "body_sha256": "9b25644fa3246f286567cd8b4a5eae268dfe5f399ae84cbf792cb19985ead575",
