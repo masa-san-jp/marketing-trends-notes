@@ -3647,8 +3647,8 @@
         "note": "「介護人材の需給ギャップ拡大」は、厚生労働省の第9期介護保険事業計画に基づく必要数推計を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-19",
+        "recheck_by": "2027-03-19"
       },
       "evidence": [
         {
@@ -3682,6 +3682,14 @@
           "retrieved": "primary",
           "as_of": "2024-07-12",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mhlw.go.jp/content/12000000/001616652.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2024年度（10月1日現在）",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -3706,10 +3714,11 @@
       "relations": [],
       "sources": [
         "https://www.mhlw.go.jp/stf/newpage_02977.html",
-        "https://www.mhlw.go.jp/content/12004000/001274765.pdf"
+        "https://www.mhlw.go.jp/content/12004000/001274765.pdf",
+        "https://www.mhlw.go.jp/content/12000000/001616652.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-19",
       "path": "entities/trends/care-workforce-shortage.md"
     },
     "trend/cashless-payment-expansion": {
