@@ -22,13 +22,14 @@ naming:
   original_label: 介護職員の必要数の増加
   note: "「介護人材の需給ギャップ拡大」は、厚生労働省の第9期介護保険事業計画に基づく必要数推計を要約する記述的なラベル"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2026-12-19"
+  recheck_by: "2027-03-19"
 evidence:
   - {field: kind, source: "https://www.mhlw.go.jp/content/12004000/001274765.pdf", certainty: independent, retrieved: primary, as_of: "2022-2040年度", tense: completed}
   - {field: stage, source: "https://www.mhlw.go.jp/stf/newpage_02977.html", certainty: independent, retrieved: primary, as_of: "2022-2040年度", tense: completed}
   - {field: time, source: "https://www.mhlw.go.jp/content/12004000/001274765.pdf", certainty: independent, retrieved: primary, as_of: "2022-2040年度", tense: completed}
   - {field: current-status, source: "https://www.mhlw.go.jp/stf/newpage_02977.html", certainty: attested, retrieved: primary, as_of: "2024-07-12", tense: intended}
+  - {field: current-status, source: "https://www.mhlw.go.jp/content/12000000/001616652.pdf", certainty: independent, retrieved: primary, as_of: "2024年度（10月1日現在）", tense: completed}
 predictions:
   - {claim: "2026年度の介護職員必要数が第9期推計の約240万人となり、2022年度の約215万人を上回る", by: "2027-12", resolved: null, outcome: null}
   - {claim: "厚生労働省の次回公表で、「参入促進」「資質の向上」「労働環境・処遇の改善」の3方針に基づく対策（入門的研修、認証評価制度、多様な働き方支援等）の実施が継続して確認される", by: "2027-12", resolved: null, outcome: null}
@@ -41,8 +42,9 @@ relations: []
 sources:
   - https://www.mhlw.go.jp/stf/newpage_02977.html
   - https://www.mhlw.go.jp/content/12004000/001274765.pdf
+  - https://www.mhlw.go.jp/content/12000000/001616652.pdf
 status: verified
-updated: 2026-11-15
+updated: 2026-12-19
 ---
 
 # 介護人材の需給ギャップ拡大
@@ -64,6 +66,8 @@ updated: 2026-11-15
 ## 足元の根拠（完了した事実）
 
 介護サービスの見込み量に対して必要な職員数が増え、利用者数の増加だけでなく、採用、育成、定着、外国人材、業務分担、テクノロジー活用を同時に設計する必要が高まっている。厚生労働省の第9期介護保険事業計画に基づく推計では、介護職員は2022年度の約215万人に対し、2026年度に約240万人、2040年度に約272万人が必要となる。
+
+一方、実績の側では、厚生労働省「介護職員数の推移」（「介護サービス施設・事業所調査」、各年度10月1日現在・常勤非常勤の実人員）が、介護職員数を2022年度215.4万人、2023年度212.6万人、2024年度212.6万人（総合事業を含む）と示している（グラフ画像から読み取った値。同資料は要介護（支援）認定者数を2024年度720万人とする）。必要数の推計の起点である約215万人から、2024年度までに実績は増えていない。
 
 これはサービス見込み量などに基づく必要数の推計であり、実際の採用可能数、賃金、離職、サービス品質、地域差を直接表すものではない。必要数の増加だけで事業所の不足人数や利用者の待機状況を算定することはできない。
 
@@ -89,6 +93,7 @@ updated: 2026-11-15
 
 ## 未着手
 
+- 2026年12月19日、厚生労働省ページ（newpage_02977.html）と別紙1（001274765.pdf）を再読し、必要数（2026年度約240万人・2040年度約272万人、2022年度約215万人比）が変わっていないことを確認した。ページには令和8年度の入門的研修の実施予定、令和7年度の入門的研修の実施状況、認証評価制度の実施状況（令和8年4月1日現在）が新たに載っているが、都道府県別の一覧表であり、全国合計は読んでいない（未読）。2025年度以降の職員数実績は、同ページの職員数推移資料に載っておらず未確認
 - 2026年9月20日、既存sourcesにあった厚生労働省「介護人材確保に向けた取組」ページ（newpage_02977.html）を実読し、「参入促進」「資質の向上」「労働環境・処遇の改善」の方針を見出している未来として追記した
 - 必要数、現有人材、求人、採用、離職、賃金、サービス休止を地域・職種別に追う
 - 研修、外国人材、業務分担、ICT導入が定着と品質に与える影響を比較する
