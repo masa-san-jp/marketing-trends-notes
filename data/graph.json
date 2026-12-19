@@ -3739,7 +3739,7 @@
         "note": "「国内キャッシュレス決済の拡大」は、経済産業省の年次比率を要約するための記述的なラベル。消費者が拡大現象をこの語で自称することは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
+        "valid_as_of": "2026-12-20",
         "recheck_by": "2027-02-15"
       },
       "evidence": [
@@ -3774,6 +3774,14 @@
           "retrieved": "primary",
           "as_of": "2026-03-31",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.meti.go.jp/press/2025/03/20260331006/20260331006.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2018-2025",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -3802,7 +3810,7 @@
         "https://www.meti.go.jp/policy/mono_info_service/cashless/index.html"
       ],
       "status": "verified",
-      "updated": "2026-09-21",
+      "updated": "2026-12-20",
       "path": "entities/trends/cashless-payment-expansion.md"
     },
     "trend/cloud-service-adoption": {
