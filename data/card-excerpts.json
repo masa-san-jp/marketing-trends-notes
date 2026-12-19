@@ -305,7 +305,7 @@
       "source_sha256": "2360fa1e759e0e49390f063eb38c7d7fe1f7305b8334da497f6ca9b1a207db06"
     },
     "trend/cashless-payment-expansion": {
-      "body_sha256": "9b25644fa3246f286567cd8b4a5eae268dfe5f399ae84cbf792cb19985ead575",
+      "body_sha256": "38ed30b7cd9f46a8edaf526da975eed6e426e06edabd87e7d23b6648238b4136",
       "elements": {
         "1": {
           "accepted": "経済産業省は、キャッシュレス決済比率を将来的に80％（国内指標）へ、2030年までに中間目標として65％へ引き上げることを目指している。",
@@ -330,8 +330,39 @@
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "af4db7016b8ab485614392be79aa5c1f1489e26a9a007f3829008d3404131824"
+      "source_commit": "3cac543f2594f922990edd3a1632e24406d5af93",
+      "source_sha256": "b95f83f26e58529fcbf731031c1b2b76b076317a29ef3c004cf6524ce5bb043e",
+      "superseded": [
+        {
+          "body_sha256": "9b25644fa3246f286567cd8b4a5eae268dfe5f399ae84cbf792cb19985ead575",
+          "elements": {
+            "1": {
+              "accepted": "経済産業省は、キャッシュレス決済比率を将来的に80％（国内指標）へ、2030年までに中間目標として65％へ引き上げることを目指している。",
+              "accepted_sha256": "c64fa216e27da80a9cff2ff995b4d4f0544e62687fc2db1485a48a4d6b8a7073",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "経済産業省は、キャッシュレス決済比率を将来的に80％（国内指標）へ、2030年までに中間目標として65％へ引き上げることを目指している。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "既存の足元の根拠にある2025年実績58.0％は、2030年目標65%に向けて上昇を続けている段階にある。",
+              "accepted_sha256": "0850f8f07b84f05237a2374a6dc2c1df051ce34238512f63922ca00aff0b0907",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "既存の足元の根拠にある2025年実績58.0％は、2030年目標65%に向けて上昇を続けている段階にある。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "af4db7016b8ab485614392be79aa5c1f1489e26a9a007f3829008d3404131824"
+        }
+      ]
     },
     "trend/cloud-service-adoption": {
       "body_sha256": "b69ee81ff0154aba67d0138d14e03c51c9e5beb9818840c7cb35e18a8bd227d4",
