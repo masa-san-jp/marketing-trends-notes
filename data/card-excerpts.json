@@ -334,9 +334,20 @@
       "source_sha256": "af4db7016b8ab485614392be79aa5c1f1489e26a9a007f3829008d3404131824"
     },
     "trend/cloud-service-adoption": {
-      "body_sha256": "b69ee81ff0154aba67d0138d14e03c51c9e5beb9818840c7cb35e18a8bd227d4",
+      "body_sha256": "e5814de2f8cdccca7c87c84b496875c1b146ee03b6932454059f51fd8c1d5403",
       "elements": {
         "1": {
+          "accepted": "クラウドを使うことが一部の先進企業だけの選択ではなく、企業の業務基盤に組み込まれる方向が続いている。",
+          "accepted_sha256": "7fee006b6d6f13cd731003d0f7a74add8f5ccd773f9afa152ce11e9da46ba72e",
+          "attempts": [
+            {
+              "attempt": 1,
+              "failures": [],
+              "value": "クラウドを使うことが一部の先進企業だけの選択ではなく、企業の業務基盤に組み込まれる方向が続いている。"
+            }
+          ]
+        },
+        "2": {
           "accepted": "クラウド基盤サービスの市場は、AIの本番稼働フェーズへの移行を主因として、今後も拡大が続くと予測されている。",
           "accepted_sha256": "891159029938d50586de9461d74ec929d81691485ebed10baad984846c4d059a",
           "attempts": [
@@ -346,21 +357,41 @@
               "value": "クラウド基盤サービスの市場は、AIの本番稼働フェーズへの移行を主因として、今後も拡大が続くと予測されている。"
             }
           ]
-        },
-        "2": {
-          "accepted": "企業の業務基盤に組み込まれる方向が続いている",
-          "accepted_sha256": "3c4ea3ad39f141d2caefe61f9e66d5ff69f70f2c5740bf1b5316385af75eb0e6",
-          "attempts": [
-            {
-              "attempt": 1,
-              "failures": [],
-              "value": "企業の業務基盤に組み込まれる方向が続いている"
-            }
-          ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "6d5aff7412b362b88d15f4cee78306e4eff5324d0115e35e6e1099755b7423df"
+      "source_commit": "a14a0cb5f493bfedc6d5c7660acddce9c1de0374",
+      "source_sha256": "dff73f381dad7af74a193d9bf13eb5cbd7a6f4234920cbb325508f35d415cf5a",
+      "superseded": [
+        {
+          "body_sha256": "b69ee81ff0154aba67d0138d14e03c51c9e5beb9818840c7cb35e18a8bd227d4",
+          "elements": {
+            "1": {
+              "accepted": "クラウド基盤サービスの市場は、AIの本番稼働フェーズへの移行を主因として、今後も拡大が続くと予測されている。",
+              "accepted_sha256": "891159029938d50586de9461d74ec929d81691485ebed10baad984846c4d059a",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "クラウド基盤サービスの市場は、AIの本番稼働フェーズへの移行を主因として、今後も拡大が続くと予測されている。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "企業の業務基盤に組み込まれる方向が続いている",
+              "accepted_sha256": "3c4ea3ad39f141d2caefe61f9e66d5ff69f70f2c5740bf1b5316385af75eb0e6",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "企業の業務基盤に組み込まれる方向が続いている"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "6d5aff7412b362b88d15f4cee78306e4eff5324d0115e35e6e1099755b7423df"
+        }
+      ]
     },
     "trend/cosmetics-overseas-expansion": {
       "body_sha256": "6c01e375591c7764a984eb4aeba7f12edfcf5da9d75de5c3a7c0512a4b97334a",
