@@ -3832,8 +3832,8 @@
         "note": "「企業のクラウドサービス利用定着」は、総務省調査の利用率推移を要約する記述的なラベル。企業がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-21",
+        "recheck_by": "2027-03-21"
       },
       "evidence": [
         {
@@ -3896,7 +3896,7 @@
         "https://www.yano.co.jp/press-release/show/press_id/4055"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-21",
       "path": "entities/trends/cloud-service-adoption.md"
     },
     "trend/cosmetics-overseas-expansion": {
