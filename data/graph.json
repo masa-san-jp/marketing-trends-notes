@@ -4695,8 +4695,8 @@
         "note": "「国内旅行消費の拡大」は、観光庁の旅行・観光消費動向調査を要約するための記述的なラベル。旅行者の自称ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-22",
+        "recheck_by": "2027-03-22"
       },
       "evidence": [
         {
@@ -4730,6 +4730,22 @@
           "retrieved": "primary",
           "as_of": "2026-03-27",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mlit.go.jp/kankocho/content/002027458.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2025",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mlit.go.jp/kankocho/content/002046306.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-Q3",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -4755,10 +4771,12 @@
       "sources": [
         "https://www.mlit.go.jp/kankocho/news02_00074.html",
         "https://www.mlit.go.jp/kankocho/content/001981888.pdf",
-        "https://www.mlit.go.jp/kankocho/news02_00077.html"
+        "https://www.mlit.go.jp/kankocho/news02_00077.html",
+        "https://www.mlit.go.jp/kankocho/content/002027458.pdf",
+        "https://www.mlit.go.jp/kankocho/content/002046306.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-22",
       "path": "entities/trends/domestic-travel-consumption-expansion.md"
     },
     "trend/electrified-vehicle-adoption": {
