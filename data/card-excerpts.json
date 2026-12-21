@@ -626,16 +626,16 @@
       "source_sha256": "402879dd019ba393b37881f2cc062a4cc673bb66e8acebb97c48d79817aaa678"
     },
     "trend/domestic-travel-consumption-expansion": {
-      "body_sha256": "974722bace164ebf93754f003f621069f237bb4a9b537b5aa09d0e546107f423",
+      "body_sha256": "963b50f5b3d6b666ce35fa34452fe7be0473639ea164481ac69378b2c8de4666",
       "elements": {
         "1": {
-          "accepted": "国内交流（国内旅行）をさらに拡大させること",
-          "accepted_sha256": "39a165cd3de0487c39876dac51c1885d128b46fbeb110b8c1879254fe0c681a6",
+          "accepted": "国は、休暇の分散や旅行需要の平準化を通じて、国内交流（国内旅行）をさらに拡大させることを2026年度からの5年間の政策方針としている。",
+          "accepted_sha256": "8f10b044136790fa457fe51911a750e80c9fe5ff8c05e80a710e6702d93b3cb9",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "国内交流（国内旅行）をさらに拡大させること"
+              "value": "国は、休暇の分散や旅行需要の平準化を通じて、国内交流（国内旅行）をさらに拡大させることを2026年度からの5年間の政策方針としている。"
             }
           ]
         },
@@ -651,8 +651,39 @@
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "81e1cc0b1ccc07567532f75ab66548571524245f6b34c34da0806b98ff743d1d"
+      "source_commit": "4c8382b5789e7cbe94e059f9da39c3e57c35ee58",
+      "source_sha256": "3f8b85ee0320592536d62f3350f735ba175e302b644a48232c5a77782ec5e4b3",
+      "superseded": [
+        {
+          "body_sha256": "974722bace164ebf93754f003f621069f237bb4a9b537b5aa09d0e546107f423",
+          "elements": {
+            "1": {
+              "accepted": "国内交流（国内旅行）をさらに拡大させること",
+              "accepted_sha256": "39a165cd3de0487c39876dac51c1885d128b46fbeb110b8c1879254fe0c681a6",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "国内交流（国内旅行）をさらに拡大させること"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "地方誘客をより一層進めるため、地方部への訪問意欲の高いリピーターや地方部における延べ宿泊者数に関する目標を新たに定めるとしている。",
+              "accepted_sha256": "afe9f5fe960c84955f29bdb16811787e0fa39cca4ce6f06c0d509ec891da11ae",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "地方誘客をより一層進めるため、地方部への訪問意欲の高いリピーターや地方部における延べ宿泊者数に関する目標を新たに定めるとしている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "81e1cc0b1ccc07567532f75ab66548571524245f6b34c34da0806b98ff743d1d"
+        }
+      ]
     },
     "trend/electrified-vehicle-adoption": {
       "body_sha256": "6b74761185efa0d1af6cf7b53ae7adb6e9a309cf188e5ad7d7548ea8ce48b706",
