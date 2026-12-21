@@ -22,13 +22,15 @@ naming:
   original_label: 日本人の国内旅行消費額の増加
   note: "「国内旅行消費の拡大」は、観光庁の旅行・観光消費動向調査を要約するための記述的なラベル。旅行者の自称ではない"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2026-12-22"
+  recheck_by: "2027-03-22"
 evidence:
   - {field: kind, source: "https://www.mlit.go.jp/kankocho/news02_00074.html", certainty: independent, retrieved: primary, as_of: "2025", tense: completed}
   - {field: stage, source: "https://www.mlit.go.jp/kankocho/content/001981888.pdf", certainty: independent, retrieved: primary, as_of: "2025", tense: completed}
   - {field: time, source: "https://www.mlit.go.jp/kankocho/content/001981888.pdf", certainty: independent, retrieved: primary, as_of: "2016-2025", tense: completed}
   - {field: current-status, source: "https://www.mlit.go.jp/kankocho/news02_00077.html", certainty: attested, retrieved: primary, as_of: "2026-03-27", tense: intended}
+  - {field: current-status, source: "https://www.mlit.go.jp/kankocho/content/002027458.pdf", certainty: independent, retrieved: primary, as_of: "2025", tense: completed}
+  - {field: current-status, source: "https://www.mlit.go.jp/kankocho/content/002046306.pdf", certainty: independent, retrieved: primary, as_of: "2026-Q3", tense: completed}
 predictions:
   - {claim: "2026年の日本人国内旅行消費額が2025年の26兆7,746億円を下回らない", by: "2027-12", resolved: null, outcome: null}
   - {claim: "第5次観光立国推進基本計画の計画期間（2026〜2030年度）で、休暇の分散・旅行需要の平準化等の施策により地方部における延べ宿泊者数が拡大方向で推移する", by: "2030-06", resolved: null, outcome: null}
@@ -42,8 +44,10 @@ sources:
   - https://www.mlit.go.jp/kankocho/news02_00074.html
   - https://www.mlit.go.jp/kankocho/content/001981888.pdf
   - https://www.mlit.go.jp/kankocho/news02_00077.html
+  - https://www.mlit.go.jp/kankocho/content/002027458.pdf
+  - https://www.mlit.go.jp/kankocho/content/002046306.pdf
 status: verified
-updated: 2026-11-15
+updated: 2026-12-22
 ---
 
 # 国内旅行消費の拡大
@@ -67,6 +71,10 @@ updated: 2026-11-15
 観光庁の2025年年間速報では、日本人の国内旅行消費額は26兆7,746億円で前年比6.4％増、延べ旅行者数は5億5,366万人で前年比2.5％増、旅行単価は48,359円で前年比3.8％増だった。消費額と旅行単価は暦年で過去最高とされている。
 
 公表資料の時系列では、国内旅行消費額は2022年17兆1,609億円、2023年21兆9,101億円、2024年25兆1,536億円、2025年26兆7,746億円と増えている。ただし、2025年10-12月期は前年同期比で消費額が減少しており、短期の四半期変動と年間の拡大は分けて読む必要がある。
+
+2026年4月30日の確報（観光庁、2026-12-22に原典PDFを確認）で、2025年は速報から微修正された。日本人国内旅行消費額は26兆7,845億円（前年比6.5%増、宿泊21兆7,211億円・日帰り5兆634億円）、延べ旅行者数は5億5,313万人（同2.4%増）、旅行単価は48,424円／人（同3.9%増）である。上の速報値（26兆7,746億円など）は確報で置き換わる。
+
+2026年の四半期は、1-3月期が5兆9,822億円（前年同期比6.0%増、2次速報）、4-6月期が7兆4,695億円（同10.7%増、2次速報、4-6月期として過去最高）、7-9月期が8兆4,354億円（同4.3%増、1次速報、資料は「過去最高」と記す）である。一方、延べ旅行者数は7-9月期が1億6,046万人（同0.5%減）で、日帰りは6,860万人（同3.6%減）、宿泊は9,186万人（同1.8%増）だった。旅行単価は52,569円／人（同4.9%増）で、2026年に入ってからの消費額の伸びは旅行者数よりも単価の上昇が支えている。
 
 ## kind と stage の判定
 
@@ -93,4 +101,6 @@ updated: 2026-11-15
 - 2026年9月21日、観光庁「観光立国推進基本計画」（第5次、2026年3月27日閣議決定）の報道発表を実読し、国内交流拡大の政策方針を見出している未来として追記した。地方部延べ宿泊者数等の具体的な数値目標はまだ確認できていない
 - 旅行目的、地域、宿泊・日帰り、交通・宿泊・飲食・買物の内訳を時系列で分解する
 - 価格上昇と旅行回数・旅行者数の寄与を分けて確認する
-- 2026年の年間速報で予測を答え合わせする
+- 2026年の年間速報で予測を答え合わせする。2026-12-22時点で公表済みなのは1-3月期・4-6月期（2次速報）と7-9月期（1次速報）までで、10-12月期は未公表
+- 2026-12-22に確報（2025年）と2026年1-3月期・4-6月期・7-9月期の概要PDFを実読した。月別・都道府県別・目的別の集計表（Excel）は未読
+- 単価の上昇のうち物価（名目）と旅行内容の寄与は、この資料からは分けられない。観光庁の概要PDFに実質化した数字は無く、未確認
