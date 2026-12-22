@@ -4298,8 +4298,8 @@
         "note": "「暗号資産利用者の拡大」は、金融庁の金融審議会議事録に示された国内口座数・取引金額を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-23",
+        "recheck_by": "2027-03-23"
       },
       "evidence": [
         {
@@ -4333,6 +4333,14 @@
           "retrieved": "primary",
           "as_of": "2026-04",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.fsa.go.jp/common/diet/221/index.html",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-07-15",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -4357,10 +4365,11 @@
       "relations": [],
       "sources": [
         "https://www.fsa.go.jp/singi/kessaiseido_wg/gijiroku/20240925.html",
-        "https://www.fsa.go.jp/common/diet/221/02/03.pdf"
+        "https://www.fsa.go.jp/common/diet/221/02/03.pdf",
+        "https://www.fsa.go.jp/common/diet/221/index.html"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-23",
       "path": "entities/trends/crypto-asset-user-expansion.md"
     },
     "trend/digital-disengagement-intention": {
