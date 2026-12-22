@@ -510,7 +510,7 @@
       "source_sha256": "3b4cf668e11985c45e5c971128ce3f82dcce2e9a24d56f29ea27a0b255d31487"
     },
     "trend/crypto-asset-user-expansion": {
-      "body_sha256": "8af6afa67bbfd7dec94462f85e6a9d746859caa208e7394842fdd78f08201d77",
+      "body_sha256": "38778464177a009ede84fbf015a615ea620b0315f6dc30a959a547cb9dd4a8fd",
       "elements": {
         "1": {
           "accepted": "国内の個人投資家・機関投資家の双方が、暗号資産を長期的な値上がりや分散投資の機会として捉える姿勢を強めている。",
@@ -535,8 +535,39 @@
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "378d60393299f37692748a9fd8f362a569ef58e8585c68a8155de8a98adc9712"
+      "source_commit": "abb8945bbe9623a25189d6920a639cd899411289",
+      "source_sha256": "7549713012e4f07669b4afe3bb14337d7415c2f6c557171e6b82908405afbba2",
+      "superseded": [
+        {
+          "body_sha256": "8af6afa67bbfd7dec94462f85e6a9d746859caa208e7394842fdd78f08201d77",
+          "elements": {
+            "1": {
+              "accepted": "国内の個人投資家・機関投資家の双方が、暗号資産を長期的な値上がりや分散投資の機会として捉える姿勢を強めている。",
+              "accepted_sha256": "04e5f6e8649ce284136cd6f9b239be28c814d3fb281d5f3ba2e477820cc04288",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "国内の個人投資家・機関投資家の双方が、暗号資産を長期的な値上がりや分散投資の機会として捉える姿勢を強めている。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "国内の暗号資産取引は、限られた投資家向けの論点から、口座数・取引規模・事業者保護を含む金融サービスの利用論点へ広がっている。",
+              "accepted_sha256": "ce6a6cc87785231f5b9a37e2d13abc7723a59a35539ecb9af94fcaf14ab1c5df",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "国内の暗号資産取引は、限られた投資家向けの論点から、口座数・取引規模・事業者保護を含む金融サービスの利用論点へ広がっている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "378d60393299f37692748a9fd8f362a569ef58e8585c68a8155de8a98adc9712"
+        }
+      ]
     },
     "trend/digital-disengagement-intention": {
       "body_sha256": "6cea03812e623e7c5eed1d6e001d05ef4da65c6a2991997d47018312bcfc0f12",
