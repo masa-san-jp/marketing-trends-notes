@@ -4593,8 +4593,8 @@
         "note": "「デジタル教科書の実用化」は、文部科学省の導入方針と活用調査を要約するための記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-24",
+        "recheck_by": "2027-03-24"
       },
       "evidence": [
         {
@@ -4636,6 +4636,22 @@
           "retrieved": "primary",
           "as_of": "2026-04-07",
           "tense": "intended"
+        },
+        {
+          "field": "law-enactment",
+          "source": "https://www.mext.go.jp/content/20260617-mxt_kyokasyo01-000050583_1.pdf",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-06-17",
+          "tense": "completed"
+        },
+        {
+          "field": "adopter-intent",
+          "source": "https://www.mext.go.jp/content/20261130-mxt_kyokasyo01-000045017_1.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-11-30",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -4647,6 +4663,12 @@
         },
         {
           "claim": "「学校教育法等の一部を改正する法律案」が国会で成立し、デジタルな形態を含む教科書が紙の教科書と同様に検定・採択・無償給与の対象となる",
+          "by": "2027-06",
+          "resolved": "2026-12-24",
+          "outcome": "hit"
+        },
+        {
+          "claim": "文部科学省の「デジタルな形態を含む教科書の発行・採択等の指針に関する検討会議」の方針どおり、全てがデジタルの教科書は小学校高学年以上の外国語等に限って認められ、小学校低学年・中学年では認められない形で大臣指針が策定・公表される",
           "by": "2027-06",
           "resolved": null,
           "outcome": null
@@ -4665,7 +4687,7 @@
         "https://www.mext.go.jp/b_menu/activity/detail/2026/20260407.html"
       ],
       "status": "verified",
-      "updated": "2026-09-21",
+      "updated": "2026-12-24",
       "path": "entities/trends/digital-textbook-practical-adoption.md"
     },
     "trend/domestic-travel-consumption-expansion": {
