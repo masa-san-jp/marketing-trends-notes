@@ -597,7 +597,7 @@
       "source_sha256": "f073e00ce665a6108010b7c6d3eb615f6c9bc385ace90f168551408b5f91a82d"
     },
     "trend/digital-textbook-practical-adoption": {
-      "body_sha256": "0f2b8ca6f56539c7993ab4195d61edf061854fe7042ddf7f2647d004ec431115",
+      "body_sha256": "5ab7ae2955dc39195a10957bb95203aa903ee4e1751ad88f53a36f8377554105",
       "elements": {
         "1": {
           "accepted": "文部科学省は、デジタルな形態を含む教科書を紙の教科書と同様に「教科書」として位置づけ、使用義務・検定・採択・無償給与の対象とすることを目指している。",
@@ -611,19 +611,50 @@
           ]
         },
         "2": {
-          "accepted": "学習者用デジタル教科書は、試行的な実証から学校で日常的に使う実用段階へ移っている。",
-          "accepted_sha256": "2cb6f9154e1025d0a0328671c8a1d226e0bddd2ccb2cfc351015fe6ca846bd34",
+          "accepted": "紙・デジタルそれぞれの良さを生かした教科書作りができるようにしたい",
+          "accepted_sha256": "6ac0fef0978e06a23dafb3a34ca3773dc3353d4384538a71696ac2642ad425be",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "学習者用デジタル教科書は、試行的な実証から学校で日常的に使う実用段階へ移っている。"
+              "value": "紙・デジタルそれぞれの良さを生かした教科書作りができるようにしたい"
             }
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "402879dd019ba393b37881f2cc062a4cc673bb66e8acebb97c48d79817aaa678"
+      "source_commit": "6aa33e7ecd80d3c8161819a632f86ea8d9f25fd3",
+      "source_sha256": "0a9f6361b8f71913946f566e63a28b48631de9485ab78cf0ae9307a2e5fa8694",
+      "superseded": [
+        {
+          "body_sha256": "0f2b8ca6f56539c7993ab4195d61edf061854fe7042ddf7f2647d004ec431115",
+          "elements": {
+            "1": {
+              "accepted": "文部科学省は、デジタルな形態を含む教科書を紙の教科書と同様に「教科書」として位置づけ、使用義務・検定・採択・無償給与の対象とすることを目指している。",
+              "accepted_sha256": "a64f4bf327216ab7343f1a50d50c61b16cd5fa7a3045a685aea1f7a7130e4905",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "文部科学省は、デジタルな形態を含む教科書を紙の教科書と同様に「教科書」として位置づけ、使用義務・検定・採択・無償給与の対象とすることを目指している。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "学習者用デジタル教科書は、試行的な実証から学校で日常的に使う実用段階へ移っている。",
+              "accepted_sha256": "2cb6f9154e1025d0a0328671c8a1d226e0bddd2ccb2cfc351015fe6ca846bd34",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "学習者用デジタル教科書は、試行的な実証から学校で日常的に使う実用段階へ移っている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "402879dd019ba393b37881f2cc062a4cc673bb66e8acebb97c48d79817aaa678"
+        }
+      ]
     },
     "trend/domestic-travel-consumption-expansion": {
       "body_sha256": "974722bace164ebf93754f003f621069f237bb4a9b537b5aa09d0e546107f423",
