@@ -4117,8 +4117,8 @@
         "note": "文化庁の調査・政策資料で扱われる論点を参照したKBラベルであり、クリエイター全体が自称する市場名ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-25",
+        "recheck_by": "2027-03-25"
       },
       "evidence": [
         {
@@ -4152,6 +4152,30 @@
           "retrieved": "primary",
           "as_of": "2025-12-24",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/chosakukensha_fumei/tyosakubutsu/index.html",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-12-25",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/chosakuken/pdf/94377001_01.pdf",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-03-10",
+          "tense": "completed"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.bunka.go.jp/seisaku/chosakuken/",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-12-23",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -4170,12 +4194,14 @@
       "relations": [],
       "sources": [
         "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/seisaku/r06_04/",
+        "https://www.bunka.go.jp/seisaku/chosakuken/seidokaisetsu/chosakukensha_fumei/tyosakubutsu/index.html",
+        "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/chosakuken/pdf/94377001_01.pdf",
         "https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/chosakuken/index.html",
         "https://www.bunka.go.jp/prmagazine/rensai/news/news_019.html",
         "https://www.bunka.go.jp/seisaku/chosakuken/"
       ],
       "status": "verified",
-      "updated": "2026-09-17",
+      "updated": "2026-12-25",
       "path": "entities/trends/creator-rights-compensation-transparency.md"
     },
     "trend/cross-border-ecommerce-expansion": {
