@@ -452,33 +452,64 @@
       ]
     },
     "trend/creator-rights-compensation-transparency": {
-      "body_sha256": "91ac39e6c511541a5f15581c9752f61774686a06fc36c10f1228e534a1700fad",
+      "body_sha256": "23cf4c9bc06aa5560ccb371c3bb1544b6e4f798055085ad22435992dff2aadc1",
       "elements": {
         "1": {
-          "accepted": "権利情報・契約・利用・対価を追える基盤を整える方向",
-          "accepted_sha256": "e42a6bc58c33042d321a77772efbc04b02466b9c4f8f998d475320fd0147fc7f",
+          "accepted": "これは、休眠著作物・権利者不明作品の利用機会を広げると同時に、権利者にとっては「使われているが対価が届いていない」状態を補償金という形で可視化する制度でもある。",
+          "accepted_sha256": "8c2fe589cc1144f42057f26b6250065cef6bfaad7afc5298f1afdfbc7f99628a",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "権利情報・契約・利用・対価を追える基盤を整える方向"
+              "value": "これは、休眠著作物・権利者不明作品の利用機会を広げると同時に、権利者にとっては「使われているが対価が届いていない」状態を補償金という形で可視化する制度でもある。"
             }
           ]
         },
         "2": {
-          "accepted": "休眠著作物・権利者不明作品の利用機会を広げると同時に、権利者にとっては「使われているが対価が届いていない」状態を補償金という形で可視化する制度でもある",
-          "accepted_sha256": "d2aadec5fe7da6559940fe2dbe795ebc8ba4e7cb52c5ba6eeee6b772b5f65c6f",
+          "accepted": "文化庁は個人クリエイター等の権利情報集約の仕組みや、デジタルプラットフォーム上の対価還元に関する調査研究を継続している。",
+          "accepted_sha256": "33fcc682061577bc251e6d4bac71935401fbfb3e20691609f239f19d3ae60222",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "休眠著作物・権利者不明作品の利用機会を広げると同時に、権利者にとっては「使われているが対価が届いていない」状態を補償金という形で可視化する制度でもある"
+              "value": "文化庁は個人クリエイター等の権利情報集約の仕組みや、デジタルプラットフォーム上の対価還元に関する調査研究を継続している。"
             }
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "dc493c6f1a32a1a7b4a9268c5846a7b7f527f1c29dd22cf315a73b3a07112841"
+      "source_commit": "55e2d345474e8fb45d250c7fbba2f8b0fe593acc",
+      "source_sha256": "1ce49c5402ec99f3704c2423ee9889a44ceb9b053b27ff2f30dbd04ca840cacc",
+      "superseded": [
+        {
+          "body_sha256": "91ac39e6c511541a5f15581c9752f61774686a06fc36c10f1228e534a1700fad",
+          "elements": {
+            "1": {
+              "accepted": "権利情報・契約・利用・対価を追える基盤を整える方向",
+              "accepted_sha256": "e42a6bc58c33042d321a77772efbc04b02466b9c4f8f998d475320fd0147fc7f",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "権利情報・契約・利用・対価を追える基盤を整える方向"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "休眠著作物・権利者不明作品の利用機会を広げると同時に、権利者にとっては「使われているが対価が届いていない」状態を補償金という形で可視化する制度でもある",
+              "accepted_sha256": "d2aadec5fe7da6559940fe2dbe795ebc8ba4e7cb52c5ba6eeee6b772b5f65c6f",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "休眠著作物・権利者不明作品の利用機会を広げると同時に、権利者にとっては「使われているが対価が届いていない」状態を補償金という形で可視化する制度でもある"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "dc493c6f1a32a1a7b4a9268c5846a7b7f527f1c29dd22cf315a73b3a07112841"
+        }
+      ]
     },
     "trend/cross-border-ecommerce-expansion": {
       "body_sha256": "b046a3d367773bbdc3a2b1bcaa5ccc30c6d01ee2fa96bd8dfa27c44a520d4218",
