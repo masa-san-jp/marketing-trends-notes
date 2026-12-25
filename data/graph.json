@@ -3560,8 +3560,8 @@
         "note": "「介護サービス利用の拡大」は、厚生労働省の介護給付費等実態統計を要約する記述的なラベルで、利用者の満足度や供給量を推定するものではない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-26",
+        "recheck_by": "2027-03-26"
       },
       "evidence": [
         {
@@ -3578,6 +3578,14 @@
           "certainty": "independent",
           "retrieved": "primary",
           "as_of": "2025-2026-02",
+          "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/dl/202609_gaiyou.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-09審査分",
           "tense": "completed"
         },
         {
@@ -3614,10 +3622,11 @@
       "sources": [
         "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/dl/202602_gaiyou.pdf",
         "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/dl/202603_gaiyou.pdf",
+        "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/2026/dl/202609_gaiyou.pdf",
         "https://www.mhlw.go.jp/toukei/saikin/hw/kaigo/kyufu/24/index.html"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-26",
       "path": "entities/trends/care-service-utilization-expansion.md"
     },
     "trend/care-workforce-shortage": {
