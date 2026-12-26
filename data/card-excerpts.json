@@ -742,16 +742,16 @@
       "source_sha256": "e56adba1c9f979de0be6f2ca3566cd128274135dcdfce74f167fa57b9c36ce47"
     },
     "trend/food-loss-reduction-institutionalization": {
-      "body_sha256": "cc9ee0a8d22f01217e8d1e6c653ca27cebadff0520422aeb78ef5ad42fa634be",
+      "body_sha256": "bfc75a1f10bae73ea18255058e988aa2556044ce6d3c22a5ab37c77be41435a2",
       "elements": {
         "1": {
-          "accepted": "食品ロスを2030年度までに大きく削減する数値目標",
-          "accepted_sha256": "b7a1302f5c9bc707e79c74b5410edf4b6bf56dd55b70e3635092ca2bfadec9c0",
+          "accepted": "政府は、食品ロスを2030年度までに大きく削減する数値目標を掲げている。",
+          "accepted_sha256": "30200d6500ddc291a5fa71591d1ba5db97658b9b633833da8e2d1bccda473a33",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "食品ロスを2030年度までに大きく削減する数値目標"
+              "value": "政府は、食品ロスを2030年度までに大きく削減する数値目標を掲げている。"
             }
           ]
         },
@@ -767,8 +767,39 @@
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "49afed603c5e5b1340e7db74012fdccf496c2f584f4bf7edc92cd0685b69fe51"
+      "source_commit": "0250bfbec472df08ecab7dceb08e702fd0175b3f",
+      "source_sha256": "17b881f488ac13fe8ed27faee718a0d8160d49ce0b4e500950001b2910e89d0e",
+      "superseded": [
+        {
+          "body_sha256": "cc9ee0a8d22f01217e8d1e6c653ca27cebadff0520422aeb78ef5ad42fa634be",
+          "elements": {
+            "1": {
+              "accepted": "食品ロスを2030年度までに大きく削減する数値目標",
+              "accepted_sha256": "b7a1302f5c9bc707e79c74b5410edf4b6bf56dd55b70e3635092ca2bfadec9c0",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "食品ロスを2030年度までに大きく削減する数値目標"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "食品ロスの削減が、個別の啓発キャンペーンだけでなく、法律、政府目標、事業者向けガイドライン、自治体・消費者との連携を通じて継続的に対応する領域になっている。",
+              "accepted_sha256": "e41454454b0febafd2f95da8faff3f068606e7f8274e276ec91affbaad710c17",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "食品ロスの削減が、個別の啓発キャンペーンだけでなく、法律、政府目標、事業者向けガイドライン、自治体・消費者との連携を通じて継続的に対応する領域になっている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "49afed603c5e5b1340e7db74012fdccf496c2f584f4bf7edc92cd0685b69fe51"
+        }
+      ]
     },
     "trend/foodservice-demand-recovery": {
       "body_sha256": "d0ed3942fa48ec0372d66ce6c77854870ee6f9bab0f408da7c0c43e165c5e7e9",

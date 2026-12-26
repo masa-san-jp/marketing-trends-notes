@@ -5068,8 +5068,8 @@
         "note": "「食品ロス削減対応の制度化」は、食品ロス量の推計と法制度・目標・ガイドラインの展開をfood-beverageの事業変化として要約する記述的なラベル。生活者や事業者がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-27",
+        "recheck_by": "2027-03-27"
       },
       "evidence": [
         {
@@ -5103,6 +5103,14 @@
           "retrieved": "primary",
           "as_of": "2025-03-25",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.caa.go.jp/notice/assets/consumer_education_cms201_260630_02.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2024",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -5130,10 +5138,14 @@
         "https://www.caa.go.jp/policies/policy/consumer_policy/information/food_loss/promote/assets/consumer_education_cms201_250325_01.pdf",
         "https://www.env.go.jp/press/press_00002.html",
         "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/index.html",
-        "https://www.maff.go.jp/j/press/shokuhin/recycle/260630.html"
+        "https://www.maff.go.jp/j/press/shokuhin/recycle/260630.html",
+        "https://www.env.go.jp/press/press_05155.html",
+        "https://www.caa.go.jp/notice/entry/046549/",
+        "https://www.caa.go.jp/notice/assets/consumer_education_cms201_260630_02.pdf",
+        "https://www.caa.go.jp/notice/assets/consumer_education_cms201_260630_03.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-27",
       "path": "entities/trends/food-loss-reduction-institutionalization.md"
     },
     "trend/foodservice-demand-recovery": {
