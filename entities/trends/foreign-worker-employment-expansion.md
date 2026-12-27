@@ -22,13 +22,14 @@ naming:
   original_label: 外国人労働者数の増加
   note: "「外国人雇用の拡大」は、厚生労働省の外国人雇用状況届出を要約する記述的なラベル"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2026-12-28"
+  recheck_by: "2027-03-28"
 evidence:
   - {field: kind, source: "https://www.mhlw.go.jp/stf/newpage_68794.html", certainty: independent, retrieved: primary, as_of: "2025-10", tense: completed}
   - {field: stage, source: "https://www.mhlw.go.jp/stf/newpage_68794.html", certainty: independent, retrieved: primary, as_of: "2007-2025", tense: completed}
   - {field: time, source: "https://www.mhlw.go.jp/stf/newpage_68794.html", certainty: independent, retrieved: primary, as_of: "2007-2025", tense: completed}
   - {field: current-status, source: "https://www.moj.go.jp/isa/applications/ssw/2024.03.29.kakugikettei.html", certainty: attested, retrieved: primary, as_of: "2024-03-29", tense: intended}
+  - {field: current-status, source: "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html", certainty: attested, retrieved: primary, as_of: "2026-12-15", tense: intended}
 predictions:
   - {claim: "次回公表される外国人労働者数が2025年10月末の2,571,037人を下回らない", by: "2027-12", resolved: null, outcome: null}
   - {claim: "特定技能の受入れ見込数の運用期間（令和6年4月〜令和11年3月）中に、1号特定技能外国人の在留者数が拡大再設定された見込数に向けて増加を続ける", by: "2029-03", resolved: null, outcome: null}
@@ -40,9 +41,11 @@ channels: []
 relations: []
 sources:
   - https://www.mhlw.go.jp/stf/newpage_68794.html
+  - https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html
+  - https://www.moj.go.jp/isa/content/001477968.pdf
   - https://www.moj.go.jp/isa/applications/ssw/2024.03.29.kakugikettei.html
 status: verified
-updated: 2026-11-15
+updated: 2026-12-28
 ---
 
 # 外国人雇用の拡大
@@ -56,6 +59,8 @@ updated: 2026-11-15
 各分野の受入れ見込数を再設定し、「自動車運送業」「鉄道」「林業」「木材産業」の4分野を新たに追加した
 としている。受入れ見込数の拡大に伴い、地域における外国人との共生社会の実現が受入れ企業の責務で
 あることも基本方針に明記したとしている。
+
+その後、2026年1月23日の閣議決定（分野別運用方針）で、特定技能に加えて2027年4月開始の育成就労も含む受入れ見込数が設定された。出入国在留管理庁の2026年12月15日付の発表（閣議決定）は、「受入れ見込数は基本方針において、５年ごとに設定し、大きな経済情勢の変化が生じない限りはこれを受入れ上限として運用する」としたうえで、分野全体の総数を変えずに2分野の配分を変更したと記す。航空分野は全体4,900人を特定技能1号4,600人・育成就労300人とし、介護分野は「即戦力として活躍する外国人の需要が高いことが判明した」として育成就労から20,000人を特定技能1号へ移し、特定技能1号146,900人・育成就労13,800人とした。同日の概要資料（001477968.pdf）によれば、2026年6月末の在留者数は1号特定技能外国人425,961人、技能実習生457,509人である。介護分野の配分変更の根拠として、2026年9月の有識者会議の案（資料3-2）は、介護の1号特定技能在留者数が2026年6月末で79,884人となり想定を上回るペースで増えていると記す（案の段階の資料。最終の決定内容は上記の12月15日発表で確認した）。
 
 これは政府が閣議決定した受入れ上限の再設定であり（`attested`）、外国人労働者本人や企業が「今後
 どこまで雇用・就労したいか」に答えた意向調査ではない。既存の足元の根拠にある2025年10月末の
@@ -89,6 +94,7 @@ updated: 2026-11-15
 
 ## 未着手
 
+- 2026年12月28日、出入国在留管理庁の2026年12月15日閣議決定の発表ページと概要PDFを実読し、見出している未来に追記した。2026年1月23日の閣議決定の原文（受入れ見込数の全分野合計）は直接取得できず、有識者会議資料（001453331.pdf、案の段階の表）で合計1,231,900人（特定技能805,700人・育成就労426,200人）を見たにとどまる（**未読**: 1月23日付の決定文そのもの）。外食業分野の在留資格認定証明書交付の一時停止措置の内容は、有識者会議の議事次第の題目を見ただけで本文は未読
 - 2026年9月21日、出入国在留管理庁の閣議決定発表（2024年3月29日）を実読し、特定技能受入れ見込数の拡大再設定を見出している未来として追記した
 - 国籍、在留資格、職種、地域、企業規模別に雇用の増加を分解する
 - 採用、入社後教育、翻訳、勤怠、評価、定着の実務負担を比較する
