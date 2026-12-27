@@ -829,16 +829,16 @@
       "source_sha256": "23705cb468018838c4b4dbb3ba96c34fbaf8c232aed815688ac1d87c21a873d8"
     },
     "trend/foreign-worker-employment-expansion": {
-      "body_sha256": "9e409844c7c5e89d94f1da4f276187a513fdecfb07c3514c3721c0509b2bbb91",
+      "body_sha256": "d38cbe603060f09367814bbed865aa473572843c93443b5fe58fbb70417c6979",
       "elements": {
         "1": {
-          "accepted": "特定技能制度の受入れ見込数（1号特定技能外国人の受入れ上限）を令和6年4月から向こう5年間（令和11年3月まで）にわたって拡大再設定し、対象分野も拡大している。",
-          "accepted_sha256": "10ed1867eb97fc91a5aa4dee459385dd16c361ec8b2a2a6602e3a2a5671b5478",
+          "accepted": "政府は、特定技能制度の受入れ見込数（1号特定技能外国人の受入れ上限）を令和6年4月から向こう5年間（令和11年3月まで）にわたって拡大再設定し、対象分野も拡大している。",
+          "accepted_sha256": "ed4569b8f3e9832baa5d68afb91bf047db2f0ddd15d436e1d608c9dcc5035818",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "特定技能制度の受入れ見込数（1号特定技能外国人の受入れ上限）を令和6年4月から向こう5年間（令和11年3月まで）にわたって拡大再設定し、対象分野も拡大している。"
+              "value": "政府は、特定技能制度の受入れ見込数（1号特定技能外国人の受入れ上限）を令和6年4月から向こう5年間（令和11年3月まで）にわたって拡大再設定し、対象分野も拡大している。"
             }
           ]
         },
@@ -854,8 +854,39 @@
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "109090b23ccdee5b20ed07fe9ab0165368fe9f938636e3ba5d11a9ecf67094b9"
+      "source_commit": "9fbbb52eaf2ed8474fd0eee5e8926b529f1af2a6",
+      "source_sha256": "a2099a904c7ec81823bf8df997d4a180a5ddccaa0138277dc44bc2c8c35f46d8",
+      "superseded": [
+        {
+          "body_sha256": "9e409844c7c5e89d94f1da4f276187a513fdecfb07c3514c3721c0509b2bbb91",
+          "elements": {
+            "1": {
+              "accepted": "特定技能制度の受入れ見込数（1号特定技能外国人の受入れ上限）を令和6年4月から向こう5年間（令和11年3月まで）にわたって拡大再設定し、対象分野も拡大している。",
+              "accepted_sha256": "10ed1867eb97fc91a5aa4dee459385dd16c361ec8b2a2a6602e3a2a5671b5478",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "特定技能制度の受入れ見込数（1号特定技能外国人の受入れ上限）を令和6年4月から向こう5年間（令和11年3月まで）にわたって拡大再設定し、対象分野も拡大している。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "受入れ見込数の拡大に伴い、地域における外国人との共生社会の実現が受入れ企業の責務であることも基本方針に明記したとしている。",
+              "accepted_sha256": "554dc9ed8aa93bd2246ef37d7079abb1ef2b871f27b9b1b3ca049cc5dfe846da",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "受入れ見込数の拡大に伴い、地域における外国人との共生社会の実現が受入れ企業の責務であることも基本方針に明記したとしている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "109090b23ccdee5b20ed07fe9ab0165368fe9f938636e3ba5d11a9ecf67094b9"
+        }
+      ]
     },
     "trend/functional-food-safety-governance": {
       "body_sha256": "c5b2113a4658a0584c95db2c99d9bc38b0d6e39ebf3192d7c5e4710d538e42f8",
