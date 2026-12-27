@@ -5405,8 +5405,8 @@
         "note": "「外国人雇用の拡大」は、厚生労働省の外国人雇用状況届出を要約する記述的なラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-28",
+        "recheck_by": "2027-03-28"
       },
       "evidence": [
         {
@@ -5440,6 +5440,14 @@
           "retrieved": "primary",
           "as_of": "2024-03-29",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-12-15",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -5464,10 +5472,12 @@
       "relations": [],
       "sources": [
         "https://www.mhlw.go.jp/stf/newpage_68794.html",
+        "https://www.moj.go.jp/isa/applications/ssw/2026.12.15.kakugikettei_00001.html",
+        "https://www.moj.go.jp/isa/content/001477968.pdf",
         "https://www.moj.go.jp/isa/applications/ssw/2024.03.29.kakugikettei.html"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-28",
       "path": "entities/trends/foreign-worker-employment-expansion.md"
     },
     "trend/functional-food-safety-governance": {
