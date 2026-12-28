@@ -22,13 +22,14 @@ naming:
   original_label: 機能性表示食品の制度見直し
   note: "消費者が自称する呼称ではなく、消費者庁の制度改正・届出管理の動きをこのKBでまとめた名称"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2026-12-29"
+  recheck_by: "2027-03-29"
 evidence:
   - {field: kind, source: "https://www.caa.go.jp/notice/entry/038499/", certainty: attested, retrieved: primary, as_of: "2024-06-27", tense: completed}
   - {field: time, source: "https://www.caa.go.jp/notice/assets/food_labelling_cms_240903_01.pdf", certainty: attested, retrieved: primary, as_of: "2024-08-30", tense: completed}
   - {field: stage, source: "https://www.caa.go.jp/notice/entry/043728/", certainty: attested, retrieved: primary, as_of: "2025-10-01", tense: completed}
   - {field: current-status, source: "https://www.caa.go.jp/notice/assets/food_labelling_cms_240903_01.pdf", certainty: attested, retrieved: primary, as_of: "2024-08-30", tense: intended}
+  - {field: current-status, source: "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127766_00001.html", certainty: attested, retrieved: primary, as_of: "2026-12-24", tense: completed}
 predictions:
   - {claim: "厚生労働省の次回公表で、都道府県知事等に提供された機能性表示食品等の健康被害情報の集約結果と食品衛生法上の措置の要否検討が定期的に継続されている", by: "2027-06", resolved: null, outcome: null}
 channel_scope:
@@ -45,8 +46,9 @@ sources:
   - https://www.caa.go.jp/notice/assets/food_labelling_cms_240903_01.pdf
   - https://www.caa.go.jp/notice/entry/041585/
   - https://www.caa.go.jp/notice/entry/043728/
+  - https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127766_00001.html
 status: verified
-updated: 2026-09-21
+updated: 2026-12-29
 ---
 
 # 機能性表示食品の安全・表示管理強化
@@ -61,8 +63,8 @@ updated: 2026-09-21
 速やかに都道府県知事等・消費者庁長官へ提供することが遵守事項として明記された。
 
 これは消費者庁・厚生労働省が自ら掲げた運用方針であり（`attested`）、事業者や消費者が「今後どう
-対応したいか」に答えた意向調査ではない。実際に定期公表がどの頻度・形式で継続されているかは、
-既存の足元の根拠にある2024〜2025年の制度改正以上のことをまだ示していない。
+対応したいか」に答えた意向調査ではない。この方針に沿った検討は継続している（足元の根拠の最終段落を参照）。
+ただし、定期公表の中身が事業者の表示・安全管理や消費者の選択をどう変えたかは、この記録では確認できない。
 
 ## 足元の根拠（完了した事実）
 
@@ -74,6 +76,12 @@ updated: 2026-09-21
 都道府県等と消費者庁へ提供する義務が明記された。消費者庁・厚生労働省の説明資料では、重篤事例は1例でも、同じ所見の症例が概ね
 30日以内に複数発生した場合は、知った日から15日以内の情報提供としている。2025年3月と10月には、届出手引き・質疑応答集も掲載・
 改正された。
+
+行政側の集約・検討は続いている。厚生労働省の小委員会ページでは、機能性表示食品等の健康被害情報に対する食品衛生法上の措置の要否が
+議題として回を重ねており、2026年12月24日の第24回（第２小委員会）の議事要旨は、2026年10月分として機能性表示食品21製品、
+特定保健用食品0製品、それ以外のいわゆる健康食品8製品、指定成分等含有食品1製品の報告を検討したと記す。21製品のうち、
+情報提供義務化（2024年9月1日施行）の報告要件を満たすのは1製品で、流通防止等の短期的な措置や消費者庁への規格基準策定の
+申し送りが必要とされた製品はなかった。
 
 この変化は、機能性の訴求文を作るだけでなく、根拠資料の再確認、健康被害情報の収集・報告、表示変更・撤回判断までを含む管理運用を
 販売前後の責任として扱う方向である。ただし、制度が強化されたことと、すべての商品の安全性や消費者の信頼が改善したことは分けて
@@ -106,6 +114,8 @@ updated: 2026-09-21
 - 表示根拠の管理が実効化しているなら、届出の変更・撤回、表示修正、健康被害情報の報告が、制度変更前後で同じ定義の時系列として追跡できるはず
 
 ## 未着手
+
+- 2026年12月29日、厚生労働省の小委員会ページ（第24回まで掲載）と第24回議事要旨（content/001785681.pdf）を実読し、定期的な検討が2026年10月分まで続いていることを確認した。2026年1月5日の最終改正版の通知（001625795.pdf）は表紙の改正日だけ確認し、改正内容は未読。消費者庁の機能性表示食品ページの「重要なお知らせ」の最新は2025年10月1日のままで、それ以降の消費者庁側の改正は確認できない。第24回以外の議事要旨、各回の資料（製品別の内訳）は未読
 
 - 2026年11月15日、消費者庁の2024年6月27日の諮問ページ、2024年8月30日の説明資料（food_labelling_cms_240903_01.pdf）、2025年10月1日の手引き・質疑応答集改正のお知らせを再読し、15日／30日の情報提供期限、因果関係不明でも提供する義務、厚生労働省の定期公表方針、2025年10月1日の改正の記述が変わっていないことを確認した。これら以降の改正は、この3ページからは確認できない（stageは growing のまま）
 - 2026年9月21日、既存sourcesにあった消費者庁・厚生労働省の説明資料（food_labelling_cms_240903_01.pdf）を実読し、厚生労働省の定期公表方針を見出している未来として追記した。定期公表の実施実績はまだ確認できていない

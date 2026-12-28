@@ -5497,8 +5497,8 @@
         "note": "消費者が自称する呼称ではなく、消費者庁の制度改正・届出管理の動きをこのKBでまとめた名称"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-29",
+        "recheck_by": "2027-03-29"
       },
       "evidence": [
         {
@@ -5532,6 +5532,14 @@
           "retrieved": "primary",
           "as_of": "2024-08-30",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127766_00001.html",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-12-24",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -5553,10 +5561,11 @@
         "https://www.caa.go.jp/notice/entry/038499/",
         "https://www.caa.go.jp/notice/assets/food_labelling_cms_240903_01.pdf",
         "https://www.caa.go.jp/notice/entry/041585/",
-        "https://www.caa.go.jp/notice/entry/043728/"
+        "https://www.caa.go.jp/notice/entry/043728/",
+        "https://www.mhlw.go.jp/stf/shingi/shingi-kousei_127766_00001.html"
       ],
       "status": "verified",
-      "updated": "2026-09-21",
+      "updated": "2026-12-29",
       "path": "entities/trends/functional-food-safety-governance.md"
     },
     "trend/gaming-digital-global-expansion": {
