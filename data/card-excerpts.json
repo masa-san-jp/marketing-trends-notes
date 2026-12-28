@@ -858,20 +858,9 @@
       "source_sha256": "109090b23ccdee5b20ed07fe9ab0165368fe9f938636e3ba5d11a9ecf67094b9"
     },
     "trend/functional-food-safety-governance": {
-      "body_sha256": "c5b2113a4658a0584c95db2c99d9bc38b0d6e39ebf3192d7c5e4710d538e42f8",
+      "body_sha256": "171a0db4e058552a3d56720090f6ef09ac3ec60705ee3481382760031a7e5a5b",
       "elements": {
         "1": {
-          "accepted": "この変化は、機能性の訴求文を作るだけでなく、根拠資料の再確認、健康被害情報の収集・報告、表示変更・撤回判断までを含む管理運用を販売前後の責任として扱う方向である。",
-          "accepted_sha256": "6c7de8071d03286ba272518d3fe4e7529155a85cc709a2791b8a6a22d9a0ac2e",
-          "attempts": [
-            {
-              "attempt": 1,
-              "failures": [],
-              "value": "この変化は、機能性の訴求文を作るだけでなく、根拠資料の再確認、健康被害情報の収集・報告、表示変更・撤回判断までを含む管理運用を販売前後の責任として扱う方向である。"
-            }
-          ]
-        },
-        "2": {
           "accepted": "消費者庁・厚生労働省は、機能性表示食品等の届出者に健康被害情報の収集・報告を恒常的な義務として課し、行政側も情報を集約し続ける運用を今後の前提としている。",
           "accepted_sha256": "5b08bb8901ca0852a86a0ad8a79d9d411ff9bedde4ab4306ea0b9b2e888c6388",
           "attempts": [
@@ -881,10 +870,52 @@
               "value": "消費者庁・厚生労働省は、機能性表示食品等の届出者に健康被害情報の収集・報告を恒常的な義務として課し、行政側も情報を集約し続ける運用を今後の前提としている。"
             }
           ]
+        },
+        "2": {
+          "accepted": "届出者には、健康被害と疑われる情報を収集し、因果関係が不明な段階でも速やかに都道府県知事等・消費者庁長官へ提供することが遵守事項として明記された。",
+          "accepted_sha256": "a96f72d3c224fc8680a580ab055ebd9b49ba8797a52cf8742cee1c28a0ac2897",
+          "attempts": [
+            {
+              "attempt": 1,
+              "failures": [],
+              "value": "届出者には、健康被害と疑われる情報を収集し、因果関係が不明な段階でも速やかに都道府県知事等・消費者庁長官へ提供することが遵守事項として明記された。"
+            }
+          ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "3a24e8def36bc7f3ada4e06efcb3b05f60c09b4430466eb4afa528423bf35af6"
+      "source_commit": "6dcca5c28a078b09d05b61ad0b9deca96393395c",
+      "source_sha256": "ec00a5374f52d8e42d8b1b3b0f408544ec158532c23275ecf4c3c548e46daefa",
+      "superseded": [
+        {
+          "body_sha256": "c5b2113a4658a0584c95db2c99d9bc38b0d6e39ebf3192d7c5e4710d538e42f8",
+          "elements": {
+            "1": {
+              "accepted": "この変化は、機能性の訴求文を作るだけでなく、根拠資料の再確認、健康被害情報の収集・報告、表示変更・撤回判断までを含む管理運用を販売前後の責任として扱う方向である。",
+              "accepted_sha256": "6c7de8071d03286ba272518d3fe4e7529155a85cc709a2791b8a6a22d9a0ac2e",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "この変化は、機能性の訴求文を作るだけでなく、根拠資料の再確認、健康被害情報の収集・報告、表示変更・撤回判断までを含む管理運用を販売前後の責任として扱う方向である。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "消費者庁・厚生労働省は、機能性表示食品等の届出者に健康被害情報の収集・報告を恒常的な義務として課し、行政側も情報を集約し続ける運用を今後の前提としている。",
+              "accepted_sha256": "5b08bb8901ca0852a86a0ad8a79d9d411ff9bedde4ab4306ea0b9b2e888c6388",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "消費者庁・厚生労働省は、機能性表示食品等の届出者に健康被害情報の収集・報告を恒常的な義務として課し、行政側も情報を集約し続ける運用を今後の前提としている。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "3a24e8def36bc7f3ada4e06efcb3b05f60c09b4430466eb4afa528423bf35af6"
+        }
+      ]
     },
     "trend/gaming-digital-global-expansion": {
       "body_sha256": "d4bec57e1769bb8e1e2dd51f90303ca02e96eb140fa26a2849d9c6055c70a792",
