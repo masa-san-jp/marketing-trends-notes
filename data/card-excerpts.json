@@ -887,20 +887,9 @@
       "source_sha256": "3a24e8def36bc7f3ada4e06efcb3b05f60c09b4430466eb4afa528423bf35af6"
     },
     "trend/gaming-digital-global-expansion": {
-      "body_sha256": "d4bec57e1769bb8e1e2dd51f90303ca02e96eb140fa26a2849d9c6055c70a792",
+      "body_sha256": "8d405d2d280967710c00fc6349e043b65b13c28d2c4c37aa020c1e12effcb7c6",
       "elements": {
         "1": {
-          "accepted": "この構造変化は、ゲームを単発のパッケージ販売だけでなく、デジタル配信、継続的なアップデート、プラットフォーム別のコミュニティ、海外向けのローカライズ・運用を含む事業として設計する前提を広げる。",
-          "accepted_sha256": "d7ef2021db6270a01142c6230539514588e5c08464af10f3a99ed0b5d0e6b6cd",
-          "attempts": [
-            {
-              "attempt": 1,
-              "failures": [],
-              "value": "この構造変化は、ゲームを単発のパッケージ販売だけでなく、デジタル配信、継続的なアップデート、プラットフォーム別のコミュニティ、海外向けのローカライズ・運用を含む事業として設計する前提を広げる。"
-            }
-          ]
-        },
-        "2": {
           "accepted": "世界市場の拡大、デジタル販売、モバイル・PCへの価値移動、地域をまたぐ販売機会が同時に進んでいることである。",
           "accepted_sha256": "687890f501810607e08566153310443445039dd7a4e92fd786eb0e8a749b460d",
           "attempts": [
@@ -910,10 +899,52 @@
               "value": "世界市場の拡大、デジタル販売、モバイル・PCへの価値移動、地域をまたぐ販売機会が同時に進んでいることである。"
             }
           ]
+        },
+        "2": {
+          "accepted": "プラットフォーム全体の拡大は続いている。",
+          "accepted_sha256": "4689296e2baa1197272f05c6fd59c33d329e71bd09ad494411ea8d9dd90b1c8f",
+          "attempts": [
+            {
+              "attempt": 1,
+              "failures": [],
+              "value": "プラットフォーム全体の拡大は続いている。"
+            }
+          ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "08f9f35c721f7e9a88b2276afec33a87d5fd33d33c95126bb7001ff9419edece"
+      "source_commit": "8121f817cc3e5e88acd80c0cc2ca54051d4289da",
+      "source_sha256": "917c3faea6b6d68ad6d22ad3ab4399493fe3941afc014b905ca92b141908f29f",
+      "superseded": [
+        {
+          "body_sha256": "d4bec57e1769bb8e1e2dd51f90303ca02e96eb140fa26a2849d9c6055c70a792",
+          "elements": {
+            "1": {
+              "accepted": "この構造変化は、ゲームを単発のパッケージ販売だけでなく、デジタル配信、継続的なアップデート、プラットフォーム別のコミュニティ、海外向けのローカライズ・運用を含む事業として設計する前提を広げる。",
+              "accepted_sha256": "d7ef2021db6270a01142c6230539514588e5c08464af10f3a99ed0b5d0e6b6cd",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "この構造変化は、ゲームを単発のパッケージ販売だけでなく、デジタル配信、継続的なアップデート、プラットフォーム別のコミュニティ、海外向けのローカライズ・運用を含む事業として設計する前提を広げる。"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "世界市場の拡大、デジタル販売、モバイル・PCへの価値移動、地域をまたぐ販売機会が同時に進んでいることである。",
+              "accepted_sha256": "687890f501810607e08566153310443445039dd7a4e92fd786eb0e8a749b460d",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "世界市場の拡大、デジタル販売、モバイル・PCへの価値移動、地域をまたぐ販売機会が同時に進んでいることである。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "08f9f35c721f7e9a88b2276afec33a87d5fd33d33c95126bb7001ff9419edece"
+        }
+      ]
     },
     "trend/generative-ai-business-adoption": {
       "body_sha256": "2980bdf4306010b1a7012f44f803d6fe89f5bb9f84cbeaa90ecc36630dda3bc0",
