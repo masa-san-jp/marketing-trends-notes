@@ -22,12 +22,13 @@ naming:
   original_label: ゲーム市場のデジタル・グローバル化
   note: "消費者が自称する呼称ではなく、ゲーム産業の市場規模・プラットフォーム・地域データをこのKBでまとめた名称"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2026-12-30"
+  recheck_by: "2027-03-30"
 evidence:
   - {field: kind, source: "https://www.cesa.or.jp/action/industry-research/2024/", certainty: independent, retrieved: primary, as_of: "2024-12-20", tense: completed}
   - {field: time, source: "https://www.cesa.or.jp/action/industry-research/2024/", certainty: independent, retrieved: primary, as_of: "2024-12-20", tense: completed}
   - {field: stage, source: "https://www.cesa.or.jp/uploads/2025/release_game_industry_report2025.pdf", certainty: independent, retrieved: primary, as_of: "2025-12-15", tense: completed}
+  - {field: stage, source: "https://www.cesa.or.jp/uploads/20261215_ver3_sanreporelease.pdf", certainty: independent, retrieved: primary, as_of: "2026-12-15", tense: completed}
   - {field: current-status, source: "https://www.cesa.or.jp/uploads/2025/release_game_industry_report2025.pdf", certainty: vendor, retrieved: primary, as_of: "2025-12-15", tense: intended}
 predictions:
   - {claim: "CESAの次回ゲーム産業レポートで、Switch2の発売を受けて2025年の国内家庭用ゲーム人口が2024年の2,951万人を上回る", by: "2026-12", resolved: null, outcome: null}
@@ -43,8 +44,10 @@ sources:
   - https://www.cesa.or.jp/action/industry-research/2024/
   - https://www.cesa.or.jp/action/industry-research/2025/
   - https://www.cesa.or.jp/uploads/2025/release_game_industry_report2025.pdf
+  - https://www.cesa.or.jp/information/info6/001299/cesa_2026_1.html
+  - https://www.cesa.or.jp/uploads/20261215_ver3_sanreporelease.pdf
 status: verified
-updated: 2026-11-15
+updated: 2026-12-30
 ---
 
 # ゲーム市場のデジタル・グローバル化
@@ -70,6 +73,12 @@ CESAのゲーム産業レポート2025では、2024年のグローバルなゲ�
 一方、同じ2025年レポートの2024年国内ゲーム人口は5,475万人で、前年の5,553万人から微減した。モバイルゲーム人口は4,278万人で前年比1.8％減、
 PCゲーム人口は1,452万人で0.5％増、家庭用ゲーム人口は2,951万人で0.7％減だった。したがって、ここで確認できる変化は「国内の利用者が一様に
 増えた」ことではなく、世界市場の拡大、デジタル販売、モバイル・PCへの価値移動、地域をまたぐ販売機会が同時に進んでいることである。
+
+2026年12月15日発刊の『CESA ゲーム産業レポート2026』のプレスリリースは、2025年の世界のゲームコンテンツ市場を前年比3.5％増の32.1兆円とし、
+家庭用・PC・モバイルのいずれも前年を上回ったとしている。2024年の前年比5.0％増から伸びは鈍ったが、プラットフォーム全体の拡大は続いている。
+同リリースは、2026年版でブラジル・メキシコの独自調査（174ページ）を載せたことも述べており、18～59歳のゲームユーザーはブラジルで7,688万人、メキシコで5,539万人
+（本誌の推計）、家庭用・PCゲーム関連の支出を「すべて一括払い」と答えた割合はブラジル34.7％、メキシコ52.0％とされる。海外の購入・決済の多様性を示す数字だが、
+日本発タイトルの売上との関係はここからは分からない。
 
 この構造変化は、ゲームを単発のパッケージ販売だけでなく、デジタル配信、継続的なアップデート、プラットフォーム別のコミュニティ、海外向けの
 ローカライズ・運用を含む事業として設計する前提を広げる。ただし、ゲームごとの収益性、継続率、広告・課金の因果はこの統計からは分からない。
@@ -102,6 +111,7 @@ PCゲーム人口は1,452万人で0.5％増、家庭用ゲーム人口は2,951�
 
 ## 未着手
 
+- 2026年12月30日、CESA『ゲーム産業レポート2026』のプレスリリース（20261215_ver3_sanreporelease.pdf）と告知ページを実読した。プレスリリースには2025年の国内ゲーム人口が無いため、predictionsの「2024年の2,951万人を上回る」は答え合わせできていない。**未読**: レポート本体（472ページ・有料）の国内ゲーム人口、Switch 2の総合満足度、サブスクリプション利用状況、プラットフォーム別の市場規模の内訳
 - 2026年9月21日、既存sourcesにあったCESA『ゲーム産業レポート2025』のプレスリリース（release_game_industry_report2025.pdf）を実読し、Switch2発売によるユーザー数増大への期待を見出している未来として追記した
 - デジタル販売、パッケージ販売、基本無料・買い切り・継続課金などを同じ定義で分けた国内市場時系列を確認する
 - モバイル、PC、家庭用、配信・動画経由の新規獲得・継続率・課金率を比較できる独立データを探す
