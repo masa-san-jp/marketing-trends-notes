@@ -5586,8 +5586,8 @@
         "note": "消費者が自称する呼称ではなく、ゲーム産業の市場規模・プラットフォーム・地域データをこのKBでまとめた名称"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-30",
+        "recheck_by": "2027-03-30"
       },
       "evidence": [
         {
@@ -5612,6 +5612,14 @@
           "certainty": "independent",
           "retrieved": "primary",
           "as_of": "2025-12-15",
+          "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.cesa.or.jp/uploads/20261215_ver3_sanreporelease.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-12-15",
           "tense": "completed"
         },
         {
@@ -5640,10 +5648,12 @@
       "sources": [
         "https://www.cesa.or.jp/action/industry-research/2024/",
         "https://www.cesa.or.jp/action/industry-research/2025/",
-        "https://www.cesa.or.jp/uploads/2025/release_game_industry_report2025.pdf"
+        "https://www.cesa.or.jp/uploads/2025/release_game_industry_report2025.pdf",
+        "https://www.cesa.or.jp/information/info6/001299/cesa_2026_1.html",
+        "https://www.cesa.or.jp/uploads/20261215_ver3_sanreporelease.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-30",
       "path": "entities/trends/gaming-digital-global-expansion.md"
     },
     "trend/generative-ai-business-adoption": {
