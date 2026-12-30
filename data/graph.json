@@ -5673,8 +5673,8 @@
         "note": "「企業の生成AI導入拡大」は、IPAの企業調査にある導入率と組織実装の状況を要約する記述的なラベル。企業がこの複合語を自称するかは確認していない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2026-12-31",
+        "recheck_by": "2027-03-31"
       },
       "evidence": [
         {
@@ -5736,7 +5736,7 @@
         "https://www.ipa.go.jp/pressrelease/2026/press20260515.html"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2026-12-31",
       "path": "entities/trends/generative-ai-business-adoption.md"
     },
     "trend/generative-ai-daily-life-adoption": {
