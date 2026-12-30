@@ -22,8 +22,8 @@ naming:
   original_label: 生成AIの導入状況
   note: "「企業の生成AI導入拡大」は、IPAの企業調査にある導入率と組織実装の状況を要約する記述的なラベル。企業がこの複合語を自称するかは確認していない"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2026-12-31"
+  recheck_by: "2027-03-31"
 evidence:
   - {field: kind, source: "https://www.ipa.go.jp/digital/chousa/dx-trend/rcu1hd0000017uk8-att/dx-trend-2026.pdf", certainty: independent, retrieved: primary, as_of: "2025年度", tense: completed}
   - {field: stage, source: "https://www.ipa.go.jp/digital/chousa/dx-trend/rcu1hd0000017uk8-att/dx-trend-2026.pdf", certainty: independent, retrieved: primary, as_of: "2024-2025年度", tense: completed}
@@ -44,7 +44,7 @@ sources:
   - https://www.ipa.go.jp/digital/chousa/dx-trend/rcu1hd0000017uk8-att/dx-trend-2026.pdf
   - https://www.ipa.go.jp/pressrelease/2026/press20260515.html
 status: verified
-updated: 2026-11-15
+updated: 2026-12-31
 ---
 
 # 企業の生成AI導入拡大
@@ -72,6 +72,8 @@ IPAの「DX動向2026」では、生成AIを「導入している」と答えた
 同じ報告書の組織利用の設問では、個人で業務利用している企業が63.3％、個人や部署で試験利用している企業が44.8％だったのに対し、
 部署の業務プロセスに組み込まれている企業は11.9％、全社的なサービスに組み込まれている企業は18.6％にとどまった。
 これらは生成AIを導入・試験利用・検討している企業を対象とした設問の掲載値であり、全企業の導入率と分母は異なる。
+
+2026-12-31に、IPA「DX動向2026」のPDF（https://www.ipa.go.jp/digital/chousa/dx-trend/rcu1hd0000017uk8-att/dx-trend-2026.pdf）で上記の数値を引き直し、導入率44.0％（2024年度22.6％）、個人業務利用63.3％、試験利用44.8％、部署プロセス11.9％、全社サービス18.6％、用途の上位3項目（82.5％・80.5％・77.0％）、効果の91.6％が本文と一致することを確認した。IPAのDX動向の一覧ページ（https://www.ipa.go.jp/digital/chousa/dx-trend/index.html）に「DX動向2026」より新しい版は無く、解説ページ（https://www.ipa.go.jp/digital/chousa/dx-trend/dx-trend-2026.html）の公開日は2026年7月30日、最終更新日は2026年8月4日（ウェビナー申込終了の掲載）である。数字は動いておらず、stageはgrowingのまま変えない。
 
 用途は文書・音声の要約・翻訳・校正82.5％、文書・レポート作成80.5％、情報検索・収集・分析・レポーティング77.0％が中心で、
 生産・物流・サービス提供の計画支援6.0％、自社製品・サービスの高度化10.9％は低かった。AI導入の効果も、業務効率化・迅速化91.6％に対して、
@@ -104,6 +106,7 @@ AIサービス事業者が売り込む市場カテゴリそのものではない
 ## 未着手
 
 - 2026年9月19日、IPA「DX動向2026」の同一資料からDX取組状況別・企業規模別のAI導入意向データを実読して見出している未来を追記した
+- 2026-12-31、IPA「DX動向2026」の導入率・組織実装率・用途・効果の数値を原典PDFで再読した。同じ時点で総務省「令和7年通信利用動向調査」の概要PDF（main_content/001074767・001074768）には「生成」を含む記述が無く、企業の生成AI導入の独立した第二の出典は取れていない
 - 次回IPA調査で、生成AI導入率44.0％、個人利用63.3％、部署プロセス11.9％、全社サービス18.6％の経年変化を確認する
 - 企業規模・業種別に、導入率と組織実装率の差を整理する
 - 生成AIの利用規程、データ管理、リスクマネジメントの整備率と導入・効果の関係を確認する
