@@ -916,7 +916,7 @@
       "source_sha256": "08f9f35c721f7e9a88b2276afec33a87d5fd33d33c95126bb7001ff9419edece"
     },
     "trend/generative-ai-business-adoption": {
-      "body_sha256": "2980bdf4306010b1a7012f44f803d6fe89f5bb9f84cbeaa90ecc36630dda3bc0",
+      "body_sha256": "666e8a77ebd17e492bebc2610d4a77d89efe615ae6504a71edd916a8530e739e",
       "elements": {
         "1": {
           "accepted": "DXに取組む大企業を中心に「関心→導入」への転換が急速に進む",
@@ -930,19 +930,50 @@
           ]
         },
         "2": {
-          "accepted": "この潜在層が今後どの程度実際の導入に転換するかは、次回以降の調査で確認する必要がある。",
-          "accepted_sha256": "2a2cb7a64d32a9384a5a5c54fa88b1b3c3b87d9acd98648300d59591119ae92b",
+          "accepted": "現時点では内向きの効率化が主な到達点である。",
+          "accepted_sha256": "31d34805c686cdfab993e62924bb7f36d310a2695d24461b63b43c433301f85f",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "この潜在層が今後どの程度実際の導入に転換するかは、次回以降の調査で確認する必要がある。"
+              "value": "現時点では内向きの効率化が主な到達点である。"
             }
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "8c496d9963461c551e48ed5b4761f4ae41eff91067899f71a32ec6e16ddea5b3"
+      "source_commit": "894981c229bf15a6869b8cb7b25e66faa7d51d64",
+      "source_sha256": "34f4e68ad2c0200ae0a80699c62b31a18374bc7a85511a93ceeaed6f893667ea",
+      "superseded": [
+        {
+          "body_sha256": "2980bdf4306010b1a7012f44f803d6fe89f5bb9f84cbeaa90ecc36630dda3bc0",
+          "elements": {
+            "1": {
+              "accepted": "DXに取組む大企業を中心に「関心→導入」への転換が急速に進む",
+              "accepted_sha256": "a2191c769a8da96382d4009163404aeb0b6f61756cf91ea89a3ccad92f6d1028",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "DXに取組む大企業を中心に「関心→導入」への転換が急速に進む"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "この潜在層が今後どの程度実際の導入に転換するかは、次回以降の調査で確認する必要がある。",
+              "accepted_sha256": "2a2cb7a64d32a9384a5a5c54fa88b1b3c3b87d9acd98648300d59591119ae92b",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "この潜在層が今後どの程度実際の導入に転換するかは、次回以降の調査で確認する必要がある。"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "8c496d9963461c551e48ed5b4761f4ae41eff91067899f71a32ec6e16ddea5b3"
+        }
+      ]
     },
     "trend/generative-ai-daily-life-adoption": {
       "body_sha256": "479d920101020699530fc8df373743816a8e80c1762e7407ee4851b81b53a81a",
