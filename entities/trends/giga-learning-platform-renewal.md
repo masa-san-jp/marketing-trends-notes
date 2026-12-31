@@ -22,13 +22,14 @@ naming:
   original_label: GIGAスクール構想第2期
   note: "文部科学省の制度名称を踏まえ、導入後の端末・ネットワーク・クラウド学習環境の更新と持続運用という観測対象をこのKBで要約したラベル"
 freshness:
-  valid_as_of: "2026-11-15"
-  recheck_by: "2027-02-15"
+  valid_as_of: "2027-01-01"
+  recheck_by: "2027-04-01"
 evidence:
   - {field: kind, source: "https://www.mext.go.jp/content/20240417-mxt_jogai02-000033777_5.pdf", certainty: attested, retrieved: primary, as_of: "2024-04-17", tense: completed}
   - {field: stage, source: "https://www.mext.go.jp/content/20251020-mxt_syoto02-000045471_14.pdf", certainty: attested, retrieved: primary, as_of: "2025-10-20", tense: completed}
   - {field: time, source: "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_01736.html", certainty: attested, retrieved: primary, as_of: "2026-08-11", tense: completed}
   - {field: current-status, source: "https://www.mext.go.jp/content/20240417-mxt_jogai02-000033777_5.pdf", certainty: attested, retrieved: primary, as_of: "2024-04-17", tense: intended}
+  - {field: current-status, source: "https://www.mext.go.jp/content/20260729-mxt_shuukyo01-000027313_002.pdf", certainty: attested, retrieved: primary, as_of: "2026-03-31", tense: intended}
 predictions:
   - {claim: "文部科学省の次回公表で、GIGA第2期の令和6年度〜令和10年度の整備事業計画に基づく端末整備・更新が都道府県・市町村で計画どおり進捗している", by: "2029-03", resolved: null, outcome: null}
 channel_scope:
@@ -43,8 +44,9 @@ sources:
   - https://www.mext.go.jp/content/20251020-mxt_syoto02-000045471_14.pdf
   - https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00080.html
   - https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02734.html
+  - https://www.mext.go.jp/content/20260729-mxt_shuukyo01-000027313_002.pdf
 status: verified
-updated: 2026-09-21
+updated: 2027-01-01
 ---
 
 # GIGAスクール端末・学習基盤の更新運用
@@ -62,6 +64,13 @@ updated: 2026-09-21
 これは文部科学省が示した多年度の整備計画・期待であり（`attested`）、教員や児童生徒自身が
 「今後どう端末を使いたいか」に答えた意向調査ではない。令和10年度（2028年度）までの整備完了に
 向けて、都道府県・市町村ごとの進捗はこの記録では確認できていない。
+
+2026年3月31日に改定された学校教育情報化推進計画（2027年1月1日に原典PDFで実読）も、同じ方向を
+示している。各都道府県に設置した基金を活用し、都道府県を中心とする共同調達等で計画的・効率的な
+端末整備を推進する、各地方公共団体は更新対象端末のリユース・リサイクル・処分を含む端末整備・
+更新計画等を策定・公表することとし、計画的・効率的な更新を促す、とある。同計画は、一人一台端末の
+大宗の更新が終了する2026年度中に、地方公共団体における効率的な執行・活用状況について検証を行う
+ともしている。これも国の計画上の方針であり（`attested`）、検証結果はまだ公表されていない。
 
 ## 足元の根拠（完了した事実）
 
@@ -95,6 +104,7 @@ GIGAスクール構想の第1期で整備された1人1台端末、高速ネッ�
 
 ## 未着手
 
+- 2027年1月1日、学校教育情報化推進計画（令和8年3月31日改定）の端末更新・検証の記述を実読して見出している未来に追記した。同計画が予告する2026年度中の執行・活用状況の検証結果は未公表で、未読。令和8年度の補助の実績（基金の執行状況、都道府県別の更新台数）も未読
 - 2026年9月21日、既存sourcesにあった文部科学省の調達等ガイドライン（20240417-mxt_jogai02-000033777_5.pdf）を実読し、令和10年度までの整備事業計画を見出している未来として追記した
 - 自治体・学校別の端末更新計画、更新完了、予備機、修理・返却・再利用・リサイクルの実装状況を整理する
 - 学校ネットワークの実測帯域、同時接続時の遅延・停止、校内無線、クラウド接続、デジタル教科書・MEXCBTの利用状況を同じ定義で確認する

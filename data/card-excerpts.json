@@ -1005,33 +1005,64 @@
       ]
     },
     "trend/giga-learning-platform-renewal": {
-      "body_sha256": "0a8f7c0f032f86bbe2066b2b8f565e1694f7ae23d359262a8ec86a20b99dab7f",
+      "body_sha256": "23ec605025fac98011fcff3866f12cd319182276a27b8593d2ad2c14211a9b27",
       "elements": {
         "1": {
-          "accepted": "端末・ネットワーク・クラウドを学習基盤として切れ目なく維持する変化である",
-          "accepted_sha256": "95297500e4cc846395b1363dc51a2ef562b4a8622b6349c8ab773fec551d206c",
+          "accepted": "GIGAスクール構想の第1期で整備された1人1台端末、高速ネットワーク、クラウドを使う学習環境が、初期導入の段階から計画的な更新と持続運用の段階へ移っている",
+          "accepted_sha256": "5205640f3243fcf722bae16371dcae985bccacf9d0e578f2725c4cfbf40c67b0",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "端末・ネットワーク・クラウドを学習基盤として切れ目なく維持する変化である"
+              "value": "GIGAスクール構想の第1期で整備された1人1台端末、高速ネットワーク、クラウドを使う学習環境が、初期導入の段階から計画的な更新と持続運用の段階へ移っている"
             }
           ]
         },
         "2": {
-          "accepted": "計画的な更新と持続運用の段階へ移っている",
-          "accepted_sha256": "668afb22f57bc434457919d445ab3239c4e25f3cb12fbf60472facdcd55819d1",
+          "accepted": "文部科学省は、都道府県・市町村が令和6年度から令和10年度（GIGA第2期）にかけて、予備機を含む1人1台端末の計画的な更新を完了することを見込んでいる。",
+          "accepted_sha256": "af6c272db46cd134b5255d1103298f52df38dec17ecf4a260af23232284bac8b",
           "attempts": [
             {
               "attempt": 1,
               "failures": [],
-              "value": "計画的な更新と持続運用の段階へ移っている"
+              "value": "文部科学省は、都道府県・市町村が令和6年度から令和10年度（GIGA第2期）にかけて、予備機を含む1人1台端末の計画的な更新を完了することを見込んでいる。"
             }
           ]
         }
       },
-      "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
-      "source_sha256": "509a8237c1c8efbaf92e3f45364686639e07c8a02f833df378e045acbd626476"
+      "source_commit": "0cc90893b828e3f9c1493d1aceeb319c3d442e47",
+      "source_sha256": "49ec521c68dd89a1dc98160f47105db799cda54474eed7dea785e59967a1ba8c",
+      "superseded": [
+        {
+          "body_sha256": "0a8f7c0f032f86bbe2066b2b8f565e1694f7ae23d359262a8ec86a20b99dab7f",
+          "elements": {
+            "1": {
+              "accepted": "端末・ネットワーク・クラウドを学習基盤として切れ目なく維持する変化である",
+              "accepted_sha256": "95297500e4cc846395b1363dc51a2ef562b4a8622b6349c8ab773fec551d206c",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "端末・ネットワーク・クラウドを学習基盤として切れ目なく維持する変化である"
+                }
+              ]
+            },
+            "2": {
+              "accepted": "計画的な更新と持続運用の段階へ移っている",
+              "accepted_sha256": "668afb22f57bc434457919d445ab3239c4e25f3cb12fbf60472facdcd55819d1",
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "failures": [],
+                  "value": "計画的な更新と持続運用の段階へ移っている"
+                }
+              ]
+            }
+          },
+          "source_commit": "1a02e5aaca120614cba5cd1bbb687a836706530f",
+          "source_sha256": "509a8237c1c8efbaf92e3f45364686639e07c8a02f833df378e045acbd626476"
+        }
+      ]
     },
     "trend/green-oriented-consumption": {
       "body_sha256": "e8099fb9e2409125a8aea2933865dea52b89b7cf68a32126c540fdc8ce36872d",

@@ -5890,8 +5890,8 @@
         "note": "文部科学省の制度名称を踏まえ、導入後の端末・ネットワーク・クラウド学習環境の更新と持続運用という観測対象をこのKBで要約したラベル"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-02-15"
+        "valid_as_of": "2027-01-01",
+        "recheck_by": "2027-04-01"
       },
       "evidence": [
         {
@@ -5925,6 +5925,14 @@
           "retrieved": "primary",
           "as_of": "2024-04-17",
           "tense": "intended"
+        },
+        {
+          "field": "current-status",
+          "source": "https://www.mext.go.jp/content/20260729-mxt_shuukyo01-000027313_002.pdf",
+          "certainty": "attested",
+          "retrieved": "primary",
+          "as_of": "2026-03-31",
+          "tense": "intended"
         }
       ],
       "predictions": [
@@ -5946,10 +5954,11 @@
         "https://www.mext.go.jp/content/20240417-mxt_jogai02-000033777_5.pdf",
         "https://www.mext.go.jp/content/20251020-mxt_syoto02-000045471_14.pdf",
         "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00080.html",
-        "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02734.html"
+        "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_02734.html",
+        "https://www.mext.go.jp/content/20260729-mxt_shuukyo01-000027313_002.pdf"
       ],
       "status": "verified",
-      "updated": "2026-09-21",
+      "updated": "2027-01-01",
       "path": "entities/trends/giga-learning-platform-renewal.md"
     },
     "trend/green-oriented-consumption": {

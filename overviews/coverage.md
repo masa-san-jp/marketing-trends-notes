@@ -12,7 +12,7 @@ depends_on: []
 受け入れ条件の閾値も同じファイルに置いてある（issue #1 と対応）。
 
 <!-- generated:coverage:start -->
-データの最新日: 2026-12-14 — `python3 tools/build_graph.py` が生成（手で書き換えない）
+データの最新日: 2027-01-01 — `python3 tools/build_graph.py` が生成（手で書き換えない）
 
 trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 'verified': 59}
 
@@ -47,7 +47,7 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 - primary_read_ratio: 1.00（下限 0.3・原典を実読した根拠を持つ trend）
 - independent_ratio: 1.00（下限 0.5・independent / attested / measured の根拠を持つ trend）
 - per_category_min: 12/12 カテゴリが 2件以上
-- stale_ratio: 0.00（上限 0.15・as_of=2026-12-14 時点）
+- stale_ratio: 0.00（上限 0.15・as_of=2027-01-01 時点）
 - practice_linked: 60/61 の practice が responds_to を持つ（下限比率 0.5）
 - resolved_predictions: 13/5 件の予測が答え合わせ済み
 - forward_stated_ratio: 1.00（下限 1.0・第一節とpredictionsを持つtrend）
@@ -84,6 +84,13 @@ trend **65** 件（stub 0件は不算入）／内訳 {'draft': 6, 'stub': 0, 've
 形式の検証（`build_graph.py --check`）と違って commit は止めない——次に何を調べるかの材料として出す。
 
 <!-- generated:audit:start -->
+**答え合わせしていない予測**
+- 不安の多重化 の予測「令和8年の同調査で、悩みや不安の内容の計（M.T.）が令和7年の379.8を下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する
+- 不安の多重化 の予測「令和8年の同調査で、『現在の収入や資産について』が令和7年の47.9％を下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する
+- 不安の多重化 の予測「令和8年の同調査で、『今後の生活の力点』のうち『資産・貯蓄』『所得・収入』を挙げる割合が令和7年の39.9%・33.4%を大きく下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する
+- 食品・飲料・酒類ECの拡大 の予測「2025年の食品・飲料・酒類BtoC-EC市場規模が2024年の3兆1,163億円を下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する
+- ゲーム市場のデジタル・グローバル化 の予測「CESAの次回ゲーム産業レポートで、Switch2の発売を受けて2025年の国内家庭用ゲーム人口が2024年の2,951万人を上回る」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する
+
 **未来向きの未着手**
 - AI表現に人間的文脈と倫理的信頼を求める視線 に応答する practice が無い。打ち手に落ちていない（判断材料として未完成）
 - おすすめ表示・アルゴリズムへの不信感の高まり に応答する practice が無い。打ち手に落ちていない（判断材料として未完成）
