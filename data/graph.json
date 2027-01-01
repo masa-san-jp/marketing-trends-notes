@@ -5979,8 +5979,8 @@
         "note": "消費者庁の政策・調査で使われる表現を参照したKBラベルであり、すべての消費者が自称する市場名ではない"
       },
       "freshness": {
-        "valid_as_of": "2026-11-15",
-        "recheck_by": "2027-05-15"
+        "valid_as_of": "2027-01-02",
+        "recheck_by": "2027-07-02"
       },
       "evidence": [
         {
@@ -6022,6 +6022,14 @@
           "retrieved": "primary",
           "as_of": "2025-10",
           "tense": "completed"
+        },
+        {
+          "field": "stage",
+          "source": "https://www.caa.go.jp/notice/assets/consumer_research_cms201_261112_01.pdf",
+          "certainty": "independent",
+          "retrieved": "primary",
+          "as_of": "2026-10",
+          "tense": "completed"
         }
       ],
       "predictions": [
@@ -6051,10 +6059,11 @@
         "https://www.ethical.caa.go.jp/ethical-consumption.html",
         "https://www.caa.go.jp/notice/entry/039947/",
         "https://www.caa.go.jp/notice/assets/consumer_research_cms201_241107_01.pdf",
-        "https://www.caa.go.jp/notice/assets/consumer_reseach_cms201_251106_01.pdf"
+        "https://www.caa.go.jp/notice/assets/consumer_reseach_cms201_251106_01.pdf",
+        "https://www.caa.go.jp/notice/assets/consumer_research_cms201_261112_01.pdf"
       ],
       "status": "verified",
-      "updated": "2026-11-15",
+      "updated": "2027-01-02",
       "path": "entities/trends/green-oriented-consumption.md"
     },
     "trend/inbound-tourism-demand-expansion": {
