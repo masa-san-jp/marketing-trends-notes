@@ -1,6 +1,31 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2027-01-02",
   "findings": [
+    {
+      "kind": "unresolved-prediction",
+      "about": "trend/anxiety-multiplication",
+      "text": "不安の多重化 の予測「令和8年の同調査で、悩みや不安の内容の計（M.T.）が令和7年の379.8を下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する"
+    },
+    {
+      "kind": "unresolved-prediction",
+      "about": "trend/anxiety-multiplication",
+      "text": "不安の多重化 の予測「令和8年の同調査で、『現在の収入や資産について』が令和7年の47.9％を下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する"
+    },
+    {
+      "kind": "unresolved-prediction",
+      "about": "trend/anxiety-multiplication",
+      "text": "不安の多重化 の予測「令和8年の同調査で、『今後の生活の力点』のうち『資産・貯蓄』『所得・収入』を挙げる割合が令和7年の39.9%・33.4%を大きく下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する"
+    },
+    {
+      "kind": "unresolved-prediction",
+      "about": "trend/food-ecommerce-expansion",
+      "text": "食品・飲料・酒類ECの拡大 の予測「2025年の食品・飲料・酒類BtoC-EC市場規模が2024年の3兆1,163億円を下回らない」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する"
+    },
+    {
+      "kind": "unresolved-prediction",
+      "about": "trend/gaming-digital-global-expansion",
+      "text": "ゲーム市場のデジタル・グローバル化 の予測「CESAの次回ゲーム産業レポートで、Switch2の発売を受けて2025年の国内家庭用ゲーム人口が2024年の2,951万人を上回る」（期限 2026-12）が未判定のまま。hit / miss / unresolvable を記録する"
+    },
     {
       "kind": "unanswered",
       "about": "trend/ai-visual-trust-expectation",
